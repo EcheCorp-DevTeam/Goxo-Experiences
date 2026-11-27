@@ -10,7 +10,7 @@
     "build:release": "node scripts/build-release.mjs",
     "audit:seo": "node scripts/audit-seo.mjs",
     "validate:cms": "node scripts/validate-cms.mjs",
-    "test:cms": "node --test --test-isolation=none tests/cms.test.mjs tests/state.test.mjs tests/blog.test.mjs tests/json-embedding.test.mjs tests/client-content.test.mjs",
+    "test:cms": "node --test --test-isolation=none tests/cms.test.mjs tests/state.test.mjs tests/blog.test.mjs tests/json-embedding.test.mjs tests/client-content.test.mjs tests/client-changes-2026-11-24.test.mjs",
     "prepare:client-media": "node scripts/prepare-final-media.mjs"
   },
   "dependencies": {

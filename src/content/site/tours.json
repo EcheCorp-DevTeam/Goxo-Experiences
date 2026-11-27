@@ -4,6 +4,10 @@
       "id": "bilbao-cultura",
       "slug": "private-bilbao-city-tour-guggenheim",
       "category": "cultura",
+      "categories": [
+        "culture",
+        "food-gastronomy"
+      ],
       "image": "/media/client/1-guggenheim-bilbao-riverside.webp",
       "imageAlt": {
         "es": "El Museo Guggenheim junto a la ría de Bilbao.",
@@ -33,6 +37,14 @@
         "es": "5 horas · Tour privado · Entrada al Guggenheim · Pintxos y bebidas maridadas",
         "en": "5 hours · Private tour · Guggenheim admission · Pintxos & drink pairings"
       },
+      "price": {
+        "es": "Desde 590 € por grupo privado de 2",
+        "en": "From €590 per private group of 2"
+      },
+      "priceNote": {
+        "es": "Impuestos incluidos. El precio final varía según el número de participantes y las opciones elegidas.",
+        "en": "Taxes included. The final price varies with the number of guests and the options chosen."
+      },
       "guests": {
         "es": "2–8 personas",
         "en": "2–8 guests"
@@ -42,12 +54,12 @@
         "en": "PRIVATE EXPERIENCE"
       },
       "description": {
-        "es": "Aprovecha al máximo tu tiempo en Bilbao con nuestra experiencia más completa en la ciudad. Descubre el Guggenheim, sigue la ría hasta el Casco Viejo y disfruta de pintxos con bebidas maridadas, todo en un día privado con un guía local.",
-        "en": "Make the most of your time in Bilbao with our most complete city experience. Discover the Guggenheim, follow the river to the Old Town and enjoy pintxos with drink pairings, all in one private day with a local guide."
+        "es": "Descubre Bilbao en una sola experiencia privada: el Museo Guggenheim, un paseo junto a la ría y pintxos con bebidas maridadas en el Casco Viejo, de la mano de un guía local.",
+        "en": "Discover Bilbao in one private experience: the Guggenheim Museum, a riverside walk and Old Town pintxos with drink pairings, led by a local guide."
       },
       "catalogDescription": {
-        "es": "Lo esencial de Bilbao. Historias locales. El auténtico sabor de la ciudad.",
-        "en": "Bilbao’s highlights. Local stories. A real taste of the city."
+        "es": "Descubre Bilbao en una sola experiencia privada: el Museo Guggenheim, un paseo junto a la ría y pintxos con bebidas maridadas en el Casco Viejo, de la mano de un guía local.",
+        "en": "Discover Bilbao in one private experience: the Guggenheim Museum, a riverside walk and Old Town pintxos with drink pairings, led by a local guide."
       },
       "story": {
         "es": "Si tienes un día en Bilbao, aprovéchalo. The Bilbao Experience es la introducción más completa de GOXO a la ciudad: reúne sus lugares esenciales, sus historias locales y sus sabores más característicos en una experiencia privada de cinco horas. Explora el Museo Guggenheim, sigue la ría a través de la transformación de Bilbao y descubre el Casco Viejo a través de su historia y sus pintxos. Es un día pensado para ayudarte a entender la ciudad, disfrutar de su gastronomía y aprovechar al máximo tu tiempo aquí, con un guía local a tu lado.\n\nComienza dentro del Guggenheim, dedicando alrededor de una hora y media a explorar obras maestras seleccionadas entre las expuestas y las ideas que hay detrás. También observamos el propio edificio: su arquitectura, su relación con la ría y el papel que desempeñó en la transformación de Bilbao.\n\nDespués, sigue la ría hacia el Casco Viejo. Por el camino, los puentes, los edificios y los espacios públicos ayudan a contar la historia de una ciudad que se ha reinventado una y otra vez. Hay tiempo para hacer preguntas, tomar fotografías y relacionar lo que ves con la vida de quienes viven en Bilbao.\n\nEn el Casco Viejo, la historia continúa alrededor de la mesa y en la barra. Recorre sus calles y plazas entre paradas en locales queridos por la gente de aquí y bares escondidos, disfrutando de una selección de pintxos y bebidas cuidadosamente maridadas. Escucha las historias que hay detrás de la comida, descubre cómo la disfruta la gente local y conoce la historia y la cultura cotidiana de Bilbao y del País Vasco.\n\nTodos los pintxos y maridajes previstos están incluidos, y la selección está pensada para constituir una comida satisfactoria. El día es privado para tu grupo, con un ritmo adaptado a ti. Al terminar, te llevarás algo más que una colección de fotografías: una idea de cómo se vive la ciudad, una comprensión de su carácter y muchas ideas para el resto de tu estancia.\n\nSi prefieres una comida sentados a la mesa, podemos organizar que tu experiencia termine en un restaurante cuidadosamente seleccionado del Casco Viejo en lugar de la experiencia de pintxos. Te ayudamos a elegir el local según tus gustos y confirmamos el menú, las bebidas y cualquier diferencia de precio en tu propuesta antes de reservar.",
@@ -377,6 +389,11 @@
       "id": "pintxos",
       "slug": "private-bilbao-pintxos-tour",
       "category": "gastronomia",
+      "categories": [
+        "food-gastronomy",
+        "wine",
+        "culture"
+      ],
       "image": "/media/client/1-bilbao-pintxos-basque-flags.webp",
       "imageAlt": {
         "es": "Pintxos con pequeñas ikurriñas sobre la barra de un bar.",
@@ -402,6 +419,14 @@
         "es": "3 horas · Tour privado · Casco Viejo · Pintxos y bebidas maridadas",
         "en": "3 hours · Private tour · Old Town · Pintxos & drink pairings"
       },
+      "price": {
+        "es": "Desde 395 € por grupo privado de 2",
+        "en": "From €395 per private group of 2"
+      },
+      "priceNote": {
+        "es": "Impuestos incluidos. El precio final varía según el número de participantes y las opciones elegidas.",
+        "en": "Taxes included. The final price varies with the number of guests and the options chosen."
+      },
       "guests": {
         "es": "2–8 personas",
         "en": "2–8 guests"
@@ -411,16 +436,16 @@
         "en": "PRIVATE EXPERIENCE"
       },
       "description": {
-        "es": "Un tour privado de pintxos y vino por el Casco Viejo de Bilbao, visitando favoritos locales y bares escondidos que difícilmente encontrarías por tu cuenta.",
-        "en": "A private pintxos and wine tour through Bilbao’s Old Town, visiting local favourites and hidden bars you are unlikely to find on your own."
+        "es": "Conoce Bilbao y la cultura vasca a través de su gastronomía. Recorre el Casco Viejo con un guía local y descubre su historia y su vida cotidiana entre pintxos y vino local.",
+        "en": "Get to know Bilbao and Basque culture through its food. Explore the Old Town with a local guide, discovering its history and everyday life through pintxos and local wine."
       },
       "catalogDescription": {
         "es": "Seis paradas locales, una selección de pintxos con maridajes de bebidas cuidadosamente elegidos y un guía local para acercarte a los sabores y las historias del Casco Viejo de Bilbao.",
         "en": "Six local stops, a selection of pintxos with carefully chosen drink pairings, and a local guide to introduce you to the flavours and stories of Bilbao’s Old Town."
       },
       "story": {
-        "es": "Descubre el Casco Viejo a través de su gastronomía, su vino y los lugares donde se reúne la gente de aquí. Durante tres horas, tu guía te lleva por las calles del casco antiguo a seis bares y restaurantes cuidadosamente seleccionados, combinando favoritos locales con rincones que difícilmente encontrarías por tu cuenta.\n\nDisfruta de una selección de pintxos acompañados de bebidas elegidas para complementar los sabores a lo largo del recorrido. Descubre distintos ingredientes y formas de cocinar, escucha las historias que hay detrás de la comida y aprende a desenvolverte con confianza en una barra de pintxos vasca.\n\nEntre degustaciones, explora las calles y plazas del Casco Viejo. Tu guía comparte la historia, las costumbres y los detalles cotidianos que te ayudan a comprender Bilbao más allá de sus monumentos, con tiempo para preguntas y conversación.\n\nTodos los pintxos y maridajes de bebidas previstos están incluidos. La experiencia es privada para tu grupo y adaptamos la selección a tus gustos y necesidades alimentarias siempre que sea posible. Se pueden organizar con antelación alternativas vegetarianas, sin gluten y sin alcohol.",
-        "en": "Discover the Casco Viejo through its food, its wine and the places where locals gather. Over three hours, your guide takes you through the Old Town’s streets to six carefully selected bars and restaurants, combining local favourites with tucked-away places you would be unlikely to find on your own.\n\nEnjoy a selection of pintxos accompanied by drinks chosen to complement the flavours along the way. Discover different ingredients and ways of cooking, hear the stories behind the food and learn how to find your way around a Basque pintxo bar with confidence.\n\nBetween tastings, explore the streets and squares of the Casco Viejo. Your guide shares the history, customs and everyday details that help you understand Bilbao beyond its landmarks, with time for questions and conversation along the way.\n\nAll planned pintxos and drink pairings are included. The experience is private to your group, and we adapt the selection to your tastes and dietary requirements wherever possible. Vegetarian, gluten-free and non-alcoholic alternatives can be arranged in advance."
+        "es": "Descubre Bilbao y la cultura vasca a través de la gastronomía, el vino y las historias de su Casco Viejo. En este tour privado de pintxos de tres horas, tu guía local te lleva a los bares favoritos del barrio y a rincones escondidos, conectando cada degustación con la historia, las tradiciones y la vida cotidiana de la ciudad. Disfruta de pintxos cuidadosamente seleccionados y bebidas maridadas mientras conoces a las personas y las costumbres que dan carácter a Bilbao.\n\nDisfruta de una selección de pintxos acompañados de bebidas elegidas para complementar los sabores a lo largo del recorrido. Descubre distintos ingredientes y formas de cocinar, escucha las historias que hay detrás de la comida y aprende a desenvolverte con confianza en una barra de pintxos vasca.\n\nEntre degustaciones, explora las calles y plazas del Casco Viejo. Tu guía comparte la historia, las costumbres y los detalles cotidianos que te ayudan a comprender Bilbao más allá de sus monumentos, con tiempo para preguntas y conversación.\n\nTodos los pintxos y maridajes de bebidas previstos están incluidos. La experiencia es privada para tu grupo y adaptamos la selección a tus gustos y necesidades alimentarias siempre que sea posible. Se pueden organizar con antelación alternativas vegetarianas, sin gluten y sin alcohol.",
+        "en": "Discover Bilbao and Basque culture through the food, wine and stories of its Old Town. On this private three-hour pintxos tour, your local guide takes you to neighbourhood favourites and tucked-away bars, connecting each tasting with the city’s history, traditions and everyday life. Enjoy carefully selected pintxos and drink pairings while getting to know the people and customs that give Bilbao its character.\n\nEnjoy a selection of pintxos accompanied by drinks chosen to complement the flavours along the way. Discover different ingredients and ways of cooking, hear the stories behind the food and learn how to find your way around a Basque pintxo bar with confidence.\n\nBetween tastings, explore the streets and squares of the Casco Viejo. Your guide shares the history, customs and everyday details that help you understand Bilbao beyond its landmarks, with time for questions and conversation along the way.\n\nAll planned pintxos and drink pairings are included. The experience is private to your group, and we adapt the selection to your tastes and dietary requirements wherever possible. Vegetarian, gluten-free and non-alcoholic alternatives can be arranged in advance."
       },
       "seoTitle": {
         "es": "Tour privado de pintxos en Bilbao | Gastronomía y vino en el Casco Viejo | GOXO",
@@ -580,8 +605,8 @@
             "en": "Meeting point"
           },
           "value": {
-            "es": "Un punto de encuentro acordado en el Casco Viejo de Bilbao. También podemos encontrarnos en tu hotel cuando resulte práctico para el recorrido a pie.",
-            "en": "An agreed meeting point in Bilbao’s Old Town. We can also meet at your hotel when practical for the walking route."
+            "es": "Casco Viejo de Bilbao, o tu hotel cuando resulte práctico.",
+            "en": "Bilbao Old Town, or your hotel when practical."
           }
         },
         {
@@ -741,6 +766,10 @@
       "id": "costa-vasca",
       "slug": "gaztelugatxe-mundaka-gernika-tour",
       "category": "costa",
+      "categories": [
+        "culture",
+        "adventure"
+      ],
       "image": "/media/client/1-gaztelugatxe-aerial-stairway.webp",
       "imageAlt": {
         "es": "Vista aérea de Gaztelugatxe y su escalinata de piedra.",
@@ -759,12 +788,20 @@
         "en": "Gaztelugatxe · Mundaka · Gernika"
       },
       "duration": {
-        "es": "Aproximadamente 6 horas sin comida. La caminata de Gaztelugatxe o la comida pueden ampliar la experiencia.",
-        "en": "Approximately 6 hours without lunch. The Gaztelugatxe walk or lunch may extend the experience."
+        "es": "6 horas",
+        "en": "6 hours"
       },
       "facts": {
         "es": "6 horas · Tour privado · Recogida en el hotel · Comida opcional",
         "en": "6 hours · Private tour · Hotel pick-up · Lunch optional"
+      },
+      "price": {
+        "es": "Desde 580 € por grupo privado de 2",
+        "en": "From €580 per private group of 2"
+      },
+      "priceNote": {
+        "es": "Impuestos incluidos. El precio final varía según el número de participantes y las opciones elegidas.",
+        "en": "Taxes included. The final price varies with the number of guests and the options chosen."
       },
       "guests": {
         "es": "2–8 personas",
@@ -808,16 +845,12 @@
           "en": "11:15 am — Mundaka and its harbour"
         },
         {
-          "es": "12:30 — Gernika y la historia vasca",
-          "en": "12:30 pm — Gernika and Basque history"
+          "es": "13:00 — Gernika y la historia vasca",
+          "en": "1:00 pm — Gernika and Basque history"
         },
         {
           "es": "15:00 — Regreso a Bilbao",
           "en": "3:00 pm — Return to Bilbao"
-        },
-        {
-          "es": "Opcional — Quédate a comer en un asador tradicional",
-          "en": "Optional — Stay for a traditional asador lunch"
         }
       ],
       "stopCopy": [
@@ -838,12 +871,8 @@
           "en": "Explore Gernika with your guide and learn about the events, traditions and symbols that have shaped its significance for the Basque people. Any interior visits depend on opening times and availability."
         },
         {
-          "es": "Regresa a tu hotel o al lugar de llegada acordado tras el itinerario sin comida.",
-          "en": "Return to your hotel or the agreed drop-off point after the itinerary without lunch."
-        },
-        {
-          "es": "Amplía el día con una comida en un asador vasco cuidadosamente seleccionado. Disfruta de la tradición de la parrilla de la región y del tiempo alrededor de la mesa antes de regresar a Bilbao. Esta comida sustituye o adapta la parada en el bar de Mundaka.",
-          "en": "Extend your day with a meal at a carefully selected Basque asador. Enjoy the region’s grilling traditions and time around the table before returning to Bilbao. This lunch replaces or adapts the Mundaka bar stop."
+          "es": "Regresa a tu hotel o al lugar de llegada acordado.",
+          "en": "Return to your hotel or the agreed drop-off point."
         }
       ],
       "includes": [
@@ -928,8 +957,8 @@
             "en": "Duration"
           },
           "value": {
-            "es": "Aproximadamente 6 horas sin comida. La caminata de Gaztelugatxe o la comida pueden ampliar la experiencia.",
-            "en": "Approximately 6 hours without lunch. The Gaztelugatxe walk or lunch may extend the experience."
+            "es": "6 horas",
+            "en": "6 hours"
           }
         },
         {
@@ -1125,6 +1154,10 @@
       "id": "rioja",
       "slug": "rioja-wine-tour-from-bilbao",
       "category": "vino",
+      "categories": [
+        "wine",
+        "food-gastronomy"
+      ],
       "image": "/media/client/1-rioja-vineyards-mountains.webp",
       "imageAlt": {
         "es": "Viñedos bajo las montañas de Rioja.",
@@ -1149,6 +1182,14 @@
       "facts": {
         "es": "8 horas · Tour privado · Recogida en el hotel · Comida incluida",
         "en": "8 hours · Private tour · Hotel pick-up · Lunch included"
+      },
+      "price": {
+        "es": "Desde 890 € por grupo privado de 2",
+        "en": "From €890 per private group of 2"
+      },
+      "priceNote": {
+        "es": "Impuestos incluidos. El precio final varía según el número de participantes y las opciones elegidas.",
+        "en": "Taxes included. The final price varies with the number of guests and the options chosen."
       },
       "guests": {
         "es": "2–8 personas",
@@ -1479,6 +1520,10 @@
       "id": "san-sebastian-getaria",
       "slug": "san-sebastian-getaria-tour-from-bilbao",
       "category": "costa",
+      "categories": [
+        "food-gastronomy",
+        "culture"
+      ],
       "image": "/media/client/1-ondarreta-monte-igueldo.webp",
       "imageAlt": {
         "es": "La playa de Ondarreta y el Monte Igueldo en San Sebastián.",
@@ -1504,6 +1549,14 @@
         "es": "8 horas · Tour privado · Recogida en el hotel · Comida incluida",
         "en": "8 hours · Private tour · Hotel pick-up · Lunch included"
       },
+      "price": {
+        "es": "Desde 790 € por grupo privado de 2",
+        "en": "From €790 per private group of 2"
+      },
+      "priceNote": {
+        "es": "Impuestos incluidos. El precio final varía según el número de participantes y las opciones elegidas.",
+        "en": "Taxes included. The final price varies with the number of guests and the options chosen."
+      },
       "guests": {
         "es": "2–8 personas",
         "en": "2–8 guests"
@@ -1521,8 +1574,8 @@
         "en": "The elegance of San Sebastián, the fishing heritage of Getaria and a memorable lunch by the Basque Coast. A private day of local culture, coastal landscapes and food worth travelling for."
       },
       "story": {
-        "es": "Sal de Bilbao para descubrir dos caras diferentes de la Costa Vasca. Esta experiencia privada combina una visita guiada a San Sebastián, una comida local cuidadosamente seleccionada en la ciudad y el pueblo pesquero de Getaria.\n\nComienza en San Sebastián, conocida localmente como Donostia. Recorre el Ensanche, donde las fachadas elegantes y las amplias avenidas pueden hacerte sentir que has llegado a París. Visita la catedral, explora las calles y plazas de la Parte Vieja y pasea junto a la playa de La Concha.\n\nTu guía conecta estos lugares con las historias de la ciudad, desde su pasado como destino de veraneo de moda hasta las tradiciones locales que continúan hoy. Hay tiempo para disfrutar de las vistas, hacer preguntas y descubrir detalles que de otro modo podrías pasar por alto.\n\nTu día incluye una comida local cuidadosamente seleccionada en San Sebastián antes de continuar hasta Getaria para explorar sus calles y su puerto. Si quieres que la comida sea uno de los grandes momentos del día, podemos organizar en su lugar una comida en un asador junto al mar en Getaria o explorar un restaurante con estrella Michelin cerca del mar. Estas mejoras están sujetas a disponibilidad, y el menú, el coste adicional y cualquier cambio en el horario se acuerdan antes de reservar.\n\nViaja por la costa hasta Getaria, un pueblo marcado por el mar, las tradiciones pesqueras y los viñedos que lo rodean. Explora sus calles y su puerto, escuchando historias de marineros, vida local y personas que han llevado su nombre por el mundo.\n\nPara quienes se interesan por la moda y el diseño, Getaria también ofrece la opción de visitar el Museo Cristóbal Balenciaga. Cuéntanoslo al hacer tu consulta para poder reservar tiempo para la visita junto al resto de la experiencia.",
-        "en": "Leave Bilbao for a day discovering two different sides of the Basque Coast. This private experience combines a guided visit to San Sebastián, a carefully selected local lunch in the city and the fishing town of Getaria.\n\nBegin in San Sebastián, known locally as Donostia. Walk through the Ensanche, where elegant facades and broad avenues might make you feel you have stepped into Paris. Visit the Cathedral, explore the streets and squares of the Old Town and stroll beside La Concha Beach.\n\nYour guide connects these places with the stories of the city, from its past as a fashionable summer retreat to the local traditions that continue today. There is time to enjoy the views, ask questions and discover the details you might otherwise overlook.\n\nYour day includes a carefully selected local lunch in San Sebastián before continuing to Getaria to explore its streets and harbour. If you would like to make the meal a highlight of your day, we can instead arrange lunch at a seaside asador in Getaria or explore a Michelin-starred restaurant close to the sea. These upgrades are subject to availability, with the menu, additional cost and any changes to the schedule agreed before booking.\n\nTravel along the coast to Getaria, a town shaped by the sea, fishing traditions and the vineyards that surround it. Explore its streets and harbour, hearing stories of seafarers, local life and the people who have carried its name around the world.\n\nFor those with an interest in fashion and design, Getaria also offers the option of visiting the Cristóbal Balenciaga Museum. Tell us when you enquire so we can plan time for the visit alongside the rest of your experience."
+        "es": "Sal de Bilbao para descubrir dos caras diferentes de la Costa Vasca. Esta experiencia privada combina una visita guiada a San Sebastián y una comida local cuidadosamente seleccionada en la ciudad, antes de continuar hacia uno de los pueblos pesqueros más históricos del País Vasco.\n\nComienza en San Sebastián, conocida localmente como Donostia. Recorre el Ensanche, donde las fachadas elegantes y las amplias avenidas pueden hacerte sentir que has llegado a París. Visita la catedral, explora las calles y plazas de la Parte Vieja y pasea junto a la playa de La Concha.\n\nTu guía conecta estos lugares con las historias de la ciudad, desde su pasado como destino de veraneo de moda hasta las tradiciones locales que continúan hoy. Hay tiempo para disfrutar de las vistas, hacer preguntas y descubrir detalles que de otro modo podrías pasar por alto.\n\nTu día incluye una comida local cuidadosamente seleccionada en San Sebastián antes de continuar hasta Getaria para explorar sus calles y su puerto. Si quieres que la comida sea uno de los grandes momentos del día, podemos organizar en su lugar una comida en un asador junto al mar en Getaria o explorar un restaurante con estrella Michelin cerca del mar. Estas mejoras están sujetas a disponibilidad, y el menú, el coste adicional y cualquier cambio en el horario se acuerdan antes de reservar.\n\nViaja por la costa hasta Getaria, un pueblo marcado por el mar, las tradiciones pesqueras y los viñedos que lo rodean. Explora sus calles y su puerto, escuchando historias de marineros, vida local y personas que han llevado su nombre por el mundo.\n\nPara quienes se interesan por la moda y el diseño, Getaria también ofrece la opción de visitar el Museo Cristóbal Balenciaga. Cuéntanoslo al hacer tu consulta para poder reservar tiempo para la visita junto al resto de la experiencia.",
+        "en": "Leave Bilbao to discover two different sides of the Basque Coast. This private experience combines a guided visit to San Sebastián and a carefully selected local lunch in the city, before continuing to one of the Basque Country’s most historic fishing villages.\n\nBegin in San Sebastián, known locally as Donostia. Walk through the Ensanche, where elegant facades and broad avenues might make you feel you have stepped into Paris. Visit the Cathedral, explore the streets and squares of the Old Town and stroll beside La Concha Beach.\n\nYour guide connects these places with the stories of the city, from its past as a fashionable summer retreat to the local traditions that continue today. There is time to enjoy the views, ask questions and discover the details you might otherwise overlook.\n\nYour day includes a carefully selected local lunch in San Sebastián before continuing to Getaria to explore its streets and harbour. If you would like to make the meal a highlight of your day, we can instead arrange lunch at a seaside asador in Getaria or explore a Michelin-starred restaurant close to the sea. These upgrades are subject to availability, with the menu, additional cost and any changes to the schedule agreed before booking.\n\nTravel along the coast to Getaria, a town shaped by the sea, fishing traditions and the vineyards that surround it. Explore its streets and harbour, hearing stories of seafarers, local life and the people who have carried its name around the world.\n\nFor those with an interest in fashion and design, Getaria also offers the option of visiting the Cristóbal Balenciaga Museum. Tell us when you enquire so we can plan time for the visit alongside the rest of your experience."
       },
       "seoTitle": {
         "es": "Tour privado a San Sebastián y Getaria desde Bilbao | GOXO",
@@ -1914,6 +1967,10 @@
       "id": "multi-day",
       "slug": "tailor-made-private-tours-basque-country-rioja",
       "category": "multidia",
+      "categories": [
+        "adventure",
+        "off-the-beaten-path"
+      ],
       "image": "/media/client/1-basque-coast-cliffs-panorama.webp",
       "imageAlt": {
         "es": "Colinas verdes y acantilados sobre la costa vasca.",
@@ -1936,8 +1993,16 @@
         "en": "Two or more days, tailored to your plans"
       },
       "facts": {
-        "es": "2+ días · Itinerario privado · A medida · Precio a consultar",
-        "en": "2+ days · Private itinerary · Tailor-made · Price on request"
+        "es": "2+ días · Itinerario privado · A medida",
+        "en": "2+ days · Private itinerary · Tailor-made"
+      },
+      "price": {
+        "es": "Precio a consultar",
+        "en": "Price on request"
+      },
+      "priceNote": {
+        "es": "",
+        "en": ""
       },
       "eyebrow": {
         "es": "EXPERIENCIA PRIVADA",

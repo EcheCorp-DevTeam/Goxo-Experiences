@@ -1,2 +1,2 @@
 import legal from '../content/site/legal.json';
-export const {privacy,terms,cancellation}=legal;
+export const {notice,privacy,cookies,terms,cancellation}=legal;

@@ -26,6 +26,18 @@ export function validateEnquiry({name,email,guests,date,message,tourLang='',inte
  if(!name.trim()||name.length>80||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>150||!Number.isInteger(guests)||guests<1||guests>8||message.length>1500)throw new Error('Please review your enquiry');
  if(date&&!/^\d{4}-\d{2}-\d{2}$/.test(date))throw new Error('Invalid date');
 }
+// Consent wording shown next to the two independent checkboxes of the contact form (both unticked by default).
+export const PRIVACY_POLICY_VERSION='2026-11-25';
+export const consentText={
+ privacy:{es:'He leído y acepto la Política de privacidad.',en:'I have read and accept the Privacy Policy.'},
+ newsletter:{es:'Quiero recibir por correo electrónico novedades, promociones y ofertas especiales de GOXO. Puedo darme de baja en cualquier momento.',en:'I would like to receive GOXO news, promotions and special offers by email. I can unsubscribe at any time.'},
+};
+// Record of the visitor's choices. The privacy policy is required to send an enquiry; the newsletter never is.
+export function makeConsentRecord({privacyAccepted,newsletter}:{privacyAccepted:boolean;newsletter:boolean},lang='es',at=new Date()){
+ if(privacyAccepted!==true)throw new Error('The privacy policy must be accepted');
+ const language=lang==='en'?'en':'es';
+ return{privacyAccepted:true,privacyPolicyVersion:PRIVACY_POLICY_VERSION,privacyText:consentText.privacy[language],newsletter:newsletter===true,newsletterText:newsletter===true?consentText.newsletter[language]:'',recordedAt:at.toISOString(),language};
+}
 // Body posted to the contact endpoint, which emails it to Endika.
 export function makeEnquiryPayload(input:Enquiry,lang='es'){
  validateEnquiry(input);

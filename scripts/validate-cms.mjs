@@ -1,7 +1,10 @@
 import {readFileSync,existsSync,readdirSync} from 'node:fs';
 import {renderBlog,normalizeBlog} from '../src/data/blog-render.mjs';
 import {pathToFileURL} from 'node:url';
-export function validateCMS({tours,settings,presentation,articles,about,verifiedReviews}){
+export function validateCMS({tours,settings,presentation,articles,about,verifiedReviews,categories}){
+ const categoryIds=new Set((categories||[]).map(category=>category.slug));
+ for(const category of categories||[])if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(category.slug)||typeof category.label?.es!=='string'||typeof category.label?.en!=='string')throw new Error(`Invalid category: ${category.slug}`);
+ const checkCategories=(list,owner)=>{if(list===undefined)return;if(!Array.isArray(list)||new Set(list).size!==list.length||list.some(id=>!categoryIds.has(id)))throw new Error(`Unknown or duplicated category: ${owner}`)};
  const ids=new Set(),slugs=new Set();
  const bilingual=value=>value&&typeof value.es==='string'&&typeof value.en==='string';
  for(const tour of tours.tours){
@@ -9,6 +12,8 @@ export function validateCMS({tours,settings,presentation,articles,about,verified
   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(tour.slug)||slugs.has(tour.slug))throw new Error('Tour slug missing, invalid or duplicated');
   ids.add(tour.id);slugs.add(tour.slug);
   for(const key of ['name','short','description','catalogDescription','story','location','duration','facts','seoTitle','seoDescription','imageAlt'])if(!bilingual(tour[key]))throw new Error(`Missing bilingual field: ${tour.id}.${key}`);
+  checkCategories(tour.categories,tour.id);
+  for(const key of ['price','priceNote'])if(tour[key]!==undefined&&tour[key]!==null&&!bilingual(tour[key]))throw new Error(`Invalid price text: ${tour.id}.${key}`);
   if(tour.stops.length!==tour.stopCopy.length)throw new Error(`Each stop needs a description: ${tour.id}`);
   for(const key of ['itineraryTitle','scheduleNote','includesTitle','sectionsTitle','faqsTitle'])if(!bilingual(tour[key]))throw new Error(`Missing bilingual field: ${tour.id}.${key}`);
   if(!Array.isArray(tour.glance)||tour.glance.length===0||tour.glance.some(item=>!bilingual(item.label)||!bilingual(item.value)))throw new Error(`Invalid practical information: ${tour.id}`);
@@ -35,7 +40,7 @@ export function validateCMS({tours,settings,presentation,articles,about,verified
    renderBlog(post.body[lang]);
   }
  }
- for(const post of articles.posts){const related=post.relatedTourIds||[];if(!Array.isArray(related)||new Set(related).size!==related.length||related.some(id=>!ids.has(id)))throw new Error('Invalid related article experience')}
+ for(const post of articles.posts){checkCategories(post.categories,post.slug);const related=post.relatedTourIds||[];if(!Array.isArray(related)||new Set(related).size!==related.length||related.some(id=>!ids.has(id)))throw new Error('Invalid related article experience')}
  for(const review of verifiedReviews?.reviews||[]){const related=review.tourIds||[];if(!Array.isArray(related)||new Set(related).size!==related.length||related.some(id=>!ids.has(id)))throw new Error('Invalid review experience')}
  if(about){
   for(const key of ['storyTitle','valuesTitle','valuesIntro'])if(!bilingual(about[key]))throw new Error(`Missing About content: ${key}`);
@@ -44,6 +49,7 @@ export function validateCMS({tours,settings,presentation,articles,about,verified
 }
 export function readCMS(){
  const content=Object.fromEntries(['tours','settings','presentation','about','verifiedReviews'].map(name=>[name,JSON.parse(readFileSync(`src/content/site/${name}.json`,'utf8'))]));
+ content.categories=existsSync('src/content/categories')?readdirSync('src/content/categories').filter(file=>file.endsWith('.json')).map(file=>({...JSON.parse(readFileSync(`src/content/categories/${file}`,'utf8')),slug:file.slice(0,-5)})):[];
  content.articles={posts:readdirSync('src/content/articles').filter(file=>file.endsWith('.json')).map(file=>normalizeBlog({...JSON.parse(readFileSync(`src/content/articles/${file}`,'utf8')),slug:file.slice(0,-5)}))};
  return content;
 }

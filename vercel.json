@@ -37,7 +37,7 @@
     },
     {
       "source": "/privacidad-y-cookies/",
-      "destination": "/privacy-cookies/",
+      "destination": "/privacy-policy/",
       "statusCode": 301
     },
     {
@@ -68,6 +68,31 @@
     {
       "source": "/experiencias/san-sebastian-getaria/",
       "destination": "/experiences/san-sebastian-getaria-tour-from-bilbao/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-cookies/",
+      "destination": "/privacy-policy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/privacy-cookies/",
+      "destination": "/es/privacy-policy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/aviso-legal/",
+      "destination": "/legal-notice/",
+      "statusCode": 301
+    },
+    {
+      "source": "/politica-de-privacidad/",
+      "destination": "/privacy-policy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/politica-de-cookies/",
+      "destination": "/cookie-policy/",
       "statusCode": 301
     }
   ]

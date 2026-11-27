@@ -1,0 +1,9 @@
+{
+  "name": "Culture",
+  "label": {
+    "es": "Cultura",
+    "en": "Culture"
+  },
+  "order": 2,
+  "visible": true
+}

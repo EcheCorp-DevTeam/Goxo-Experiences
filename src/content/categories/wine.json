@@ -1,0 +1,9 @@
+{
+  "name": "Wine",
+  "label": {
+    "es": "Vino",
+    "en": "Wine"
+  },
+  "order": 3,
+  "visible": true
+}

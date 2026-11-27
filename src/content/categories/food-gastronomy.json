@@ -1,0 +1,9 @@
+{
+  "name": "Food & Gastronomy",
+  "label": {
+    "es": "Gastronomía",
+    "en": "Food & Gastronomy"
+  },
+  "order": 1,
+  "visible": true
+}

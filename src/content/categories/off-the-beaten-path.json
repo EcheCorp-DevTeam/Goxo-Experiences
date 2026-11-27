@@ -1,0 +1,9 @@
+{
+  "name": "Off the Beaten Path",
+  "label": {
+    "es": "Fuera de ruta",
+    "en": "Off the Beaten Path"
+  },
+  "order": 5,
+  "visible": true
+}

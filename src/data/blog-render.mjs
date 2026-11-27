@@ -2,7 +2,7 @@ import Markdoc from '@markdoc/markdoc';
 const safeLink=value=>typeof value==='string'&&(/^(https?:\/\/|mailto:|tel:|#)/i.test(value)||/^\/(?!\/)/.test(value))?value:'#';
 const safeImage=value=>typeof value==='string'&&(/^https:\/\//i.test(value)||/^\/media\/(?!.*(?:\.\.|\.svg(?:$|[?#])))/i.test(value))?value:'';
 export function normalizeBlog(post){
- const value={...post,image:post.image||'',published:post.published===true};
+ const value={...post,image:post.image||'',published:post.published===true,categories:Array.isArray(post.categories)?post.categories.filter(Boolean):[]};
  for(const key of ['title','intro','category','body','imageAlt','seoTitle','seoDescription'])value[key]={es:post[key]?.es||'',en:post[key]?.en||''};
  return value;
 }

@@ -19,17 +19,27 @@ export const itemLabel=(props:any):string=>[
 const blogText=(label:string)=>fields.markdoc.inline({label,description:'Usa la barra de formato. Las imágenes y el texto se guardan al pulsar Save.',options:{heading:[2,3,4],bold:true,italic:true,strikethrough:true,orderedList:true,unorderedList:true,blockquote:true,table:true,link:true,divider:true,code:false,codeBlock:false,image:{directory:'public/media/cms/articles/inline',publicPath:'/media/cms/articles/inline/',schema:{alt:fields.text({label:'Descripción accesible',validation:{isRequired:true}}),title:fields.text({label:'Título de la imagen'})}}}});
 const bilingualBlogText=(label:string,multiline=false)=>fields.object({es:fields.text({label:'Español',multiline}),en:fields.text({label:'English',multiline})},{label});
 const tourReferences=(label:string)=>fields.array(fields.text({label:'Identificador del tour'}),{label});
+// Shared categories for experiences and articles. Add, rename, reorder or hide them here without touching code.
+const categories=collection({label:'Categorías',path:'src/content/categories/*',slugField:'name',format:{data:'json'},columns:['name','order','visible'],schema:{
+  name:fields.slug({name:{label:'Nombre en el panel',validation:{isRequired:true}},slug:{label:'Identificador',description:'Se usa en los filtros. Minúsculas y guiones; no lo cambies si ya hay experiencias o artículos que lo usan.'}}),
+  label:fields.object({es:fields.text({label:'Español'}),en:fields.text({label:'English'})},{label:'Nombre público'}),
+  order:fields.integer({label:'Orden',defaultValue:10}),
+  visible:fields.checkbox({label:'Visible en los filtros',defaultValue:true}),
+}});
+const categoryReferences=(label:string)=>fields.array(fields.relationship({label:'Categoría',collection:'categories'}),{label,description:'Elige categorías creadas en Experiencias → Categorías.',itemLabel:(props:any)=>props.value||'Categoría'});
 const blog=collection({label:'Blog · Artículos',path:'src/content/articles/*',slugField:'entry',format:{data:'json'},columns:['entry','published'],previewUrl:'/cms/blog-preview/?slug={slug}',schema:{
   entry:fields.slug({name:{label:'Nombre del artículo en el panel',validation:{isRequired:true}},slug:{label:'URL del artículo',description:'Misma URL en inglés y español. Usa minúsculas y guiones.',validation:{pattern:{regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/,message:'Solo minúsculas, números y guiones'}}}}),
   published:fields.checkbox({label:'Publicado',description:'Desactivado: borrador visible solo en la previsualización local.',defaultValue:false}),
   image:fields.image({label:'Imagen de portada',directory:'public/media/cms/articles/covers',publicPath:'/media/cms/articles/covers/'}),
   imageAlt:bilingualBlogText('Descripción de la portada'),
-  category:bilingualBlogText('Categoría'),title:bilingualBlogText('Título público'),intro:bilingualBlogText('Entradilla',true),
+  category:bilingualBlogText('Etiqueta visible (opcional; si se deja vacía se usa la primera categoría)'),categories:categoryReferences('Categorías del artículo'),title:bilingualBlogText('Título público'),intro:bilingualBlogText('Entradilla',true),
   seoTitle:bilingualBlogText('Título SEO (opcional)'),seoDescription:bilingualBlogText('Descripción SEO (opcional)',true),
   relatedTourIds:tourReferences('Experiencias relacionadas'),
   body:fields.object({es:blogText('Artículo en español'),en:blogText('Article in English')},{label:'Contenido del artículo'}),
 }});
 const finalTourFields={
+ price:bilingualBlogText('Precio base (tarjetas y ficha)'),priceNote:bilingualBlogText('Nota del precio (impuestos, variaciones)',true),
+ categories:categoryReferences('Categorías de la experiencia'),
  glance:fields.array(fields.object({label:bilingualBlogText('Etiqueta'),value:bilingualBlogText('Valor',true)}),{label:'De un vistazo',itemLabel}),
  itineraryTitle:bilingualBlogText('Título del itinerario'),scheduleNote:bilingualBlogText('Nota del horario',true),
  includesTitle:bilingualBlogText('Título de las inclusiones'),
@@ -37,6 +47,13 @@ const finalTourFields={
  faqsTitle:bilingualBlogText('Título de las preguntas'),faqs:fields.array(fields.object({question:bilingualBlogText('Pregunta'),answer:bilingualBlogText('Respuesta',true)}),{label:'Preguntas de esta experiencia',itemLabel}),
  finalCta:fields.object({title:bilingualBlogText('Título'),body:bilingualBlogText('Texto',true)},{label:'Contacto final'}),
 };
+const legalText=(label:string,multiline=false)=>fields.object({es:fields.text({label:'Español',multiline}),en:fields.text({label:'English',multiline})},{label});
+const legalPage=(label:string)=>fields.object({
+ slug:fields.text({label:'URL pública (conservar)',validation:{isRequired:true,pattern:{regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/,message:'Solo minúsculas, números y guiones'}}}),
+ eyebrow:legalText('Antetítulo'),title:legalText('Título'),updated:legalText('Fecha de actualización (opcional)'),intro:legalText('Introducción',true),
+ draft:fields.checkbox({label:'Mostrar aviso de borrador',defaultValue:false}),
+ sections:fields.array(fields.object({heading:legalText('Título de sección'),body:legalText('Texto (separa párrafos con una línea en blanco)',true),list:fields.array(legalText('Elemento',true),{label:'Lista',itemLabel}),after:legalText('Texto después de la lista (opcional)',true),links:fields.array(fields.object({href:fields.text({label:'Enlace (ruta interna, https:// o mailto:)'}),label:legalText('Texto del enlace')}),{label:'Enlaces',itemLabel})}),{label:'Secciones',itemLabel}),
+},{label});
 const finalAboutFields={
  storyTitle:bilingualBlogText('Título de la historia'),valuesTitle:bilingualBlogText('Título de los valores'),valuesIntro:bilingualBlogText('Introducción a los valores',true),
  values:fields.array(fields.object({title:bilingualBlogText('Valor'),body:bilingualBlogText('Descripción completa',true)}),{label:'Valores de GOXO',itemLabel}),
@@ -45,7 +62,7 @@ const finalAboutFields={
  closingImage:fields.image({label:'Foto después de los valores',directory:'public/media/client',publicPath:'/media/client/'}),
  contactImage:fields.image({label:'Foto de Contacto',directory:'public/media/client',publicPath:'/media/client/'}),
 };
-export default config({storage:{kind:'local'},ui:{brand:{name:'Studio',mark:()=>createElement('img',{src:'/media/cms/settings/logo.png',height:24,alt:'GOXO',style:{background:'#faf7f0',borderRadius:4,padding:3}})},navigation:{'Experiencias':['tours'],'Páginas':['home','way','about','faq','reviews'],'Fotografía y vídeo':['presentation','media','imageAlts'],'Publicaciones':['articles','verifiedReviews'],'Configuración':['settings','interface','legal']}},collections:{articles:blog},singletons:{home:singleton({label:"Portada y catálogo",path:'src/content/site/home',format:{data:'json'},schema:{"title":fields.object({"es":fields.text({label:"Español",multiline:false,}),
+export default config({storage:{kind:'local'},ui:{brand:{name:'Studio',mark:()=>createElement('img',{src:'/media/cms/settings/logo.png',height:24,alt:'GOXO',style:{background:'#faf7f0',borderRadius:4,padding:3}})},navigation:{'Experiencias':['tours','categories'],'Páginas':['home','way','about','faq','reviews'],'Fotografía y vídeo':['presentation','media','imageAlts'],'Publicaciones':['articles','verifiedReviews'],'Configuración':['settings','interface','legal']}},collections:{articles:blog,categories},singletons:{home:singleton({label:"Portada y catálogo",path:'src/content/site/home',format:{data:'json'},schema:{"title":fields.object({"es":fields.text({label:"Español",multiline:false,}),
 "en":fields.text({label:"English",multiline:false,})},{label:"Título"}),
 "description":fields.object({"es":fields.text({label:"Español",multiline:true,}),
 "en":fields.text({label:"English",multiline:true,})},{label:"Descripción"}),
@@ -189,45 +206,8 @@ media:singleton({label:"Medios y créditos",path:'src/content/site/media',format
 "/media/san-sebastian-reference.webp":fields.text({label:"/media/san-sebastian-reference.webp",multiline:false,})},{label:"labels"}),
 "endika":fields.image({label:"endika",directory:'public/media/client',publicPath:'/media/client/'}),
 "grupo":fields.image({label:"grupo",directory:'public/media/cms/media',publicPath:'/media/cms/media/'})}}),
-legal:singleton({label:"Páginas legales (borradores)",path:'src/content/site/legal',format:{data:'json'},schema:{"privacy":fields.object({"slug":fields.text({label:"URL pública",multiline:false,validation:{isRequired:true,pattern:{regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/,message:'Solo minúsculas, números y guiones'}},}),
-"eyebrow":fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"eyebrow"}),
-"title":fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"Título"}),
-"intro":fields.object({"es":fields.text({label:"Español",multiline:true,}),
-"en":fields.text({label:"English",multiline:true,})},{label:"intro"}),
-"sections":fields.array(fields.object({"heading":fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"Título de sección"}),
-"body":fields.object({"es":fields.text({label:"Español",multiline:true,}),
-"en":fields.text({label:"English",multiline:true,})},{label:"Texto"})},{label:"Contenido"}),{label:"Secciones",itemLabel:itemLabel})},{label:"privacy"}),
-"terms":fields.object({"slug":fields.text({label:"URL pública",multiline:false,validation:{isRequired:true,pattern:{regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/,message:'Solo minúsculas, números y guiones'}},}),
-"eyebrow":fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"eyebrow"}),
-"title":fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"Título"}),
-"intro":fields.object({"es":fields.text({label:"Español",multiline:true,}),
-"en":fields.text({label:"English",multiline:true,})},{label:"intro"}),
-"sections":fields.array(fields.object({"heading":fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"Título de sección"}),
-"body":fields.object({"es":fields.text({label:"Español",multiline:true,}),
-"en":fields.text({label:"English",multiline:true,})},{label:"Texto"}),
-"link":fields.object({"href":fields.text({label:"href",multiline:false,}),
-"label":fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"Etiqueta"})},{label:"Enlace"})},{label:"Contenido"}),{label:"Secciones",itemLabel:itemLabel})},{label:"terms"}),
-"cancellation":fields.object({"slug":fields.text({label:"URL pública",multiline:false,validation:{isRequired:true,pattern:{regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/,message:'Solo minúsculas, números y guiones'}},}),
-"eyebrow":fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"eyebrow"}),
-"title":fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"Título"}),
-"intro":fields.object({"es":fields.text({label:"Español",multiline:true,}),
-"en":fields.text({label:"English",multiline:true,})},{label:"intro"}),
-"sections":fields.array(fields.object({"heading":fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"Título de sección"}),
-"body":fields.object({"es":fields.text({label:"Español",multiline:true,}),
-"en":fields.text({label:"English",multiline:true,})},{label:"Texto"}),
-"list":fields.array(fields.object({"es":fields.text({label:"Español",multiline:false,}),
-"en":fields.text({label:"English",multiline:false,})},{label:"Contenido"}),{label:"Lista",itemLabel:itemLabel})},{label:"Contenido"}),{label:"Secciones",itemLabel:itemLabel})},{label:"cancellation"})}}),
-settings:singleton({label:"Identidad, contacto y SEO",path:'src/content/site/settings',format:{data:'json'},schema:{homeSections:fields.array(fields.object({id:fields.select({label:'Sección',options:[{"label":"Vídeo principal","value":"hero"},{"label":"Experiencias","value":"experiences"},{"label":"The GOXO Way","value":"way"},{"label":"Endika","value":"host"},{"label":"Opiniones","value":"reviews"},{"label":"Preguntas frecuentes","value":"faq"},{"label":"Contacto final","value":"plan"},{"label":"Blog","value":"blog"}],defaultValue:'hero'}),label:fields.text({label:'Nombre en el panel'}),visible:fields.checkbox({label:'Visible',defaultValue:true})}),{label:'Orden y visibilidad de la portada',itemLabel:props=>props.fields.label.value}),navigation:fields.array(fields.object({href:fields.text({label:'Enlace',validation:{isRequired:true,pattern:{regex:/^\/(?!\/)/,message:'Usa una ruta interna que empiece por /'}}}),label:fields.object({es:fields.text({label:'Español'}),en:fields.text({label:'English'})},{label:'Texto del menú'})}),{label:'Menú principal',itemLabel:props=>props.fields.label.fields.en.value}),"name":fields.text({label:"Nombre",multiline:false,}),
+legal:singleton({label:"Páginas legales",path:'src/content/site/legal',format:{data:'json'},schema:{notice:legalPage('Aviso legal'),privacy:legalPage('Política de privacidad'),cookies:legalPage('Política de cookies'),terms:legalPage('Términos y condiciones (no enlazado en el pie; se entrega con la propuesta)'),cancellation:legalPage('Política de cancelación (no enlazada en el pie; se entrega con la propuesta)')}}),
+settings:singleton({label:"Identidad, contacto y SEO",path:'src/content/site/settings',format:{data:'json'},schema:{homeSections:fields.array(fields.object({id:fields.select({label:'Sección',options:[{"label":"Vídeo principal","value":"hero"},{"label":"Experiencias","value":"experiences"},{"label":"The GOXO Way","value":"way"},{"label":"Endika","value":"host"},{"label":"Opiniones","value":"reviews"},{"label":"Preguntas frecuentes","value":"faq"},{"label":"Contacto final","value":"plan"},{"label":"Blog","value":"blog"}],defaultValue:'hero'}),label:fields.text({label:'Nombre en el panel'}),visible:fields.checkbox({label:'Visible',defaultValue:true})}),{label:'Orden y visibilidad de la portada',itemLabel:props=>props.fields.label.value}),navigation:fields.array(fields.object({href:fields.text({label:'Enlace',validation:{isRequired:true,pattern:{regex:/^\/(?!\/)/,message:'Usa una ruta interna que empiece por /'}}}),label:fields.object({es:fields.text({label:'Español'}),en:fields.text({label:'English'})},{label:'Texto del menú'})}),{label:'Menú principal',itemLabel:props=>props.fields.label.fields.en.value}),categoryFilters:fields.object({experiences:fields.select({label:'Filtros en Experiencias',options:[{label:'Automático (cuando haya contenido suficiente)',value:'auto'},{label:'Mostrar siempre',value:'always'},{label:'Ocultar',value:'never'}],defaultValue:'auto'}),journal:fields.select({label:'Filtros en el Blog',options:[{label:'Automático (cuando haya contenido suficiente)',value:'auto'},{label:'Mostrar siempre',value:'always'},{label:'Ocultar',value:'never'}],defaultValue:'auto'}),minimumItems:fields.integer({label:'Mínimo de elementos para el modo automático',defaultValue:8})},{label:'Filtros por categoría'}),"name":fields.text({label:"Nombre",multiline:false,}),
 "email":fields.text({label:"Correo electrónico",multiline:false,validation:{isRequired:true},}),
 "telephone":fields.text({label:"Teléfono",multiline:false,}),
 "whatsapp":fields.text({label:"WhatsApp (solo dígitos)",multiline:false,validation:{isRequired:true},}),

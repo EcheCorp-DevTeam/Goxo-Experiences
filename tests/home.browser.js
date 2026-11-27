@@ -35,7 +35,7 @@ async (sharedPage) => {
   await page.goto(base+'/');
   await page.locator('[data-tour-card="bilbao-cultura"] .button').click();
   await page.waitForFunction(()=>document.querySelector('#contact-tour').value==='bilbao-cultura');
-  await page.locator('#language-toggle').click();
+  await page.locator('#language-toggle').click();await page.locator('[data-language-option=es]').click();
   assert(page.url().includes('/es/contact/?tour=bilbao-cultura'),'Locale lost selection');
   assert(await page.locator('html').getAttribute('lang')==='es','Spanish route');
   await page.locator('input[name="name"]').fill('María');await page.locator('input[name="email"]').fill('maria@example.com');

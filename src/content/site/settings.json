@@ -82,11 +82,23 @@
       }
     },
     {
+      "href": "/journal/",
+      "label": {
+        "es": "Blog",
+        "en": "Journal"
+      }
+    },
+    {
       "href": "/contact/",
       "label": {
         "es": "Contacto",
         "en": "Contact"
       }
     }
-  ]
+  ],
+  "categoryFilters": {
+    "experiences": "auto",
+    "journal": "auto",
+    "minimumItems": 8
+  }
 }

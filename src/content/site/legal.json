@@ -1,48 +1,284 @@
 {
+  "notice": {
+    "slug": "legal-notice",
+    "eyebrow": {
+      "es": "INFORMACIÓN LEGAL",
+      "en": "LEGAL INFORMATION"
+    },
+    "title": {
+      "es": "Aviso legal",
+      "en": "Legal Notice"
+    },
+    "updated": {
+      "es": "",
+      "en": ""
+    },
+    "intro": {
+      "es": "Información sobre el titular de este sitio web y las condiciones para utilizarlo.",
+      "en": "Information about the owner of this website and the conditions for using it."
+    },
+    "draft": false,
+    "sections": [
+      {
+        "heading": {
+          "es": "1. Titular del sitio web",
+          "en": "1. Website owner"
+        },
+        "body": {
+          "es": "Este sitio web está gestionado por Endika Rojo Alonso, profesional autónomo que opera con el nombre comercial GOXO Experiences.\n\nNIF: 78957834F\nCorreo electrónico: kaixo@goxoexperiences.com\nTeléfono: 644714642\nSitio web: goxoexperiences.com",
+          "en": "This website is operated by Endika Rojo Alonso, a self-employed professional trading as GOXO Experiences.\n\nSpanish tax identification number: 78957834F\nEmail: kaixo@goxoexperiences.com\nTelephone: 644714642\nWebsite: goxoexperiences.com"
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "mailto:kaixo@goxoexperiences.com",
+            "label": {
+              "es": "kaixo@goxoexperiences.com",
+              "en": "kaixo@goxoexperiences.com"
+            }
+          }
+        ]
+      },
+      {
+        "heading": {
+          "es": "2. Finalidad de este sitio web",
+          "en": "2. Purpose of this website"
+        },
+        "body": {
+          "es": "Este sitio web presenta los tours privados y las experiencias a medida de GOXO en Bilbao, el País Vasco y Rioja, y permite a los visitantes solicitar información o una propuesta personalizada.\n\nEnviar una consulta no confirma la disponibilidad ni genera una reserva. El itinerario, lo que incluye, el precio total, la forma de pago y las condiciones de reserva y cancelación aplicables se facilitan antes del pago. Las reservas se confirman por escrito.\n\nCuando se muestran precios, estos incluyen los impuestos aplicables. Cualquier condición que afecte al precio de partida anunciado se indica junto a él. El precio final depende del número de participantes y de las opciones acordadas en la propuesta.",
+          "en": "This website presents GOXO’s private tours and tailor-made experiences in Bilbao, the Basque Country and Rioja, and allows visitors to request information or a personal proposal.\n\nSubmitting an enquiry does not confirm availability or create a booking. The itinerary, inclusions, total price, payment arrangements and applicable booking and cancellation conditions are provided before payment. Bookings are confirmed in writing.\n\nWhere prices are displayed, they include applicable taxes. Any conditions affecting the advertised starting price are stated alongside it. The final price depends on the number of participants and the options agreed in the proposal."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
+      },
+      {
+        "heading": {
+          "es": "3. Propiedad intelectual",
+          "en": "3. Intellectual property"
+        },
+        "body": {
+          "es": "Salvo que se indique lo contrario, los textos, fotografías, vídeos y elementos de marca originales de este sitio web pertenecen a GOXO Experiences o a sus respectivos titulares de derechos. El material de terceros se utiliza con el permiso o la licencia correspondiente.\n\nSu reproducción, distribución o uso comercial requiere el permiso del titular de los derechos, salvo en los casos permitidos por la ley. Los créditos y condiciones de licencia aplicables se identifican por separado.",
+          "en": "Unless otherwise stated, the original texts, photographs, videos and branding on this website belong to GOXO Experiences or their respective rights holders. Third-party material is used under the applicable permission or licence.\n\nReproduction, distribution or commercial use requires the rights holder’s permission, except where permitted by law. Any applicable credits and licence conditions are identified separately."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "/credits/",
+            "label": {
+              "es": "Créditos visuales",
+              "en": "Visual credits"
+            }
+          }
+        ]
+      },
+      {
+        "heading": {
+          "es": "4. Uso del sitio web y enlaces externos",
+          "en": "4. Website use and external links"
+        },
+        "body": {
+          "es": "Los visitantes deben utilizar este sitio web de forma lícita y no deben interferir en su funcionamiento ni hacer un uso indebido de sus contenidos o formularios de consulta.\n\nGOXO procura que la información sea exacta y esté actualizada. La disponibilidad y los detalles de cada experiencia se confirman en la propuesta individual. Nada de lo dispuesto en este aviso limita la responsabilidad ni los derechos de los consumidores establecidos por la legislación aplicable.\n\nLos enlaces a sitios web de terceros se ofrecen por comodidad. Dichos sitios tienen sus propias condiciones y políticas de privacidad.",
+          "en": "Visitors must use this website lawfully and must not interfere with its operation or misuse its content or enquiry forms.\n\nGOXO aims to keep the information accurate and up to date. Availability and the details of each experience are confirmed in the individual proposal. Nothing in this notice limits liability or consumer rights established by applicable law.\n\nLinks to third-party websites are provided for convenience. Those websites have their own terms and privacy policies."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
+      },
+      {
+        "heading": {
+          "es": "5. Privacidad y cookies",
+          "en": "5. Privacy and cookies"
+        },
+        "body": {
+          "es": "La información sobre el tratamiento de datos personales está disponible en nuestra Política de privacidad. La información sobre las cookies y tecnologías similares está disponible en nuestra Política de cookies.",
+          "en": "Information about the processing of personal data is available in our Privacy Policy. Information about cookies and similar technologies is available in our Cookie Policy."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "/privacy-policy/",
+            "label": {
+              "es": "Política de privacidad",
+              "en": "Privacy Policy"
+            }
+          },
+          {
+            "href": "/cookie-policy/",
+            "label": {
+              "es": "Política de cookies",
+              "en": "Cookie Policy"
+            }
+          }
+        ]
+      }
+    ]
+  },
   "privacy": {
-    "slug": "privacidad-y-cookies",
+    "slug": "privacy-policy",
     "eyebrow": {
       "es": "TUS DATOS",
       "en": "YOUR DATA"
     },
     "title": {
-      "es": "Privacidad y cookies",
-      "en": "Privacy and cookies"
+      "es": "Política de privacidad",
+      "en": "Privacy Policy"
+    },
+    "updated": {
+      "es": "Última actualización: 25 de noviembre de 2026",
+      "en": "Last updated: 25 November 2026"
     },
     "intro": {
-      "es": "Esta página explica qué datos se tratan cuando visitas goxoexperiences.com o nos escribes, y qué guarda tu navegador mientras navegas por el sitio.",
-      "en": "This page explains what data is handled when you visit goxoexperiences.com or write to us, and what your browser stores while you use the site."
+      "es": "Cómo trata GOXO Experiences los datos personales que compartes a través de este sitio web, por correo electrónico o por teléfono.",
+      "en": "How GOXO Experiences handles the personal data you share through this website, by email or by telephone."
     },
+    "draft": false,
     "sections": [
       {
         "heading": {
-          "es": "Responsable del tratamiento",
-          "en": "Data controller"
+          "es": "¿Quién es el responsable de tus datos?",
+          "en": "Who is responsible for your data?"
         },
         "body": {
-          "es": "GOXO Experiences · [Razón social pendiente de confirmar] · [NIF/CIF pendiente] · [Domicilio fiscal pendiente] · Bilbao, País Vasco, España. Contacto para cuestiones de privacidad: kaixo@goxoexperiences.com.",
-          "en": "GOXO Experiences · [Legal name to be confirmed] · [Tax ID to be confirmed] · [Registered address to be confirmed] · Bilbao, Basque Country, Spain. Contact for privacy matters: kaixo@goxoexperiences.com."
-        }
+          "es": "El responsable del tratamiento es Endika Rojo Alonso, que opera con el nombre comercial GOXO Experiences.\n\nPara cualquier consulta sobre tus datos personales o para ejercer tus derechos, escribe a kaixo@goxoexperiences.com.\n\nLos datos completos de identificación y dirección del negocio están disponibles en nuestro Aviso legal.",
+          "en": "The data controller is Endika Rojo Alonso, trading as GOXO Experiences.\n\nFor questions about your personal data or to exercise your rights, contact kaixo@goxoexperiences.com.\n\nFull business identification and address details are available in our Legal Notice."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "mailto:kaixo@goxoexperiences.com",
+            "label": {
+              "es": "kaixo@goxoexperiences.com",
+              "en": "kaixo@goxoexperiences.com"
+            }
+          },
+          {
+            "href": "/legal-notice/",
+            "label": {
+              "es": "Aviso legal",
+              "en": "Legal Notice"
+            }
+          }
+        ]
       },
       {
         "heading": {
-          "es": "El formulario de contacto",
-          "en": "The contact form"
+          "es": "Información que recogemos",
+          "en": "Information we collect"
         },
         "body": {
-          "es": "El sitio web no tiene servidor propio de almacenamiento de datos ni envía correos automáticamente. Cuando completas el formulario de contacto, tu navegador redacta un mensaje de WhatsApp con los datos que has escrito (nombre, correo, experiencia de interés, fecha, personas e idioma). Ese mensaje solo se envía si tú decides pulsar enviar dentro de tu propia aplicación de WhatsApp. A partir de ese momento, la conversación y los datos que compartas se gestionan a través de WhatsApp, según la política de privacidad de WhatsApp/Meta.",
-          "en": "The website has no data-storage server of its own and does not send emails automatically. When you fill in the contact form, your browser drafts a WhatsApp message with the details you typed (name, email, experience of interest, date, guests and language). That message is only sent if you choose to press send inside your own WhatsApp app. From that point on, the conversation and any data you share are handled through WhatsApp, under WhatsApp/Meta’s own privacy policy."
-        }
+          "es": "Cuando envías una consulta, recogemos la información que nos facilitas, como tu nombre, dirección de correo electrónico, experiencia preferida, fecha aproximada, número de personas, idioma y mensaje.\n\nEl formulario envía tu consulta automáticamente a GOXO por correo electrónico. También puedes contactarnos directamente por correo electrónico o por teléfono.\n\nTe pedimos que no envíes datos de tarjetas de pago, documentos de identidad ni informes médicos a través del formulario general de consultas. Si se necesita alguna gestión concreta, hablaremos contigo sobre qué información es necesaria y cómo facilitarla.\n\nNuestros proveedores de alojamiento web y de correo electrónico también pueden tratar información técnica, como direcciones IP y registros de seguridad, para prestar y proteger sus servicios.",
+          "en": "When you submit an enquiry, we collect the information you provide, such as your name, email address, preferred experience, approximate date, number of guests, language and message.\n\nThe form sends your enquiry automatically to GOXO by email. You can also contact us directly by email or telephone.\n\nPlease do not send payment card details, identity documents or medical records through the general enquiry form. If particular arrangements are needed, we will discuss what information is necessary and how to provide it.\n\nOur website and email providers may also process technical information, such as IP addresses and security logs, to deliver and protect their services."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
-          "es": "Correo electrónico y WhatsApp directo",
-          "en": "Direct email and WhatsApp"
+          "es": "Para qué usamos tu información",
+          "en": "Why we use your information"
         },
         "body": {
-          "es": "Si nos escribes directamente a kaixo@goxoexperiences.com o por WhatsApp, trataremos los datos que nos facilites (nombre, contacto, detalles de tu consulta) únicamente para responderte y, si procede, preparar y gestionar tu experiencia. Conservamos esa conversación mientras sea necesaria para atenderte y durante el plazo exigido por la normativa fiscal y de consumo.",
-          "en": "If you write to us directly at kaixo@goxoexperiences.com or on WhatsApp, we will process the details you give us (name, contact, enquiry details) only to reply to you and, where applicable, to prepare and manage your experience. We keep that conversation for as long as needed to assist you and for the period required by tax and consumer regulations."
-        }
+          "es": "Utilizamos tu información para las siguientes finalidades:",
+          "en": "We use your information for the following purposes:"
+        },
+        "list": [
+          {
+            "es": "Consultas y propuestas: para responder a tus preguntas y preparar la experiencia que nos has solicitado. Cuando tu consulta se refiere a una posible reserva, la base jurídica es la aplicación, a petición tuya, de medidas precontractuales.",
+            "en": "Enquiries and proposals: to answer your questions and prepare an experience you have requested. Where your enquiry concerns a potential booking, the legal basis is taking steps at your request before entering into a contract."
+          },
+          {
+            "es": "Reservas: para organizar y prestar la experiencia acordada, comunicarte los detalles prácticos y gestionar los pagos. La base jurídica es la ejecución del contrato.",
+            "en": "Bookings: to organise and deliver the agreed experience, communicate practical details and manage payments. The legal basis is performance of the contract."
+          },
+          {
+            "es": "Obligaciones legales: para llevar los registros contables obligatorios y atender los requerimientos legítimos de las autoridades.",
+            "en": "Legal obligations: to maintain required accounting records and respond to lawful requests from authorities."
+          },
+          {
+            "es": "Correspondencia general y seguridad: para atender otros mensajes y proteger nuestro sitio web y nuestras comunicaciones, sobre la base de nuestro interés legítimo en gestionar el negocio y garantizar su seguridad.",
+            "en": "General correspondence and security: to handle other messages and protect our website and communications, based on our legitimate interests in operating and securing the business."
+          }
+        ],
+        "after": {
+          "es": "Los campos marcados como obligatorios son necesarios para responder a tu consulta. Sin esa información, es posible que no podamos atender tu solicitud.",
+          "en": "Fields marked as required are needed to respond to your enquiry. Without that information, we may be unable to deal with your request."
+        },
+        "links": []
+      },
+      {
+        "heading": {
+          "es": "Newsletter",
+          "en": "Newsletter"
+        },
+        "body": {
+          "es": "Si decides suscribirte por separado, utilizamos tu dirección de correo electrónico para enviarte novedades, promociones y ofertas especiales de GOXO. La base jurídica es tu consentimiento.\n\nLa suscripción es opcional y no es necesaria para hacer una consulta ni para reservar una experiencia. Puedes retirar tu consentimiento en cualquier momento mediante el enlace para darte de baja incluido en nuestros correos o contactando con nosotros. La retirada no afecta al tratamiento realizado lícitamente antes de ese momento.",
+          "en": "If you separately choose to subscribe, we use your email address to send GOXO news, promotions and special offers. This is based on your consent.\n\nSubscribing is optional and is not required to make an enquiry or book an experience. You can withdraw your consent at any time through the unsubscribe link in our emails or by contacting us. Withdrawal does not affect processing carried out lawfully before that point."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
+      },
+      {
+        "heading": {
+          "es": "¿Quién recibe tu información?",
+          "en": "Who receives your information?"
+        },
+        "body": {
+          "es": "Nuestros proveedores de alojamiento web, correo electrónico y envío de formularios tratan la información en la medida necesaria para el funcionamiento del sitio web y la gestión de las comunicaciones, conforme a los acuerdos contractuales aplicables.\n\nAl organizar una reserva, podemos compartir la información mínima necesaria con los guías, establecimientos y otros proveedores que participen en la experiencia acordada. También podemos facilitar información a asesores profesionales o a las autoridades públicas cuando sea necesario y lícito.\n\nNo vendemos tus datos personales.",
+          "en": "Our hosting, email and form-delivery providers process information as necessary to operate the website and handle communications, under the applicable contractual arrangements.\n\nWhen organising a booking, we may share the minimum necessary information with the guides, venues and other providers involved in your agreed experience. Information may also be provided to professional advisers or public authorities where necessary and lawful.\n\nWe do not sell your personal data."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
+      },
+      {
+        "heading": {
+          "es": "Cuánto tiempo conservamos tu información",
+          "en": "How long we keep your information"
+        },
+        "body": {
+          "es": "La información de las consultas se conserva durante el tiempo necesario para atender tu solicitud y su posible seguimiento. Los registros de reservas y contables se conservan durante los plazos exigidos por la legislación aplicable y, cuando sea necesario, para formular, ejercer o defender reclamaciones. Cuando los registros se conservan únicamente con esos fines, el acceso a ellos queda restringido.\n\nLa información de la newsletter se conserva hasta que te des de baja o la lista de correo deje de utilizarse. Podemos conservar un registro limitado del consentimiento y de su retirada cuando sea necesario para demostrar el cumplimiento y respetar tus preferencias.",
+          "en": "Enquiry information is retained for as long as needed to handle your request and any related follow-up. Booking and accounting records are retained for the periods required by applicable law and, where necessary, to establish, exercise or defend legal claims. Access is restricted where records are retained solely for those purposes.\n\nNewsletter information is retained until you unsubscribe or the mailing list is discontinued. We may retain a limited record of consent and withdrawal where necessary to demonstrate compliance and respect your preferences."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -50,39 +286,245 @@
           "en": "Your rights"
         },
         "body": {
-          "es": "Puedes acceder, rectificar o suprimir tus datos, así como oponerte al tratamiento, solicitar su limitación o su portabilidad, escribiendo a kaixo@goxoexperiences.com. También tienes derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (aepd.es).",
-          "en": "You can access, correct or delete your data, object to its processing, or request its restriction or portability, by writing to kaixo@goxoexperiences.com. You also have the right to lodge a complaint with the Spanish Data Protection Agency (aepd.es)."
-        }
+          "es": "Cuando proceda, puedes solicitar el acceso a tus datos, su rectificación o supresión, la limitación de su tratamiento o su portabilidad. También puedes oponerte al tratamiento basado en el interés legítimo y retirar tu consentimiento cuando el tratamiento se base en él.\n\nEscribe a kaixo@goxoexperiences.com para ejercer estos derechos. Si es necesario, podemos pedirte información proporcionada para verificar tu identidad.\n\nPuedes presentar una reclamación ante la Agencia Española de Protección de Datos en www.aepd.es.",
+          "en": "Where applicable, you can request access to, correction or deletion of your data, restriction of processing or data portability. You can also object to processing based on legitimate interests and withdraw consent where processing relies on it.\n\nContact kaixo@goxoexperiences.com to exercise these rights. We may request proportionate information to verify your identity where necessary.\n\nYou may lodge a complaint with the Spanish Data Protection Agency at www.aepd.es."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "mailto:kaixo@goxoexperiences.com",
+            "label": {
+              "es": "kaixo@goxoexperiences.com",
+              "en": "kaixo@goxoexperiences.com"
+            }
+          },
+          {
+            "href": "https://www.aepd.es",
+            "label": {
+              "es": "www.aepd.es",
+              "en": "www.aepd.es"
+            }
+          }
+        ]
       },
       {
         "heading": {
-          "es": "Cookies y almacenamiento local",
-          "en": "Cookies and local storage"
+          "es": "Cookies",
+          "en": "Cookies"
         },
         "body": {
-          "es": "El sitio no utiliza cookies de publicidad ni de seguimiento de terceros, ni herramientas de analítica. Guarda dos preferencias técnicas en el almacenamiento local de tu navegador: el idioma elegido (español o inglés) y si has pausado las animaciones. Son datos estrictamente necesarios para el funcionamiento del sitio, se quedan en tu propio dispositivo y no se comparten con ningún servidor.",
-          "en": "The site does not use advertising or third-party tracking cookies, nor analytics tools. It stores two technical preferences in your browser’s local storage: your chosen language (Spanish or English) and whether you have paused animations. These are strictly necessary for the site to work, stay on your own device and are not shared with any server."
-        }
+          "es": "La información sobre las cookies y tecnologías similares se encuentra en nuestra Política de cookies, disponible por separado.",
+          "en": "Details of cookies and similar technologies are provided in our separate Cookie Policy."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "/cookie-policy/",
+            "label": {
+              "es": "Política de cookies",
+              "en": "Cookie Policy"
+            }
+          }
+        ]
       },
       {
         "heading": {
-          "es": "El editor de demostración",
-          "en": "The demonstration editor"
+          "es": "Actualizaciones",
+          "en": "Updates"
         },
         "body": {
-          "es": "La página /admin/ es una herramienta de demostración para el equipo de GOXO. Guarda su contenido únicamente en el almacenamiento local del navegador de quien la usa; no está pensada para datos de clientes ni es accesible a otros visitantes del sitio.",
-          "en": "The /admin/ page is a demonstration tool for the GOXO team. It stores its content only in the local storage of the browser using it; it is not meant for customer data and is not accessible to other site visitors."
-        }
+          "es": "Actualizaremos esta política cuando cambie el tratamiento que realizamos. Cuando sea obligatorio, te facilitaremos información adicional o te pediremos el consentimiento antes de utilizar tu información para una nueva finalidad.",
+          "en": "We will update this policy when our processing changes. Where required, we will provide further information or request consent before using your information for a new purpose."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
+      }
+    ]
+  },
+  "cookies": {
+    "slug": "cookie-policy",
+    "eyebrow": {
+      "es": "COOKIES",
+      "en": "COOKIES"
+    },
+    "title": {
+      "es": "Política de cookies",
+      "en": "Cookie Policy"
+    },
+    "updated": {
+      "es": "Última actualización: 25 de noviembre de 2026",
+      "en": "Last updated: 25 November 2026"
+    },
+    "intro": {
+      "es": "Qué son las cookies y las tecnologías similares, cuáles utiliza este sitio web y cómo puedes gestionarlas.",
+      "en": "What cookies and similar technologies are, which ones this website uses and how you can manage them."
+    },
+    "draft": false,
+    "sections": [
+      {
+        "heading": {
+          "es": "1. ¿Qué son las cookies?",
+          "en": "1. What are cookies?"
+        },
+        "body": {
+          "es": "Las cookies son pequeños archivos que se guardan en tu dispositivo cuando visitas un sitio web. Pueden servir para funciones esenciales, recordar tus preferencias u ofrecer información sobre cómo se utiliza un sitio web.\n\nOtras tecnologías similares, como el almacenamiento local, también pueden guardar información en tu navegador. Esta política se aplica también a esas tecnologías cuando corresponda.",
+          "en": "Cookies are small files stored on your device when you visit a website. They can support essential functions, remember your preferences or provide information about how a website is used.\n\nSimilar technologies, such as local storage, may also save information in your browser. This policy covers these technologies where relevant."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
-          "es": "Cambios en esta política",
-          "en": "Changes to this policy"
+          "es": "2. Tipos de cookies",
+          "en": "2. Types of cookies"
         },
         "body": {
-          "es": "Podemos actualizar esta información si cambian los servicios del sitio web. La versión vigente es siempre la publicada en esta página.",
-          "en": "We may update this information if the website’s services change. The version in force is always the one published on this page."
-        }
+          "es": "Las cookies pueden clasificarse según su finalidad:",
+          "en": "Cookies can be classified according to their purpose:"
+        },
+        "list": [
+          {
+            "es": "Cookies técnicas o necesarias: permiten las funciones y los servicios del sitio web solicitados por el visitante.",
+            "en": "Technical or necessary cookies: support website functions and services requested by the visitor."
+          },
+          {
+            "es": "Cookies de preferencias: recuerdan elecciones como el idioma o los ajustes de visualización.",
+            "en": "Preference cookies: remember choices such as language or display settings."
+          },
+          {
+            "es": "Cookies de análisis: ayudan a medir el uso del sitio web y a entender cómo interactúan los visitantes con sus páginas.",
+            "en": "Analytics cookies: help measure website use and understand how visitors interact with its pages."
+          },
+          {
+            "es": "Cookies publicitarias: permiten la publicidad y, en algunos casos, contenidos personalizados.",
+            "en": "Advertising cookies: support advertising and, in some cases, personalised content."
+          }
+        ],
+        "after": {
+          "es": "Las cookies pueden instalarlas el propio sitio web o un proveedor externo. Las cookies de sesión caducan cuando termina la sesión de navegación; las cookies persistentes se mantienen durante un periodo determinado.\n\nEstas categorías son explicaciones generales y no significan que GOXO utilice todos los tipos.",
+          "en": "Cookies may be set by the website itself or by a third-party provider. Session cookies expire when the browsing session ends; persistent cookies remain for a specified period.\n\nThese categories are general explanations and do not mean that GOXO uses every type."
+        },
+        "links": []
+      },
+      {
+        "heading": {
+          "es": "3. Tecnologías que utiliza GOXO",
+          "en": "3. Technologies used by GOXO"
+        },
+        "body": {
+          "es": "Este sitio web utiliza el almacenamiento del navegador para recordar tus preferencias de idioma y de animación. No utiliza cookies publicitarias ni de seguimiento. Puedes eliminar las preferencias guardadas desde los ajustes de tu navegador. Para obtener información sobre los datos personales, consulta nuestra Política de privacidad.\n\nEl vídeo de la página de inicio está alojado directamente como un archivo del sitio web, y no mediante un reproductor integrado de YouTube o Vimeo.",
+          "en": "This website uses browser storage to remember your language and animation preferences. It does not use advertising or tracking cookies. You can remove saved preferences through your browser settings. For information about personal data, please read our Privacy Policy.\n\nThe homepage video is hosted directly as a website file, rather than through an embedded YouTube or Vimeo player."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "/privacy-policy/",
+            "label": {
+              "es": "Política de privacidad",
+              "en": "Privacy Policy"
+            }
+          }
+        ]
+      },
+      {
+        "heading": {
+          "es": "4. Consentimiento y preferencias",
+          "en": "4. Consent and preferences"
+        },
+        "body": {
+          "es": "Las tecnologías exentas del requisito de consentimiento pueden funcionar sin pedir permiso.\n\nCuando el consentimiento es obligatorio, las tecnologías correspondientes permanecen desactivadas hasta que las aceptes. Puedes aceptar o rechazar las cookies opcionales y cambiar tus preferencias desde la configuración de cookies del sitio web.\n\nLa simple navegación por el sitio web no constituye consentimiento. Rechazar las cookies opcionales no te impide acceder a las funciones principales del sitio web ni contactar con GOXO.",
+          "en": "Technologies that are exempt from consent requirements may operate without asking for permission.\n\nWhere consent is required, the relevant technologies remain disabled until you accept them. You can accept or reject optional cookies and change your preferences through the website’s cookie settings.\n\nSimply browsing the website does not constitute consent. Rejecting optional cookies does not prevent you from accessing the core website or contacting GOXO."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
+      },
+      {
+        "heading": {
+          "es": "5. Gestión de las cookies desde tu navegador",
+          "en": "5. Managing cookies through your browser"
+        },
+        "body": {
+          "es": "Puedes utilizar los ajustes de tu navegador para bloquear o eliminar las cookies y borrar el almacenamiento local. Encontrarás las instrucciones en la sección de ayuda de tu navegador.\n\nEliminar el almacenamiento del sitio web puede borrar las preferencias guardadas. Bloquear determinadas tecnologías puede afectar a las funciones que dependen de ellas.",
+          "en": "You can use your browser settings to block or delete cookies and clear local storage. Instructions are available in your browser’s help section.\n\nDeleting website storage may remove saved preferences. Blocking certain technologies may affect the functions they support."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
+      },
+      {
+        "heading": {
+          "es": "6. Datos personales",
+          "en": "6. Personal data"
+        },
+        "body": {
+          "es": "Para obtener información sobre el titular del sitio web, el tratamiento de los datos personales y tus derechos, consulta nuestra Política de privacidad.",
+          "en": "For information about the website owner, the processing of personal data and your rights, please read our Privacy Policy."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "/privacy-policy/",
+            "label": {
+              "es": "Política de privacidad",
+              "en": "Privacy Policy"
+            }
+          }
+        ]
+      },
+      {
+        "heading": {
+          "es": "7. Actualizaciones y contacto",
+          "en": "7. Updates and contact"
+        },
+        "body": {
+          "es": "Esta política se actualizará cuando cambien las tecnologías que utiliza el sitio web. Cuando sea obligatorio, te pediremos el consentimiento antes de activar nuevas tecnologías opcionales.\n\nPara cualquier consulta, contacta con Endika Rojo Alonso, que opera con el nombre comercial GOXO Experiences, en kaixo@goxoexperiences.com.",
+          "en": "This policy will be updated when the technologies used on the website change. Where required, we will request your consent before activating new optional technologies.\n\nFor questions, contact Endika Rojo Alonso, trading as GOXO Experiences, at kaixo@goxoexperiences.com."
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "mailto:kaixo@goxoexperiences.com",
+            "label": {
+              "es": "kaixo@goxoexperiences.com",
+              "en": "kaixo@goxoexperiences.com"
+            }
+          }
+        ]
       }
     ]
   },
@@ -96,10 +538,15 @@
       "es": "Términos y condiciones",
       "en": "Terms and conditions"
     },
+    "updated": {
+      "es": "",
+      "en": ""
+    },
     "intro": {
       "es": "Estas condiciones se aplican a las experiencias de un día y a los programas de varios días reservados directamente con GOXO Experiences. Versión del 12 de noviembre de 2026.",
       "en": "These terms apply to day experiences and multi-day programmes booked directly with GOXO Experiences. Version of 12 November 2026."
     },
+    "draft": false,
     "sections": [
       {
         "heading": {
@@ -109,7 +556,13 @@
         "body": {
           "es": "El titular es Endika Rojo Alonso, que opera como GOXO Experiences, con NIF 78957834F y con la dirección y los datos de contacto indicados en el Aviso legal. Estas condiciones se aplican a las experiencias de un día y a los programas de varios días reservados directamente con GOXO. Tu propuesta confirmada indica la fecha, la hora de inicio, las personas, el itinerario, la duración, el punto de encuentro, lo que incluye, las opciones, el precio total con los impuestos aplicables y la forma de pago.\n\nTu tour es privado para tu grupo. Los museos, bodegas, restaurantes y actividades pueden tener otros visitantes salvo que se confirme un acceso exclusivo. El transporte, las entradas, las comidas y las bebidas solo están incluidos cuando así se indica. Enviar una consulta o un formulario no confirma la disponibilidad ni una reserva.",
           "en": "The operator is Endika Rojo Alonso, trading as GOXO Experiences, Spanish tax number 78957834F, with the address and contact details in the Legal Notice. These terms concern day experiences and multi-day programmes booked directly with GOXO. Your confirmed proposal states the date, start time, guests, itinerary, duration, meeting point, inclusions, options, total price including applicable taxes and payment method.\n\nYour tour is private to your group. Museums, wineries, restaurants and activities may include other visitors unless exclusive access is confirmed. Transport, tickets, meals and drinks are included only where specified. Sending an enquiry or form does not confirm availability or a booking."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -119,7 +572,13 @@
         "body": {
           "es": "GOXO comprueba la disponibilidad y facilita la propuesta y las condiciones antes de solicitar el pago. Las experiencias de un día se pagan íntegramente para confirmarlas, mediante la forma de pago indicada en la propuesta. Una reserva queda confirmada cuando GOXO confirma por escrito su aceptación y la recepción del pago requerido. Si se recibe el pago pero la reserva no puede aceptarse, se reembolsará íntegramente. No envíes los datos completos de tu tarjeta por correo electrónico ni a través del formulario general de consulta.\n\nTu confirmación, el itinerario y las condiciones aplicables se envían por correo electrónico para que los conserves. Los cambios posteriores en el sitio web no modifican una reserva ya confirmada. Las reservas a través de agencias o plataformas deben identificar al vendedor y las condiciones aplicables antes del pago; no se añadirán después penalizaciones contradictorias.",
           "en": "GOXO checks availability and provides the proposal and terms before requesting payment. Day experiences are paid in full to confirm, using the method stated in the proposal. A booking is confirmed when GOXO confirms acceptance and receipt of the required payment in writing. If payment is received but the booking cannot be accepted, it will be refunded in full. Do not send full card details by email or through the general enquiry form.\n\nYour confirmation, itinerary and applicable terms are sent by email for you to keep. Later website changes do not amend an existing confirmed booking. Agency or platform bookings must identify the seller and applicable terms before payment; contradictory penalties will not be added afterwards."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -129,7 +588,13 @@
         "body": {
           "es": "Escribe a kaixo@goxoexperiences.com indicando tu nombre, la referencia de la reserva y la fecha del servicio. La hora de cancelación es la de recepción del correo, no la hora en que GOXO responda después. La antelación se cuenta respecto a la hora de inicio confirmada, en hora local de Bilbao (Europe/Madrid).\n\nCon al menos 168 horas de antelación: se reembolsará el importe pagado, descontando un cargo de gestión de 25 € por reserva, no por persona, y el coste real no recuperable de las entradas o reservas de terceros ya adquiridas, siempre que su importe y sus condiciones no reembolsables se hayan informado y aceptado antes del pago. Cualquier importe recuperado del proveedor se te devolverá. Con menos de 168 horas pero al menos 48 horas: se aplica un cargo de cancelación del 50 % del precio total. Con menos de 48 horas o en caso de no presentarse: el cargo es del 100 %. Los cargos de gestión y los costes de proveedores están incluidos dentro de los cargos del 50 % y del 100 % y no se suman a ellos. El total de los cargos no superará el precio contratado. Los derechos legales imperativos no se ven afectados.\n\nNo se cobrarán las entradas aún no adquiridas ni los costes recuperados de los proveedores. No se añadirán comisiones de pago no informadas. Los servicios especiales que requieran condiciones distintas deberán tener condiciones claras y proporcionadas, aceptadas antes del pago. No se anunciará la cancelación gratuita cuando se apliquen deducciones.",
           "en": "Email kaixo@goxoexperiences.com with your name and booking reference and service date. Cancellation time is the time the email is received, not the time GOXO later replies. Notice is measured against the confirmed start time in Bilbao local time, Europe/Madrid.\n\nAt least 168 hours before the start: the amount paid will be refunded less a €25 administration charge per booking, not per person, and the actual non-recoverable cost of third-party tickets or reservations already purchased, provided their amount and non-refundable terms were disclosed and accepted before payment. Any amount recovered from the supplier will be passed back to you. Less than 168 hours but at least 48 hours: a cancellation charge of 50% of the total price applies. Less than 48 hours or a no-show: the charge is 100%. Administration charges and supplier costs are included within the 50% and 100% charges and are not added on top. Total charges will not exceed the contracted price. Mandatory legal rights remain unaffected.\n\nTickets not yet purchased and costs recovered from suppliers will not be charged. Undisclosed payment fees will not be added. Special arrangements requiring different conditions must have clear, proportionate terms accepted before payment. Free cancellation will not be advertised where deductions apply."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -139,7 +604,13 @@
         "body": {
           "es": "Los cambios solicitados dependen de la disponibilidad y de los costes que se expliquen con antelación. Un cambio de fecha o de personas no queda confirmado hasta que se acepta por escrito. Si no hay disponibilidad, se mantiene la reserva original o se aplican sus condiciones de cancelación. La llegada tarde puede acortar una experiencia cuando reservas posteriores o citas con proveedores impidan prolongarla. GOXO intentará contactar contigo y buscar una solución; el retraso no elimina automáticamente todos los derechos del consumidor.\n\nComenta tus necesidades alimentarias, de movilidad y de actividad antes de reservar para poder comprobar las opciones y sus limitaciones. No se puede garantizar comida libre de contaminación cruzada ni accesibilidad universal. Los menores deben ir acompañados de un adulto responsable; las edades, las restricciones y el transporte se acuerdan para cada servicio. Los derechos imperativos del consumidor no se ven afectados.",
           "en": "Requested changes depend on availability and any costs explained in advance. A date or guest change is not confirmed until accepted in writing. If unavailable, the original booking remains or its cancellation terms apply. Late arrival may shorten an experience where later bookings or supplier appointments prevent an extension. GOXO will try to contact you and find a solution; lateness does not automatically remove all consumer rights.\n\nPlease discuss dietary, mobility and activity requirements before booking so that options and limitations can be checked. Cross-contact-free food or universal accessibility cannot be guaranteed. Children must be accompanied by a responsible adult; ages, restrictions and transport arrangements are agreed for the service. Mandatory consumer rights remain unaffected."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -149,7 +620,13 @@
         "body": {
           "es": "La lluvia habitual no cancela automáticamente una experiencia que pueda realizarse con seguridad. Si las condiciones impiden el servicio, GOXO ofrecerá una alternativa adecuada u otra fecha, sin imponerla. Si GOXO cancela antes del inicio y no aceptas la alternativa, se reembolsará íntegramente el servicio no prestado, sin limitar otros derechos legales. Las incidencias que surjan durante una experiencia se valoran según su alcance y la legislación aplicable; no se excluye con carácter general la responsabilidad por los proveedores incluidos en tu contrato.\n\nUna enfermedad, una incidencia con un vuelo u otras circunstancias personales no garantizan automáticamente un reembolso. Se estudiarán soluciones y se respetarán los derechos legales aplicables. No se solicitan diagnósticos médicos a través del formulario general de consulta. Puede ser recomendable contratar un seguro de viaje adecuado, pero no se presume incluido.",
           "en": "Ordinary rain does not automatically cancel an experience that can operate safely. If conditions prevent the service, GOXO will offer a suitable alternative or another date without imposing it. If GOXO cancels before the start and you do not accept the alternative, the unprovided service will be refunded in full, without limiting other legal rights. Issues arising during an experience are assessed according to their extent and applicable law; responsibility for suppliers included in your contract is not generally excluded.\n\nIllness, flight disruption or other personal circumstances do not automatically guarantee a refund. Solutions will be considered and applicable legal rights respected. Medical diagnoses are not requested through the general enquiry form. Appropriate travel insurance may be advisable but is not assumed to be included."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -159,7 +636,13 @@
         "body": {
           "es": "En los servicios de ocio con fecha determinada incluidos en el artículo 103.l) del Real Decreto Legislativo 1/2007, no se aplica el derecho general de desistimiento de 14 días. En su lugar se aplican las condiciones de cancelación informadas y los derechos legales imperativos. Esta excepción no abarca automáticamente los bonos sin fecha ni otro tipo de operaciones.\n\nEnvía tus reclamaciones a kaixo@goxoexperiences.com. Se pondrán a tu disposición las hojas oficiales de reclamación aplicables y puedes dirigirte a la autoridad competente en materia de consumo o de turismo. GOXO no declara estar adherida a un sistema arbitral salvo que se haya adherido. Los tribunales competentes se determinan conforme a la ley, sin exigir a los consumidores que renuncien a sus derechos.",
           "en": "For dated leisure services within Article 103(l) of Spanish Royal Legislative Decree 1/2007, the general 14-day withdrawal right does not apply. The disclosed cancellation terms and mandatory legal rights apply instead. This exception does not automatically cover undated vouchers or other types of transaction.\n\nPlease send complaints to kaixo@goxoexperiences.com. Applicable official complaint forms will be made available and you may contact the competent consumer or tourism authority. GOXO does not claim arbitration membership unless it has joined. Competent courts are determined by law, without requiring consumers to waive their rights."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -169,7 +652,13 @@
         "body": {
           "es": "Estos programas se presupuestan de forma individual. Se abona un anticipo del 30 % al confirmar y el 70 % restante 15 días antes del inicio. Las reservas realizadas con menos de 15 días de antelación requieren el pago completo al confirmar. Cualquier anticipo mayor o plazo anterior exigido por un proveedor debe informarse y aceptarse en la propuesta antes del pago. El anticipo forma parte del precio y no es automáticamente no reembolsable.\n\nLa escala comercial de cancelación aprobada, calculada sobre el precio total, es: con 30 días o más antes del inicio, 50 € por reserva más los costes de terceros informados y aceptados previamente que sean realmente no recuperables; de 15 a menos de 30 días, 30 %; de 7 a menos de 15 días, 50 %; con menos de 7 días o en caso de no presentarse, 100 %. Los costes de gestión y de proveedores están incluidos dentro de estos porcentajes y no se suman a ellos. El total de los cargos no superará el precio contratado.\n\nEn cancelaciones parciales o cuando participen menos personas, solo se recalculan los servicios afectados, manteniendo los costes fijos necesarios y los compromisos no recuperables aplicables; no se penaliza automáticamente todo el programa. Los reembolsos de proveedores se abonarán, y se tendrán en cuenta los ahorros y los ingresos alternativos cuando lo exija la ley. La tabla de las experiencias de un día no se aplica automáticamente. Si un programa constituye un viaje combinado, la información, las garantías, las responsabilidades y los derechos exigidos deben facilitarse antes de contratar.",
           "en": "These programmes are quoted individually. A 30% advance payment is due on confirmation, with the remaining 70% due 15 days before the start. Bookings made less than 15 days before the start require full payment on confirmation. Any larger advance payment or earlier deadline required by a supplier must be disclosed and accepted in the proposal before payment. The advance payment forms part of the price and is not automatically non-refundable.\n\nThe approved commercial cancellation scale, based on the total price, is: 30 days or more before the start, €50 per booking plus previously disclosed and accepted third-party costs that are genuinely non-recoverable; 15 to less than 30 days, 30%; 7 to less than 15 days, 50%; less than 7 days or a no-show, 100%. Administration and supplier costs are included within these percentages and are not added on top. Total charges will not exceed the contracted price.\n\nFor partial cancellations or fewer participants, only the affected services are recalculated, retaining necessary fixed costs and applicable non-recoverable commitments; the whole programme is not automatically penalised. Supplier refunds will be credited, and savings and alternative income will be taken into account where required by law. The day-experience table does not automatically apply. If a programme constitutes a package travel arrangement, the required information, guarantees, responsibilities and rights must be provided before contracting."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -180,13 +669,20 @@
           "es": "Los textos, fotografías e imágenes del sitio son propiedad de GOXO Experiences o se usan con licencia; puedes consultar las fuentes en Créditos visuales. No está permitido reproducirlos sin autorización, salvo el uso personal y no comercial.",
           "en": "The site’s text, photographs and images belong to GOXO Experiences or are used under licence; sources are listed in Visual credits. Reproducing them without authorisation is not permitted, except for personal, non-commercial use."
         },
-        "link": {
-          "href": "/creditos/",
-          "label": {
-            "es": "Ver créditos visuales ↗",
-            "en": "See visual credits ↗"
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "/creditos/",
+            "label": {
+              "es": "Ver créditos visuales ↗",
+              "en": "See visual credits ↗"
+            }
           }
-        }
+        ]
       },
       {
         "heading": {
@@ -196,7 +692,13 @@
         "body": {
           "es": "Las condiciones aplicables se facilitan antes del pago y se envían con la confirmación. Conservamos la versión aceptada por cada cliente; las actualizaciones posteriores de esta página no modifican una reserva ya confirmada.",
           "en": "The applicable terms are provided before payment and sent with the confirmation. We keep the version accepted by each guest; later updates to this page do not amend a booking that has already been confirmed."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       }
     ]
   },
@@ -210,10 +712,15 @@
       "es": "Política de cancelación",
       "en": "Cancellation policy"
     },
+    "updated": {
+      "es": "",
+      "en": ""
+    },
     "intro": {
       "es": "Cómo funcionan la confirmación, los cambios y las cancelaciones de las experiencias de un día y de los programas de varios días reservados directamente con GOXO Experiences. Versión del 12 de noviembre de 2026.",
       "en": "How confirmation, changes and cancellations work for day experiences and multi-day programmes booked directly with GOXO Experiences. Version of 12 November 2026."
     },
+    "draft": false,
     "sections": [
       {
         "heading": {
@@ -223,7 +730,13 @@
         "body": {
           "es": "GOXO comprueba la disponibilidad y facilita la propuesta y las condiciones antes de solicitar el pago. Las experiencias de un día se pagan íntegramente para confirmarlas, mediante la forma de pago indicada en la propuesta. Una reserva queda confirmada cuando GOXO confirma por escrito su aceptación y la recepción del pago requerido. Si se recibe el pago pero la reserva no puede aceptarse, se reembolsará íntegramente. No envíes los datos completos de tu tarjeta por correo electrónico ni a través del formulario general de consulta.\n\nTu confirmación, el itinerario y las condiciones aplicables se envían por correo electrónico para que los conserves. Los cambios posteriores en el sitio web no modifican una reserva ya confirmada. Las reservas a través de agencias o plataformas deben identificar al vendedor y las condiciones aplicables antes del pago; no se añadirán después penalizaciones contradictorias.",
           "en": "GOXO checks availability and provides the proposal and terms before requesting payment. Day experiences are paid in full to confirm, using the method stated in the proposal. A booking is confirmed when GOXO confirms acceptance and receipt of the required payment in writing. If payment is received but the booking cannot be accepted, it will be refunded in full. Do not send full card details by email or through the general enquiry form.\n\nYour confirmation, itinerary and applicable terms are sent by email for you to keep. Later website changes do not amend an existing confirmed booking. Agency or platform bookings must identify the seller and applicable terms before payment; contradictory penalties will not be added afterwards."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -233,7 +746,13 @@
         "body": {
           "es": "Escribe a kaixo@goxoexperiences.com indicando tu nombre, la referencia de la reserva y la fecha del servicio. La hora de cancelación es la de recepción del correo, no la hora en que GOXO responda después. La antelación se cuenta respecto a la hora de inicio confirmada, en hora local de Bilbao (Europe/Madrid).\n\nCon al menos 168 horas de antelación: se reembolsará el importe pagado, descontando un cargo de gestión de 25 € por reserva, no por persona, y el coste real no recuperable de las entradas o reservas de terceros ya adquiridas, siempre que su importe y sus condiciones no reembolsables se hayan informado y aceptado antes del pago. Cualquier importe recuperado del proveedor se te devolverá. Con menos de 168 horas pero al menos 48 horas: se aplica un cargo de cancelación del 50 % del precio total. Con menos de 48 horas o en caso de no presentarse: el cargo es del 100 %. Los cargos de gestión y los costes de proveedores están incluidos dentro de los cargos del 50 % y del 100 % y no se suman a ellos. El total de los cargos no superará el precio contratado. Los derechos legales imperativos no se ven afectados.\n\nNo se cobrarán las entradas aún no adquiridas ni los costes recuperados de los proveedores. No se añadirán comisiones de pago no informadas. Los servicios especiales que requieran condiciones distintas deberán tener condiciones claras y proporcionadas, aceptadas antes del pago. No se anunciará la cancelación gratuita cuando se apliquen deducciones.",
           "en": "Email kaixo@goxoexperiences.com with your name and booking reference and service date. Cancellation time is the time the email is received, not the time GOXO later replies. Notice is measured against the confirmed start time in Bilbao local time, Europe/Madrid.\n\nAt least 168 hours before the start: the amount paid will be refunded less a €25 administration charge per booking, not per person, and the actual non-recoverable cost of third-party tickets or reservations already purchased, provided their amount and non-refundable terms were disclosed and accepted before payment. Any amount recovered from the supplier will be passed back to you. Less than 168 hours but at least 48 hours: a cancellation charge of 50% of the total price applies. Less than 48 hours or a no-show: the charge is 100%. Administration charges and supplier costs are included within the 50% and 100% charges and are not added on top. Total charges will not exceed the contracted price. Mandatory legal rights remain unaffected.\n\nTickets not yet purchased and costs recovered from suppliers will not be charged. Undisclosed payment fees will not be added. Special arrangements requiring different conditions must have clear, proportionate terms accepted before payment. Free cancellation will not be advertised where deductions apply."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -243,7 +762,13 @@
         "body": {
           "es": "Estos programas se presupuestan de forma individual. Se abona un anticipo del 30 % al confirmar y el 70 % restante 15 días antes del inicio. Las reservas realizadas con menos de 15 días de antelación requieren el pago completo al confirmar. Cualquier anticipo mayor o plazo anterior exigido por un proveedor debe informarse y aceptarse en la propuesta antes del pago. El anticipo forma parte del precio y no es automáticamente no reembolsable.\n\nLa escala comercial de cancelación aprobada, calculada sobre el precio total, es: con 30 días o más antes del inicio, 50 € por reserva más los costes de terceros informados y aceptados previamente que sean realmente no recuperables; de 15 a menos de 30 días, 30 %; de 7 a menos de 15 días, 50 %; con menos de 7 días o en caso de no presentarse, 100 %. Los costes de gestión y de proveedores están incluidos dentro de estos porcentajes y no se suman a ellos. El total de los cargos no superará el precio contratado.\n\nEn cancelaciones parciales o cuando participen menos personas, solo se recalculan los servicios afectados, manteniendo los costes fijos necesarios y los compromisos no recuperables aplicables; no se penaliza automáticamente todo el programa. Los reembolsos de proveedores se abonarán, y se tendrán en cuenta los ahorros y los ingresos alternativos cuando lo exija la ley. La tabla de las experiencias de un día no se aplica automáticamente. Si un programa constituye un viaje combinado, la información, las garantías, las responsabilidades y los derechos exigidos deben facilitarse antes de contratar.",
           "en": "These programmes are quoted individually. A 30% advance payment is due on confirmation, with the remaining 70% due 15 days before the start. Bookings made less than 15 days before the start require full payment on confirmation. Any larger advance payment or earlier deadline required by a supplier must be disclosed and accepted in the proposal before payment. The advance payment forms part of the price and is not automatically non-refundable.\n\nThe approved commercial cancellation scale, based on the total price, is: 30 days or more before the start, €50 per booking plus previously disclosed and accepted third-party costs that are genuinely non-recoverable; 15 to less than 30 days, 30%; 7 to less than 15 days, 50%; less than 7 days or a no-show, 100%. Administration and supplier costs are included within these percentages and are not added on top. Total charges will not exceed the contracted price.\n\nFor partial cancellations or fewer participants, only the affected services are recalculated, retaining necessary fixed costs and applicable non-recoverable commitments; the whole programme is not automatically penalised. Supplier refunds will be credited, and savings and alternative income will be taken into account where required by law. The day-experience table does not automatically apply. If a programme constitutes a package travel arrangement, the required information, guarantees, responsibilities and rights must be provided before contracting."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -253,7 +778,13 @@
         "body": {
           "es": "Los cambios solicitados dependen de la disponibilidad y de los costes que se expliquen con antelación. Un cambio de fecha o de personas no queda confirmado hasta que se acepta por escrito. Si no hay disponibilidad, se mantiene la reserva original o se aplican sus condiciones de cancelación. La llegada tarde puede acortar una experiencia cuando reservas posteriores o citas con proveedores impidan prolongarla. GOXO intentará contactar contigo y buscar una solución; el retraso no elimina automáticamente todos los derechos del consumidor.\n\nComenta tus necesidades alimentarias, de movilidad y de actividad antes de reservar para poder comprobar las opciones y sus limitaciones. No se puede garantizar comida libre de contaminación cruzada ni accesibilidad universal. Los menores deben ir acompañados de un adulto responsable; las edades, las restricciones y el transporte se acuerdan para cada servicio. Los derechos imperativos del consumidor no se ven afectados.",
           "en": "Requested changes depend on availability and any costs explained in advance. A date or guest change is not confirmed until accepted in writing. If unavailable, the original booking remains or its cancellation terms apply. Late arrival may shorten an experience where later bookings or supplier appointments prevent an extension. GOXO will try to contact you and find a solution; lateness does not automatically remove all consumer rights.\n\nPlease discuss dietary, mobility and activity requirements before booking so that options and limitations can be checked. Cross-contact-free food or universal accessibility cannot be guaranteed. Children must be accompanied by a responsible adult; ages, restrictions and transport arrangements are agreed for the service. Mandatory consumer rights remain unaffected."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -263,7 +794,13 @@
         "body": {
           "es": "La lluvia habitual no cancela automáticamente una experiencia que pueda realizarse con seguridad. Si las condiciones impiden el servicio, GOXO ofrecerá una alternativa adecuada u otra fecha, sin imponerla. Si GOXO cancela antes del inicio y no aceptas la alternativa, se reembolsará íntegramente el servicio no prestado, sin limitar otros derechos legales. Las incidencias que surjan durante una experiencia se valoran según su alcance y la legislación aplicable; no se excluye con carácter general la responsabilidad por los proveedores incluidos en tu contrato.\n\nUna enfermedad, una incidencia con un vuelo u otras circunstancias personales no garantizan automáticamente un reembolso. Se estudiarán soluciones y se respetarán los derechos legales aplicables. No se solicitan diagnósticos médicos a través del formulario general de consulta. Puede ser recomendable contratar un seguro de viaje adecuado, pero no se presume incluido.",
           "en": "Ordinary rain does not automatically cancel an experience that can operate safely. If conditions prevent the service, GOXO will offer a suitable alternative or another date without imposing it. If GOXO cancels before the start and you do not accept the alternative, the unprovided service will be refunded in full, without limiting other legal rights. Issues arising during an experience are assessed according to their extent and applicable law; responsibility for suppliers included in your contract is not generally excluded.\n\nIllness, flight disruption or other personal circumstances do not automatically guarantee a refund. Solutions will be considered and applicable legal rights respected. Medical diagnoses are not requested through the general enquiry form. Appropriate travel insurance may be advisable but is not assumed to be included."
-        }
+        },
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": []
       },
       {
         "heading": {
@@ -274,13 +811,20 @@
           "es": "Estas condiciones forman parte de los Términos y condiciones, que incluyen también el titular, el desistimiento y las reclamaciones.",
           "en": "These conditions form part of the Terms and Conditions, which also cover the operator, withdrawal and complaints."
         },
-        "link": {
-          "href": "/terms-conditions/",
-          "label": {
-            "es": "Ver términos y condiciones ↗",
-            "en": "See terms and conditions ↗"
+        "list": [],
+        "after": {
+          "es": "",
+          "en": ""
+        },
+        "links": [
+          {
+            "href": "/terms-conditions/",
+            "label": {
+              "es": "Ver términos y condiciones ↗",
+              "en": "See terms and conditions ↗"
+            }
           }
-        }
+        ]
       }
     ]
   }

@@ -1,7 +1,7 @@
 import {tours} from './tours';
 export type Language='en'|'es';
 export const languageOf=(path:string):Language=>path.startsWith('/es/')?'es':'en';
-const aliases:Record<string,string>={'/experiencias/':'/experiences/','/acerca-de/':'/about/','/contacto/':'/contact/','/historias/':'/journal/','/privacidad-y-cookies/':'/privacy-cookies/','/terminos-y-condiciones/':'/terms-conditions/','/politica-de-cancelacion/':'/cancellation-policy/','/creditos/':'/credits/'};
+const aliases:Record<string,string>={'/experiencias/':'/experiences/','/acerca-de/':'/about/','/contacto/':'/contact/','/historias/':'/journal/','/privacidad-y-cookies/':'/privacy-policy/','/privacy-cookies/':'/privacy-policy/','/aviso-legal/':'/legal-notice/','/politica-de-privacidad/':'/privacy-policy/','/politica-de-cookies/':'/cookie-policy/','/terminos-y-condiciones/':'/terms-conditions/','/politica-de-cancelacion/':'/cancellation-policy/','/creditos/':'/credits/'};
 export function localizedHref(href:string,lang:Language){
  if(!href.startsWith('/')||href.startsWith('//'))return href;
  const match=href.match(/^([^?#]*)(.*)$/)!;

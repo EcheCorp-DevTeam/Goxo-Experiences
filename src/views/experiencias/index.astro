@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import C from '../../components/Copy.astro';
 import TourCard from '../../components/TourCard.astro';
 import {tours} from '../../data/tours';
+import {categoryFilters} from '../../data/categories';
 import official from '../../data/official';
 import settings from '../../content/site/settings.json';
 import {languageOf} from '../../data/urls';
@@ -10,7 +11,7 @@ const lang=languageOf(Astro.url.pathname);
 // One line per sentence, so the heading breaks after the first full stop.
 const lines=(text:string)=>text.split(/(?<=\.)\s+/);
 const titleEs=lines(official.catalogTitle.es),titleEn=lines(official.catalogTitle.en);
+// Category filters appear automatically once the catalogue has enough experiences (configurable in Keystatic).
+const filters=categoryFilters(tours,'experiences');
 ---
-<Base title={settings.catalogSeoTitle[lang]} description={official.catalogIntro[lang]}><main id="main" class="catalog-page"><section class="page-heading section-pad"><h1>{titleEn.map((line,i)=><C class="title-line" es={titleEs[i]??line} en={line}/>)}</h1><C tag="p" {...official.catalogIntro}/></section><section class="experiences-section section-pad"><div class="tours-grid" id="tours-grid">{tours.map(tour=><TourCard tour={tour} catalog/>)}</div></section></main></Base>
-
-
+<Base title={settings.catalogSeoTitle[lang]} description={official.catalogIntro[lang]}><main id="main" class="catalog-page"><section class="page-heading section-pad"><h1>{titleEn.map((line,i)=><C class="title-line" es={titleEs[i]??line} en={line}/>)}</h1><C tag="p" {...official.catalogIntro}/></section><section class="experiences-section section-pad">{filters.length>0&&<div class="filter-row" role="group" aria-label={lang==='en'?'Filter experiences by category':'Filtrar experiencias por categoría'}><C tag="button" type="button" data-filter="all" aria-pressed="true" es="Todas" en="All"/>{filters.map(category=><C tag="button" type="button" data-filter={category.slug} aria-pressed="false" {...category.label}/>)}</div>}<div class="tours-grid" id="tours-grid">{tours.map(tour=><TourCard tour={tour} catalog/>)}</div>{filters.length>0&&<C tag="p" id="tours-empty" hidden es="No hay experiencias en esta categoría por ahora." en="There are no experiences in this category yet."/>}</section></main></Base>

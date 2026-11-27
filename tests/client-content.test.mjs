@@ -82,7 +82,9 @@ test('journal is permanently linked, empty selection is hidden and contact defau
   assert.ok(home.includes(`href="/${language==='es'?'es/':''}journal/"`));
   assert.ok(!home.includes('journal-selection'));
   assert.ok(!home.includes('class="footer-nav"'));
-  assert.ok(home.includes(`/media/flags/${language==='en'?'es':'en'}.svg`));
+  assert.match(home,/id="language-toggle"[^>]*aria-expanded="false"/);
+  assert.ok(home.includes('data-language-option="en"')&&home.includes('data-language-option="es"'));
+  assert.ok(!home.includes('/media/flags/'));
   const contact=readFileSync(new URL(`../${prefix}contact/index.html`,import.meta.url),'utf8');
   assert.match(contact,new RegExp(`<option[^>]*value="${language}"[^>]*selected`));
  }

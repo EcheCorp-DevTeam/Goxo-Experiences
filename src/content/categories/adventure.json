@@ -1,0 +1,9 @@
+{
+  "name": "Adventure",
+  "label": {
+    "es": "Aventura",
+    "en": "Adventure"
+  },
+  "order": 4,
+  "visible": true
+}

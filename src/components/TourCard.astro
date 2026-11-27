@@ -6,12 +6,13 @@ const {tour,catalog=false}=Astro.props;
 const lang=languageOf(Astro.url.pathname);
 const href=localizedHref(`/experiences/${tour.slug}/`,lang);
 ---
-<article class="tour-card" data-tour-card={tour.id} data-category={tour.category}>
+<article class:list={['tour-card',{'tour-card-catalog':catalog}]} data-tour-card={tour.id} data-category={tour.category} data-categories={(tour.categories||[]).join(' ')}>
  <a href={href} class="tour-card-photo" aria-label={tour.short[lang]}>{tour.image?<Photo src={tour.image} alt={tour.imageAlt[lang]} data-alt-es={tour.imageAlt.es} data-alt-en={tour.imageAlt.en} data-tour-image={tour.id}/>:<span class="tour-photo-pending" aria-hidden="true"></span>}</a>
  <div class="tour-card-body">
   <C tag="h3" data-tour-name={tour.id} {...tour.short}/>{tour.subtitle?.en&&<C tag="p" class="tour-card-subtitle" {...tour.subtitle}/>}
   <C tag="p" class="tour-description" {...tour.description}/>
   <C tag="p" class="tour-card-facts" data-tour-facts={tour.id} {...tour.facts}/>
-  <div class="tour-card-actions"><C tag="a" class="button" href={href} es="Explorar esta experiencia" en="Explore This Experience"/><C tag="a" class="button button-secondary" href={`/contact/?tour=${tour.id}`} es="Planifiquemos tu experiencia" en="Let’s Plan Your Experience"/></div>
+  {tour.price?.en&&<p class="tour-price"><C class="tour-price-amount" {...tour.price}/>{tour.priceNote?.en&&<C class="tour-price-note" {...tour.priceNote}/>}</p>}
+  <div class="tour-card-actions"><C tag="a" class="button button-compact" href={href} es="Ver experiencia" en="View experience"/><C tag="a" class="button button-secondary button-compact" href={`/contact/?tour=${tour.id}`} es="Planifica tu experiencia" en="Plan your experience"/></div>
  </div>
 </article>
