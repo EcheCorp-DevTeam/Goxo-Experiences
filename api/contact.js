@@ -19,7 +19,7 @@ export function readEnquiry(body){
   message:clean(body.message,1500),interests:Array.isArray(body.interests)?body.interests.filter(item=>interestNames[item]).slice(0,8):[],interestsNote:clean(body.interestsNote,1000),
   page:clean(body.page,200),
  };
- if(!enquiry.name||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(enquiry.email)||!Number.isInteger(enquiry.guests)||enquiry.guests<1||enquiry.guests>8)throw new Error('Invalid enquiry');
+ if(!enquiry.name||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(enquiry.email)||!Number.isInteger(enquiry.guests)||enquiry.guests<1||enquiry.guests>10)throw new Error('Invalid enquiry');
  if(enquiry.date&&!/^\d{4}-\d{2}-\d{2}$/.test(enquiry.date))throw new Error('Invalid date');
  const consent=body.consent||{};
  // An enquiry is only accepted with the privacy policy accepted; the newsletter stays an independent, optional choice.
@@ -31,7 +31,7 @@ export function readEnquiry(body){
 export function composeEmail(enquiry,receivedAt=new Date().toISOString()){
  const yes=enquiry.consent.newsletter;
  const rows=[
-  ['Nombre',enquiry.name],['Correo',enquiry.email],['Experiencia',enquiry.tour],['Personas',String(enquiry.guests)],
+  ['Nombre',enquiry.name],['Correo',enquiry.email],['Experiencia',enquiry.tour],['Personas',enquiry.guests>=10?'10+':String(enquiry.guests)],
   ['Fecha aproximada',enquiry.date||'Sin indicar'],['Idioma del tour',enquiry.tourLanguage==='en'?'Inglés':enquiry.tourLanguage==='es'?'Español':'Sin indicar'],
   ['Idioma de la web',enquiry.language==='en'?'Inglés':'Español'],
   ...(enquiry.interests.length?[['Intereses',enquiry.interests.map(item=>interestNames[item]).join(', ')]]:[]),

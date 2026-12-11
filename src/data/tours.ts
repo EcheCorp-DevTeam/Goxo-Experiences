@@ -1,5 +1,5 @@
 import official from './official';
-export {posts} from './articles';
+export {posts,postsIn,postHref,postLanguage,hasLanguage} from './articles';
 import verified from '../content/site/verifiedReviews.json';
 export const t=(es:string,en:string)=>({es,en});
 export const tours=official.tours.filter(tour=>tour.published);

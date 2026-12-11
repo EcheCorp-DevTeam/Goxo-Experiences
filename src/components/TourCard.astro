@@ -12,7 +12,7 @@ const href=localizedHref(`/experiences/${tour.slug}/`,lang);
   <C tag="h3" data-tour-name={tour.id} {...tour.short}/>{tour.subtitle?.en&&<C tag="p" class="tour-card-subtitle" {...tour.subtitle}/>}
   <C tag="p" class="tour-description" {...tour.description}/>
   <C tag="p" class="tour-card-facts" data-tour-facts={tour.id} {...tour.facts}/>
-  {tour.price?.en&&<p class="tour-price"><C class="tour-price-amount" {...tour.price}/>{tour.priceNote?.en&&<C class="tour-price-note" {...tour.priceNote}/>}</p>}
+  {tour.price?.en&&<p class="tour-price" data-tour-price={tour.id}><C class="tour-price-amount" {...tour.price}/>{tour.priceNote?.en&&<C class="tour-price-note" {...tour.priceNote}/>}</p>}
   <div class="tour-card-actions"><C tag="a" class="button button-compact" href={href} es="Ver experiencia" en="View experience"/><C tag="a" class="button button-secondary button-compact" href={`/contact/?tour=${tour.id}`} es="Planifica tu experiencia" en="Plan your experience"/></div>
  </div>
 </article>

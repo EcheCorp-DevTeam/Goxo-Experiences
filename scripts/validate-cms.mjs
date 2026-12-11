@@ -13,7 +13,7 @@ export function validateCMS({tours,settings,presentation,articles,about,verified
   ids.add(tour.id);slugs.add(tour.slug);
   for(const key of ['name','short','description','catalogDescription','story','location','duration','facts','seoTitle','seoDescription','imageAlt'])if(!bilingual(tour[key]))throw new Error(`Missing bilingual field: ${tour.id}.${key}`);
   checkCategories(tour.categories,tour.id);
-  for(const key of ['price','priceNote'])if(tour[key]!==undefined&&tour[key]!==null&&!bilingual(tour[key]))throw new Error(`Invalid price text: ${tour.id}.${key}`);
+  for(const key of ['price','priceNote','priceDetail'])if(tour[key]!==undefined&&tour[key]!==null&&!bilingual(tour[key]))throw new Error(`Invalid price text: ${tour.id}.${key}`);
   if(tour.stops.length!==tour.stopCopy.length)throw new Error(`Each stop needs a description: ${tour.id}`);
   for(const key of ['itineraryTitle','scheduleNote','includesTitle','sectionsTitle','faqsTitle'])if(!bilingual(tour[key]))throw new Error(`Missing bilingual field: ${tour.id}.${key}`);
   if(!Array.isArray(tour.glance)||tour.glance.length===0||tour.glance.some(item=>!bilingual(item.label)||!bilingual(item.value)))throw new Error(`Invalid practical information: ${tour.id}`);
@@ -35,12 +35,15 @@ export function validateCMS({tours,settings,presentation,articles,about,verified
  for(const post of articles.posts){
   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(post.slug)||articleSlugs.has(post.slug))throw new Error('Invalid or duplicated article URL');articleSlugs.add(post.slug);
   for(const key of ['title','intro','category','body'])if(!bilingual(post[key]))throw new Error(`Missing bilingual article field: ${post.slug}.${key}`);
+  // Each language is published on its own: no automatic translation. A language with text needs its title, and vice versa.
+  const complete=lang=>Boolean(post.title[lang].trim()&&post.body[lang].trim());
   for(const lang of ['es','en']){
-   if(post.published&&(!post.title[lang].trim()||!post.body[lang].trim()))throw new Error(`Published article needs translated title and content: ${post.slug}.${lang}`);
+   if(post.published&&Boolean(post.title[lang].trim())!==Boolean(post.body[lang].trim()))throw new Error(`Published article needs both title and content in the same language: ${post.slug}.${lang}`);
    renderBlog(post.body[lang]);
   }
+  if(post.published&&!complete('en')&&!complete('es'))throw new Error(`Published article needs title and content in at least one language: ${post.slug}`);
  }
- for(const post of articles.posts){checkCategories(post.categories,post.slug);const related=post.relatedTourIds||[];if(!Array.isArray(related)||new Set(related).size!==related.length||related.some(id=>!ids.has(id)))throw new Error('Invalid related article experience')}
+ for(const post of articles.posts){checkCategories(post.categories,post.slug);const related=post.relatedTourIds||[];if(post.ctaTourId&&!ids.has(post.ctaTourId))throw new Error(`Unknown final button experience: ${post.slug}`);if(!Array.isArray(related)||new Set(related).size!==related.length||related.some(id=>!ids.has(id)))throw new Error('Invalid related article experience')}
  for(const review of verifiedReviews?.reviews||[]){const related=review.tourIds||[];if(!Array.isArray(related)||new Set(related).size!==related.length||related.some(id=>!ids.has(id)))throw new Error('Invalid review experience')}
  if(about){
   for(const key of ['storyTitle','valuesTitle','valuesIntro'])if(!bilingual(about[key]))throw new Error(`Missing About content: ${key}`);

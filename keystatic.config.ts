@@ -29,16 +29,20 @@ const categories=collection({label:'Categorías',path:'src/content/categories/*'
 const categoryReferences=(label:string)=>fields.array(fields.relationship({label:'Categoría',collection:'categories'}),{label,description:'Elige categorías creadas en Experiencias → Categorías.',itemLabel:(props:any)=>props.value||'Categoría'});
 const blog=collection({label:'Blog · Artículos',path:'src/content/articles/*',slugField:'entry',format:{data:'json'},columns:['entry','published'],previewUrl:'/cms/blog-preview/?slug={slug}',schema:{
   entry:fields.slug({name:{label:'Nombre del artículo en el panel',validation:{isRequired:true}},slug:{label:'URL del artículo',description:'Misma URL en inglés y español. Usa minúsculas y guiones.',validation:{pattern:{regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/,message:'Solo minúsculas, números y guiones'}}}}),
-  published:fields.checkbox({label:'Publicado',description:'Desactivado: borrador visible solo en la previsualización local.',defaultValue:false}),
+  published:fields.checkbox({label:'Publicado',description:'Desactivado: borrador visible solo en la previsualización local. Activado: se publica en cada idioma que tenga título y texto; si el español está vacío, solo se publica en inglés (no se traduce automáticamente).',defaultValue:false}),
   image:fields.image({label:'Imagen de portada',directory:'public/media/cms/articles/covers',publicPath:'/media/cms/articles/covers/'}),
   imageAlt:bilingualBlogText('Descripción de la portada'),
+  coverInBody:fields.checkbox({label:'La portada ya aparece dentro del texto',description:'Actívalo si has insertado la misma imagen dentro del artículo (por ejemplo, una comparativa): se usa como portada en el listado y al compartir, pero no se repite al principio del artículo.',defaultValue:false}),
+  author:bilingualBlogText('Autor (opcional; p. ej. «Endika Rojo, founder and local guide at GOXO Experiences»)'),
   category:bilingualBlogText('Etiqueta visible (opcional; si se deja vacía se usa la primera categoría)'),categories:categoryReferences('Categorías del artículo'),title:bilingualBlogText('Título público'),intro:bilingualBlogText('Entradilla',true),
   seoTitle:bilingualBlogText('Título SEO (opcional)'),seoDescription:bilingualBlogText('Descripción SEO (opcional)',true),
   relatedTourIds:tourReferences('Experiencias relacionadas'),
-  body:fields.object({es:blogText('Artículo en español'),en:blogText('Article in English')},{label:'Contenido del artículo'}),
+  ctaTourId:fields.select({label:'Botón final: experiencia enlazada',description:'El botón al final del artículo lleva a esta ficha.',options:[{label:'Sin botón (enlace a todas las experiencias)',value:''},{label:'The Bilbao Experience',value:'bilbao-cultura'},{label:'Bilbao Pintxos & Local Wine',value:'pintxos'},{label:'Basque Coast',value:'costa-vasca'},{label:'Rioja Wine Experience',value:'rioja'},{label:'San Sebastián & Getaria',value:'san-sebastian-getaria'},{label:'Tailor-Made Multi-Day Experience',value:'multi-day'}],defaultValue:''}),
+  ctaLabel:bilingualBlogText('Texto del botón final (opcional; por defecto «Discover …» / «Descubre …»)'),
+  body:fields.object({es:blogText('Artículo en español'),en:blogText('Article in English')},{label:'Contenido del artículo',description:'Los subtítulos que empiezan por un número («1. Start with the Guggenheim») forman el índice que aparece al inicio del artículo.'}),
 }});
 const finalTourFields={
- price:bilingualBlogText('Precio base (tarjetas y ficha)'),priceNote:bilingualBlogText('Nota del precio (impuestos, variaciones)',true),
+ price:bilingualBlogText('Precio (caja de tarjetas y ficha). Sin importe: «Request a personalised quote» / «Solicita un presupuesto personalizado»'),priceNote:bilingualBlogText('Línea secundaria del precio (p. ej. «Private experience · Taxes included»). Vacía si no hay importe',true),priceDetail:bilingualBlogText('Aclaración bajo el precio, solo en la ficha (p. ej. grupos más grandes). Vacía para no mostrarla',true),
  categories:categoryReferences('Categorías de la experiencia'),
  glance:fields.array(fields.object({label:bilingualBlogText('Etiqueta'),value:bilingualBlogText('Valor',true)}),{label:'De un vistazo',itemLabel}),
  itineraryTitle:bilingualBlogText('Título del itinerario'),scheduleNote:bilingualBlogText('Nota del horario',true),

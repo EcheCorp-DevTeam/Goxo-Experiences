@@ -39,7 +39,7 @@ async (sharedPage) => {
   assert(page.url().includes('/es/contact/?tour=bilbao-cultura'),'Locale lost selection');
   assert(await page.locator('html').getAttribute('lang')==='es','Spanish route');
   await page.locator('input[name="name"]').fill('María');await page.locator('input[name="email"]').fill('maria@example.com');
-  await page.locator('input[name="guests"]').fill('2');await page.locator('#contact-form button[type="submit"]').click();
+  await page.locator('select[name="guests"]').selectOption('2');await page.locator('#contact-form button[type="submit"]').click();
   assert(await page.locator('#contact-result').isVisible(),'Contact preview');
   assert((await page.locator('#contact-whatsapp').getAttribute('href')).includes('wa.me/34644714642'),'WhatsApp destination');
   await page.goto(base+'/experiences/private-bilbao-city-tour-guggenheim/');

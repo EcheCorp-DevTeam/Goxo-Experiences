@@ -38,12 +38,16 @@
         "en": "5 hours · Private tour · Guggenheim admission · Pintxos & drink pairings"
       },
       "price": {
-        "es": "Desde 590 € por grupo privado de 2",
-        "en": "From €590 per private group of 2"
+        "es": "Desde 590 € por pareja",
+        "en": "From €590 for two"
       },
       "priceNote": {
-        "es": "Impuestos incluidos. El precio final varía según el número de participantes y las opciones elegidas.",
-        "en": "Taxes included. The final price varies with the number of guests and the options chosen."
+        "es": "Experiencia privada · Impuestos incluidos",
+        "en": "Private experience · Taxes included"
+      },
+      "priceDetail": {
+        "es": "¿Viajáis en un grupo más grande o buscáis algo diferente? Prepararemos una propuesta personalizada.",
+        "en": "Travelling with a larger group or looking for something different? We’ll prepare a personalised quote."
       },
       "guests": {
         "es": "2–8 personas",
@@ -420,12 +424,16 @@
         "en": "3 hours · Private tour · Old Town · Pintxos & drink pairings"
       },
       "price": {
-        "es": "Desde 395 € por grupo privado de 2",
-        "en": "From €395 per private group of 2"
+        "es": "395 € por pareja",
+        "en": "€395 for two"
       },
       "priceNote": {
-        "es": "Impuestos incluidos. El precio final varía según el número de participantes y las opciones elegidas.",
-        "en": "Taxes included. The final price varies with the number of guests and the options chosen."
+        "es": "Experiencia privada · Impuestos incluidos",
+        "en": "Private experience · Taxes included"
+      },
+      "priceDetail": {
+        "es": "¿Viajáis en un grupo más grande o buscáis algo diferente? Prepararemos una propuesta personalizada.",
+        "en": "Travelling with a larger group or looking for something different? We’ll prepare a personalised quote."
       },
       "guests": {
         "es": "2–8 personas",
@@ -796,12 +804,16 @@
         "en": "6 hours · Private tour · Hotel pick-up · Lunch optional"
       },
       "price": {
-        "es": "Desde 580 € por grupo privado de 2",
-        "en": "From €580 per private group of 2"
+        "es": "Solicita un presupuesto personalizado",
+        "en": "Request a personalised quote"
       },
       "priceNote": {
-        "es": "Impuestos incluidos. El precio final varía según el número de participantes y las opciones elegidas.",
-        "en": "Taxes included. The final price varies with the number of guests and the options chosen."
+        "es": "",
+        "en": ""
+      },
+      "priceDetail": {
+        "es": "",
+        "en": ""
       },
       "guests": {
         "es": "2–8 personas",
@@ -908,15 +920,27 @@
       },
       "immersive": false,
       "gallery": [
-        "/media/client/urdaibai-estuary.webp",
-        "/media/client/mundaka-harbour-terrace.webp",
-        "/media/client/gernika-guernica-mural.webp",
         "/media/client/gaztelugatxe-stone-steps.webp",
-        "/media/client/gaztelugatxe-coastal-panorama.webp"
+        "/media/client/gernika-guernica-mural.webp",
+        "/media/client/gaztelugatxe-coastal-panorama.webp",
+        "/media/client/urdaibai-estuary.webp",
+        "/media/client/mundaka-harbour-terrace.webp"
       ],
       "published": true,
       "number": "03",
       "galleryAlts": [
+        {
+          "es": "La sinuosa escalinata de piedra de Gaztelugatxe.",
+          "en": "The winding stone staircase at Gaztelugatxe."
+        },
+        {
+          "es": "La reproducción cerámica del Guernica en Gernika.",
+          "en": "The ceramic reproduction of Guernica in Gernika."
+        },
+        {
+          "es": "Gaztelugatxe y la costa de su entorno vistos desde arriba.",
+          "en": "Gaztelugatxe and the surrounding coast seen from above."
+        },
         {
           "es": "La ría de Urdaibai rodeada de colinas verdes.",
           "en": "The Urdaibai estuary surrounded by green hills."
@@ -924,18 +948,6 @@
         {
           "es": "Varias personas comparten comida en una terraza junto al puerto de Mundaka.",
           "en": "People sharing food on a terrace beside Mundaka harbour."
-        },
-        {
-          "es": "La reproducción cerámica del Guernica en Gernika.",
-          "en": "The ceramic reproduction of Guernica in Gernika."
-        },
-        {
-          "es": "La sinuosa escalinata de piedra de Gaztelugatxe.",
-          "en": "The winding stone staircase at Gaztelugatxe."
-        },
-        {
-          "es": "Gaztelugatxe y la costa de su entorno vistos desde arriba.",
-          "en": "Gaztelugatxe and the surrounding coast seen from above."
         }
       ],
       "itineraryTitle": {
@@ -1184,12 +1196,16 @@
         "en": "8 hours · Private tour · Hotel pick-up · Lunch included"
       },
       "price": {
-        "es": "Desde 890 € por grupo privado de 2",
-        "en": "From €890 per private group of 2"
+        "es": "Solicita un presupuesto personalizado",
+        "en": "Request a personalised quote"
       },
       "priceNote": {
-        "es": "Impuestos incluidos. El precio final varía según el número de participantes y las opciones elegidas.",
-        "en": "Taxes included. The final price varies with the number of guests and the options chosen."
+        "es": "",
+        "en": ""
+      },
+      "priceDetail": {
+        "es": "",
+        "en": ""
       },
       "guests": {
         "es": "2–8 personas",
@@ -1304,9 +1320,9 @@
       },
       "immersive": false,
       "gallery": [
-        "/media/client/rioja-winery-stone-cellar.webp",
-        "/media/client/travellers-wine-toast-terrace.webp",
         "/media/client/rioja-grapes-sunlight.webp",
+        "/media/client/travellers-wine-toast-terrace.webp",
+        "/media/client/rioja-winery-stone-cellar.webp",
         "/media/client/rioja-wine-tasting-stone-vault.webp",
         "/media/client/stone-winery-facade-vine.webp",
         "/media/client/winery-wooden-barrels.webp",
@@ -1316,16 +1332,16 @@
       "number": "04",
       "galleryAlts": [
         {
-          "es": "Barricas de vino bajo una bóveda de piedra en una bodega de Rioja.",
-          "en": "Wine barrels beneath a stone vault in a Rioja cellar."
+          "es": "Uvas y hojas de vid a contraluz.",
+          "en": "Grapes and vine leaves backlit by the sun."
         },
         {
           "es": "Dos personas brindando con copas de vino en una terraza.",
           "en": "Two people raising wine glasses on a terrace."
         },
         {
-          "es": "Uvas y hojas de vid a contraluz.",
-          "en": "Grapes and vine leaves backlit by the sun."
+          "es": "Barricas de vino bajo una bóveda de piedra en una bodega de Rioja.",
+          "en": "Wine barrels beneath a stone vault in a Rioja cellar."
         },
         {
           "es": "Una sala de catas bajo una bóveda de piedra.",
@@ -1550,12 +1566,16 @@
         "en": "8 hours · Private tour · Hotel pick-up · Lunch included"
       },
       "price": {
-        "es": "Desde 790 € por grupo privado de 2",
-        "en": "From €790 per private group of 2"
+        "es": "Solicita un presupuesto personalizado",
+        "en": "Request a personalised quote"
       },
       "priceNote": {
-        "es": "Impuestos incluidos. El precio final varía según el número de participantes y las opciones elegidas.",
-        "en": "Taxes included. The final price varies with the number of guests and the options chosen."
+        "es": "",
+        "en": ""
+      },
+      "priceDetail": {
+        "es": "",
+        "en": ""
       },
       "guests": {
         "es": "2–8 personas",
@@ -1682,9 +1702,9 @@
       },
       "immersive": false,
       "gallery": [
-        "/media/client/getaria-old-town-street.webp",
-        "/media/client/buen-pastor-san-sebastian.webp",
         "/media/client/plaza-constitucion-san-sebastian.webp",
+        "/media/client/buen-pastor-san-sebastian.webp",
+        "/media/client/getaria-old-town-street.webp",
         "/media/client/san-sebastian-architecture.webp",
         "/media/client/la-concha-bay-garden.webp"
       ],
@@ -1692,16 +1712,16 @@
       "number": "05",
       "galleryAlts": [
         {
-          "es": "Una calle del casco antiguo de Getaria.",
-          "en": "A street in Getaria’s Old Town."
+          "es": "La Plaza de la Constitución vista a través de un arco en San Sebastián.",
+          "en": "Plaza de la Constitución seen through an archway in San Sebastián."
         },
         {
           "es": "La catedral del Buen Pastor enmarcada por edificios de San Sebastián.",
           "en": "Buen Pastor Cathedral framed by buildings in San Sebastián."
         },
         {
-          "es": "La Plaza de la Constitución vista a través de un arco en San Sebastián.",
-          "en": "Plaza de la Constitución seen through an archway in San Sebastián."
+          "es": "Una calle del casco antiguo de Getaria.",
+          "en": "A street in Getaria’s Old Town."
         },
         {
           "es": "Fachadas ornamentadas y un edificio con cúpula en San Sebastián.",
@@ -1997,10 +2017,14 @@
         "en": "2+ days · Private itinerary · Tailor-made"
       },
       "price": {
-        "es": "Precio a consultar",
-        "en": "Price on request"
+        "es": "Solicita un presupuesto personalizado",
+        "en": "Request a personalised quote"
       },
       "priceNote": {
+        "es": "",
+        "en": ""
+      },
+      "priceDetail": {
         "es": "",
         "en": ""
       },

@@ -19,11 +19,14 @@ export function validateState(value:any,sceneIds:string[]){
 }
 export const tourLanguages=['es','en'] as const;
 export const journeyInterests=['food-wine','producers-crafts','culture-city','hiking','birdwatching','surfing','outdoor-other','wellness'] as const;
+// Guests go from 1 to 9; 10 stands for "10+" so larger groups can still ask for a quote.
+export const MAX_GUESTS=10;
+export const guestsLabel=(guests:number)=>guests>=MAX_GUESTS?`${MAX_GUESTS}+`:String(guests);
 type Enquiry={name:string;email:string;guests:number;date:string;message:string;tour:string;tourLang?:string;interests?:string[];interestsNote?:string};
 export function validateEnquiry({name,email,guests,date,message,tourLang='',interests=[],interestsNote=''}:Enquiry){
  if(interests.some(value=>!journeyInterests.includes(value as any))||new Set(interests).size!==interests.length||interestsNote.length>1000)throw new Error('Invalid journey interests');
  if(tourLang&&!tourLanguages.includes(tourLang as any))throw new Error('Invalid tour language');
- if(!name.trim()||name.length>80||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>150||!Number.isInteger(guests)||guests<1||guests>8||message.length>1500)throw new Error('Please review your enquiry');
+ if(!name.trim()||name.length>80||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>150||!Number.isInteger(guests)||guests<1||guests>MAX_GUESTS||message.length>1500)throw new Error('Please review your enquiry');
  if(date&&!/^\d{4}-\d{2}-\d{2}$/.test(date))throw new Error('Invalid date');
 }
 // Consent wording shown next to the two independent checkboxes of the contact form (both unticked by default).
@@ -46,6 +49,6 @@ export function makeEnquiryPayload(input:Enquiry,lang='es'){
 export function makeWhatsAppMessage(input:Enquiry,lang='es'){
  const {name,email,guests,date,message,tour,tourLang=''}=input;
  validateEnquiry(input);
- return lang==='en'?`Kaixo Endika, I’m ${name.trim()}.\nI’m interested in: ${tour}.\nGuests: ${guests}.\n${tourLang?`Preferred language: ${tourLang==='en'?'English':'Spanish'}.\n`:''}${date?`Date: ${date}.\n`:''}Email: ${email.trim()}.\n${message.trim()}`:`Kaixo Endika, soy ${name.trim()}.\nMe interesa: ${tour}.\nPersonas: ${guests}.\n${tourLang?`Idioma del tour: ${tourLang==='en'?'inglés':'español'}.\n`:''}${date?`Fecha: ${date}.\n`:''}Correo: ${email.trim()}.\n${message.trim()}`;
+ return lang==='en'?`Kaixo Endika, I’m ${name.trim()}.\nI’m interested in: ${tour}.\nGuests: ${guestsLabel(guests)}.\n${tourLang?`Preferred language: ${tourLang==='en'?'English':'Spanish'}.\n`:''}${date?`Date: ${date}.\n`:''}Email: ${email.trim()}.\n${message.trim()}`:`Kaixo Endika, soy ${name.trim()}.\nMe interesa: ${tour}.\nPersonas: ${guestsLabel(guests)}.\n${tourLang?`Idioma del tour: ${tourLang==='en'?'inglés':'español'}.\n`:''}${date?`Fecha: ${date}.\n`:''}Correo: ${email.trim()}.\n${message.trim()}`;
 }
 export function tourHref(tour:any,baseIds:string[]){return baseIds.includes(tour.id)?(tour.slug?`/experiences/${tour.slug}/`:`/experiencias/${tour.id}/`):`/experiencias/detalle/?id=${encodeURIComponent(tour.id)}`}

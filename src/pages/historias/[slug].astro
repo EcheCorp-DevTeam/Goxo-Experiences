@@ -1,6 +1,6 @@
 ---
-import {posts} from '../../data/tours';
+import {posts,postHref} from '../../data/tours';
 export function getStaticPaths(){return posts.map(post=>({params:{slug:post.slug},props:{post}}))}
 const {post}=Astro.props;
-return Astro.redirect(`/es/journal/${post.slug}/`,301);
+return Astro.redirect(postHref(post,'es'),301);
 ---

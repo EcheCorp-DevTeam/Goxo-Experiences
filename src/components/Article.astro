@@ -1,17 +1,26 @@
 ---
 import Base from '../layouts/Base.astro';
 import {languageOf} from '../data/urls';
-import {renderBlog,blogStats} from '../data/blog-render.mjs';
+import {renderBlog,blogStats,blogSteps} from '../data/blog-render.mjs';
+import {withImageDimensions} from '../data/image-dimensions.mjs';
 import {tours} from '../data/tours';
 import C from './Copy.astro';
 import Photo from './ClientPhoto.astro';
 import {localizedHref} from '../data/urls';
 import '../styles/blog.css';
+import '../styles/blog-article.css';
 import {categoriesOf} from '../data/categories';
 const {post,preview=false,language}=Astro.props;
 const lang=language||languageOf(Astro.url.pathname);
 const stats=blogStats(post.body[lang]);
+const steps=blogSteps(post.body[lang]);
+const html=withImageDimensions(renderBlog(post.body[lang]));
+const author=post.author?.[lang]?.trim();
+// When the cover photo is also placed inside the text (e.g. a before/after comparison), it is not repeated at the top.
+const showCover=post.image&&!post.coverInBody;
 const eyebrow=post.category?.[lang]||categoriesOf(post.categories)[0]?.label[lang]||'';
 const relatedTours=tours.filter(tour=>post.relatedTourIds?.includes(tour.id));
+const ctaTour=tours.find(tour=>tour.id===post.ctaTourId);
+const ctaLabel=post.ctaLabel?.[lang]?.trim()||(ctaTour?(lang==='es'?`Descubre ${ctaTour.short.es}`:`Discover ${ctaTour.short.en}`):'');
 ---
-<Base title={post.seoTitle?.[lang]||`${post.title[lang]} | GOXO`} description={post.seoDescription?.[lang]||post.intro[lang]} {language} {preview} article={post}><main id="main"><section class="page-heading section-pad"><a class="text-link" href={lang==='es'?'/es/journal/':'/journal/'}>{lang==='es'?'← Todas las historias':'← All stories'}</a>{eyebrow&&<p class="eyebrow">{eyebrow}</p>}<h1>{post.title[lang]}</h1><p>{post.intro[lang]}</p><p class="article-reading">{stats.minutes} {lang==='es'?'min de lectura':'min read'}</p></section><article class="article-content section-pad">{post.image&&<img class="article-image" src={post.image} alt={post.imageAlt?.[lang]||post.title[lang]} width="1200" height="800"/>}<div class="blog-prose" set:html={renderBlog(post.body[lang])}/>{relatedTours.length>0&&<section><C tag="h2" es="Experiencias relacionadas" en="Related experiences"/><div class="related-tour-grid">{relatedTours.map(tour=><a href={localizedHref(`/experiences/${tour.slug}/`,lang)}><Photo src={tour.image} alt={tour.imageAlt[lang]}/><C {...tour.short}/></a>)}</div></section>}<a class="text-link" href={lang==='es'?'/es/experiences/':'/experiences/'}>{lang==='es'?'Encuentra tu experiencia ↗':'Find your experience ↗'}</a></article></main></Base>
+<Base title={post.seoTitle?.[lang]||`${post.title[lang]} | GOXO`} description={post.seoDescription?.[lang]||post.intro[lang]} {language} {preview} article={post}><main id="main"><section class="page-heading article-heading section-pad"><a class="text-link" href={lang==='es'?'/es/journal/':'/journal/'}>{lang==='es'?'← Todas las historias':'← All stories'}</a>{eyebrow&&<p class="eyebrow">{eyebrow}</p>}<h1>{post.title[lang]}</h1><p class="article-intro">{post.intro[lang]}</p><p class="article-reading">{author&&<span class="article-author">{lang==='es'?'Por':'By'} {author}</span>}<span>{stats.minutes} {lang==='es'?'min de lectura':'min read'}</span></p></section><article class="article-content section-pad">{showCover&&<img class="article-image" src={post.image} alt={post.imageAlt?.[lang]||post.title[lang]} width="1200" height="800"/>}{steps.length>1&&<nav class="article-index" aria-labelledby="article-index-title"><p class="eyebrow" id="article-index-title">{lang==='es'?'En esta guía':'In this guide'}</p><ol>{steps.map(step=><li><a href={`#${step.id}`}><span class="article-index-number" aria-hidden="true">{step.number}</span><span>{step.text}</span></a></li>)}</ol></nav>}<div class="blog-prose" set:html={html}/>{relatedTours.length>0&&<section><C tag="h2" es="Experiencias relacionadas" en="Related experiences"/><div class="related-tour-grid">{relatedTours.map(tour=><a href={localizedHref(`/experiences/${tour.slug}/`,lang)}><Photo src={tour.image} alt={tour.imageAlt[lang]}/><C {...tour.short}/></a>)}</div></section>}{ctaTour?<p class="article-cta"><a class="button" href={localizedHref(`/experiences/${ctaTour.slug}/`,lang)}>{ctaLabel}</a></p>:<a class="text-link" href={lang==='es'?'/es/experiences/':'/experiences/'}>{lang==='es'?'Encuentra tu experiencia ↗':'Find your experience ↗'}</a>}</article></main></Base>

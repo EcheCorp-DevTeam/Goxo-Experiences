@@ -1,0 +1,44 @@
+/* Client changes requested on 5 Dec 2026. Loaded last so it overrides earlier layers. */
+
+/* 1. Price in its own discreet cream box: inside the green card before the buttons, and next to the practical details in the experience page. */
+body main .tour-price{display:flex;flex-direction:column;gap:3px;width:100%;max-width:30rem;margin:4px 0 18px;padding:14px 18px;background:#fbf8f1;border:1px solid #e2dccb;border-radius:8px;box-sizing:border-box;text-align:left}
+body .tour-price-amount{font-weight:600;font-size:1.0625rem;line-height:1.45;color:var(--ink)}
+body .tour-price-note{font-size:.875rem;line-height:1.5;color:#526252}
+body .tour-price-detail{display:block;margin-top:8px;padding-top:8px;border-top:1px solid #e2dccb;font-size:.875rem;line-height:1.55;color:#475061}
+body .experience-summary .tour-price{max-width:none;margin:0 0 28px;padding:18px 20px;border:1px solid #ddd6c3;border-bottom:1px solid #ddd6c3}
+body .experience-summary .tour-price-amount{font-size:1.1875rem}
+
+/* 5. The two catalogue introductions are centred, also on mobile. */
+body main p.centered-intro{text-align:center;text-align-last:center;hyphens:manual;-webkit-hyphens:manual;margin-left:auto;margin-right:auto}
+body .home #experiencias .section-heading:has(.centered-intro){flex-direction:column;align-items:center}
+body .home #experiencias .section-note.centered-intro{width:100%;padding-bottom:0}
+
+/* 5. Experience pages: the story starts right after the introduction (the summary column no longer stretches the first row). */
+@media(min-width:761px){body .experience-overview{grid-template-rows:auto 1fr}}
+body .experience-overview .experience-introduction{margin-bottom:20px}
+@media(max-width:760px){body .experience-overview .experience-introduction{margin-bottom:0}}
+
+/* 6. About: each line of the claim stays whole; the English title fits two full lines on mobile. */
+body .about-page .about-claim .about-claim-line{display:block;white-space:nowrap}
+@media(max-width:760px){body .about-page .page-heading h1.about-claim{font-size:min(42px,calc((100vw - 48px) / 8.6));line-height:1.12}}
+@media(max-width:760px){body .about-page:lang(es) .page-heading h1.about-claim,html[lang=es] body .about-page .page-heading h1.about-claim{font-size:min(42px,calc((100vw - 48px) / 9.6))}}
+
+/* 6. About: after the portrait, the story text uses the full content width between the page margins. */
+@media(min-width:761px){
+ body .about-page .about-story{grid-template-columns:minmax(0,1.4fr) minmax(280px,1fr);grid-template-areas:"heading photo" "text text";row-gap:clamp(32px,4vw,56px);align-items:end}
+ body .about-page .about-story-heading{grid-area:heading;align-self:center}
+ body .about-page .about-story .host-presentation{grid-area:photo}
+ body .about-page .about-story-text{grid-area:text}
+}
+body .about-page .about-story-text p{max-width:none}
+
+/* 6. About on mobile: every body paragraph shares the introduction's format, slightly larger than before. */
+@media(max-width:760px){
+ body .about-page .page-heading p,body .about-page .about-story-text p,body .about-page .about-values>p,body .about-page #values-list p,body .about-page .final-cta p{font-size:16px;line-height:1.7;color:#475061;font-weight:400;margin:0 0 16px}
+}
+
+/* 3. Journal: final button of an article and note for articles only available in the other language. */
+body .article-content .article-cta{margin:48px 0 0;text-align:center;text-align-last:center}
+body .article-content .article-cta .button{min-width:min(100%,20rem)}
+body .story-card .story-language{margin:10px 0 0;font-size:.8125rem;letter-spacing:.04em;color:var(--olive)}
+@media(max-width:760px){body .about-page .about-story{row-gap:0}body .about-page .about-story-heading .display-title{margin-bottom:28px}body .about-page .about-story .host-presentation{margin-top:32px}}
