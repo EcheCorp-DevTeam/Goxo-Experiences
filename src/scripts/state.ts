@@ -30,7 +30,7 @@ export function validateEnquiry({name,email,guests,date,message,tourLang='',inte
  if(date&&!/^\d{4}-\d{2}-\d{2}$/.test(date))throw new Error('Invalid date');
 }
 // Consent wording shown next to the two independent checkboxes of the contact form (both unticked by default).
-export const PRIVACY_POLICY_VERSION='2026-11-25';
+export const PRIVACY_POLICY_VERSION='2026-12-15';
 export const consentText={
  privacy:{es:'He leído y acepto la Política de privacidad.',en:'I have read and accept the Privacy Policy.'},
  newsletter:{es:'Quiero recibir por correo electrónico novedades, promociones y ofertas especiales de GOXO. Puedo darme de baja en cualquier momento.',en:'I would like to receive GOXO news, promotions and special offers by email. I can unsubscribe at any time.'},

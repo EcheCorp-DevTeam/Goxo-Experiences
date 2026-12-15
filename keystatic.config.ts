@@ -26,7 +26,7 @@ const categories=collection({label:'Categorías',path:'src/content/categories/*'
   order:fields.integer({label:'Orden',defaultValue:10}),
   visible:fields.checkbox({label:'Visible en los filtros',defaultValue:true}),
 }});
-const categoryReferences=(label:string)=>fields.array(fields.relationship({label:'Categoría',collection:'categories'}),{label,description:'Elige categorías creadas en Experiencias → Categorías.',itemLabel:(props:any)=>props.value||'Categoría'});
+const categoryReferences=(label:string)=>fields.array(fields.relationship({label:'Categoría',collection:'categories'}),{label,description:'Elige categorías creadas en Experiencias → Categorías. La primera es la principal.',itemLabel:(props:any)=>props.value||'Categoría'});
 const blog=collection({label:'Blog · Artículos',path:'src/content/articles/*',slugField:'entry',format:{data:'json'},columns:['entry','published'],previewUrl:'/cms/blog-preview/?slug={slug}',schema:{
   entry:fields.slug({name:{label:'Nombre del artículo en el panel',validation:{isRequired:true}},slug:{label:'URL del artículo',description:'Misma URL en inglés y español. Usa minúsculas y guiones.',validation:{pattern:{regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/,message:'Solo minúsculas, números y guiones'}}}}),
   published:fields.checkbox({label:'Publicado',description:'Desactivado: borrador visible solo en la previsualización local. Activado: se publica en cada idioma que tenga título y texto; si el español está vacío, solo se publica en inglés (no se traduce automáticamente).',defaultValue:false}),

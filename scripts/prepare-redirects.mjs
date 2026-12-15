@@ -11,4 +11,6 @@ for(const file of fs.readdirSync('dist',{recursive:true}).filter(f=>String(f).en
 fs.mkdirSync('output/seo',{recursive:true});
 fs.writeFileSync('output/seo/redirects.csv','source,destination,status,preserve_query\n'+mappings.map(m=>`${m.from},${m.to},301,true`).join('\n')+'\n');
 fs.writeFileSync('output/seo/_redirects',mappings.map(m=>`${m.from} ${m.to} 301`).join('\n')+'\n');
+// Cloudflare Pages applies dist/_redirects as real HTTP 301s; other hosts ignore the file.
+fs.copyFileSync('output/seo/_redirects','dist/_redirects');
 console.log(`${mappings.length} legacy HTTP 301 mappings prepared. Apply using the confirmed hosting provider.`);

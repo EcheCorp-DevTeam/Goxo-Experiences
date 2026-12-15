@@ -5,6 +5,7 @@ import imageAlts from '../data/image-alts';
 import settings from '../content/site/settings.json';
 import {interfaceCopy} from '../data/interface';
 import {STORAGE_KEY,validateState,safeImage,makeEnquiryPayload,makeConsentRecord,tourHref} from './state';
+import {COOKIE_KEY,COOKIE_VERSION,track} from './analytics';
 function initializePage(){
 const events=new AbortController();
 const on=(target:any,type:string,handler:any,options:any={})=>target.addEventListener(type,handler,{...options,signal:events.signal});
@@ -153,10 +154,9 @@ setupGalleryCarousel();
 if(contactForm){const date=contactForm.elements.namedItem('date') as HTMLInputElement;const today=new Date();date.min=[today.getFullYear(),String(today.getMonth()+1).padStart(2,'0'),String(today.getDate()).padStart(2,'0')].join('-');const formStarted=Date.now();contactForm.addEventListener('submit',async(e)=>{e.preventDefault();if(!contactForm.reportValidity())return;const data=new FormData(contactForm);const multiDay=data.get('tour')==='multi-day';let payload;try{const tour=state.tours.find((t:any)=>t.id===data.get('tour'));payload=makeEnquiryPayload({interests:multiDay?data.getAll('interests').map(String):[],interestsNote:multiDay?String(data.get('interestsNote')||''):'',name:String(data.get('name')),email:String(data.get('email')),guests:Number(data.get('guests')),date:String(data.get('date')||''),tourLang:String(data.get('tourLang')||''),message:String(data.get('message')||''),tour:tour?copy(tour.short):say('Una experiencia personalizada','A personalised experience')},lang);Object.assign(payload,{tourId:String(data.get('tour')||''),consent:makeConsentRecord({privacyAccepted:data.get('privacy')==='accepted',newsletter:data.get('newsletter')==='yes'},lang),website:String(data.get('website')||''),elapsed:Date.now()-formStarted,page:location.pathname})}catch{toast(say('Revisa los datos de tu consulta.','Please review your enquiry details.'));return}
  const endpoint=import.meta.env.PUBLIC_CONTACT_ENDPOINT;if(!endpoint){toast(say(`El envío por correo aún no está activo. Escribe a ${settings.email}.`,`Email sending is not active yet. Please write to ${settings.email}.`));return}
  const submit=contactForm.querySelector('button[type=submit]') as HTMLButtonElement;submit.disabled=true;
- try{const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)});if(!response.ok)throw new Error('Request failed');contactForm.reset();contactForm.hidden=true;$('#contact-result').hidden=false;$('#contact-result').focus()}catch{toast(say(`No se pudo enviar tu consulta. Inténtalo de nuevo o escribe a ${settings.email}.`,`We couldn't send your enquiry. Please try again or write to ${settings.email}.`))}finally{submit.disabled=false}})}
-// Cookie notice: shown until the visitor accepts or rejects. Today only exempt preference storage is used;
-// any optional technology added later must wait for the 'goxo:consent' event with choice 'accepted'.
-const COOKIE_KEY='goxo:cookie-consent',COOKIE_VERSION='2026-11-25';
+ try{const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)});if(!response.ok)throw new Error('Request failed');track('form_submit',{form_id:'plan-your-experience',tour_id:payload.tourId||undefined});contactForm.reset();contactForm.hidden=true;$('#contact-result').hidden=false;$('#contact-result').focus()}catch{toast(say(`No se pudo enviar tu consulta. Inténtalo de nuevo o escribe a ${settings.email}.`,`We couldn't send your enquiry. Please try again or write to ${settings.email}.`))}finally{submit.disabled=false}})}
+// Cookie notice: shown until the visitor accepts or rejects. Preference storage is exempt;
+// optional technologies (Google Analytics, see analytics.ts) wait for the 'goxo:consent' event with choice 'accepted'.
 const cookieBanner=$('#cookie-banner');
 const readConsent=()=>{try{const value=JSON.parse(localStorage.getItem(COOKIE_KEY)||'null');return value?.version===COOKIE_VERSION?value:null}catch{return null}};
 const showCookieBanner=(show:boolean)=>{if(cookieBanner)cookieBanner.hidden=!show};

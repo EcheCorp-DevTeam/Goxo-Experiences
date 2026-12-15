@@ -395,7 +395,6 @@
       "category": "gastronomia",
       "categories": [
         "food-gastronomy",
-        "wine",
         "culture"
       ],
       "image": "/media/client/1-bilbao-pintxos-basque-flags.webp",
@@ -775,8 +774,7 @@
       "slug": "gaztelugatxe-mundaka-gernika-tour",
       "category": "costa",
       "categories": [
-        "culture",
-        "adventure"
+        "culture"
       ],
       "image": "/media/client/1-gaztelugatxe-aerial-stairway.webp",
       "imageAlt": {
@@ -1168,7 +1166,8 @@
       "category": "vino",
       "categories": [
         "wine",
-        "food-gastronomy"
+        "food-gastronomy",
+        "culture"
       ],
       "image": "/media/client/1-rioja-vineyards-mountains.webp",
       "imageAlt": {
@@ -1537,8 +1536,8 @@
       "slug": "san-sebastian-getaria-tour-from-bilbao",
       "category": "costa",
       "categories": [
-        "food-gastronomy",
-        "culture"
+        "culture",
+        "food-gastronomy"
       ],
       "image": "/media/client/1-ondarreta-monte-igueldo.webp",
       "imageAlt": {
@@ -1988,8 +1987,10 @@
       "slug": "tailor-made-private-tours-basque-country-rioja",
       "category": "multidia",
       "categories": [
-        "adventure",
-        "off-the-beaten-path"
+        "culture",
+        "food-gastronomy",
+        "wine",
+        "adventure"
       ],
       "image": "/media/client/1-basque-coast-cliffs-panorama.webp",
       "imageAlt": {

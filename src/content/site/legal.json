@@ -143,8 +143,8 @@
       "en": "Privacy Policy"
     },
     "updated": {
-      "es": "Última actualización: 25 de noviembre de 2026",
-      "en": "Last updated: 25 November 2026"
+      "es": "Última actualización: 15 de diciembre de 2026",
+      "en": "Last updated: 15 December 2026"
     },
     "intro": {
       "es": "Cómo trata GOXO Experiences los datos personales que compartes a través de este sitio web, por correo electrónico o por teléfono.",
@@ -254,8 +254,8 @@
           "en": "Who receives your information?"
         },
         "body": {
-          "es": "Nuestros proveedores de alojamiento web, correo electrónico y envío de formularios tratan la información en la medida necesaria para el funcionamiento del sitio web y la gestión de las comunicaciones, conforme a los acuerdos contractuales aplicables.\n\nAl organizar una reserva, podemos compartir la información mínima necesaria con los guías, establecimientos y otros proveedores que participen en la experiencia acordada. También podemos facilitar información a asesores profesionales o a las autoridades públicas cuando sea necesario y lícito.\n\nNo vendemos tus datos personales.",
-          "en": "Our hosting, email and form-delivery providers process information as necessary to operate the website and handle communications, under the applicable contractual arrangements.\n\nWhen organising a booking, we may share the minimum necessary information with the guides, venues and other providers involved in your agreed experience. Information may also be provided to professional advisers or public authorities where necessary and lawful.\n\nWe do not sell your personal data."
+          "es": "Nuestros proveedores de alojamiento web, correo electrónico y envío de formularios tratan la información en la medida necesaria para el funcionamiento del sitio web y la gestión de las comunicaciones, conforme a los acuerdos contractuales aplicables. Si aceptas las cookies de análisis, Google Analytics (Google Ireland Limited) trata datos de navegación agregados por nuestra cuenta, tal como se explica en la Política de cookies.\n\nAl organizar una reserva, podemos compartir la información mínima necesaria con los guías, establecimientos y otros proveedores que participen en la experiencia acordada. También podemos facilitar información a asesores profesionales o a las autoridades públicas cuando sea necesario y lícito.\n\nNo vendemos tus datos personales.",
+          "en": "Our hosting, email and form-delivery providers process information as necessary to operate the website and handle communications, under the applicable contractual arrangements. If you accept analytics cookies, Google Analytics (Google Ireland Limited) processes aggregated browsing data on our behalf, as explained in our Cookie Policy.\n\nWhen organising a booking, we may share the minimum necessary information with the guides, venues and other providers involved in your agreed experience. Information may also be provided to professional advisers or public authorities where necessary and lawful.\n\nWe do not sell your personal data."
         },
         "list": [],
         "after": {
@@ -364,8 +364,8 @@
       "en": "Cookie Policy"
     },
     "updated": {
-      "es": "Última actualización: 25 de noviembre de 2026",
-      "en": "Last updated: 25 November 2026"
+      "es": "Última actualización: 15 de diciembre de 2026",
+      "en": "Last updated: 15 December 2026"
     },
     "intro": {
       "es": "Qué son las cookies y las tecnologías similares, cuáles utiliza este sitio web y cómo puedes gestionarlas.",
@@ -428,13 +428,30 @@
           "en": "3. Technologies used by GOXO"
         },
         "body": {
-          "es": "Este sitio web utiliza el almacenamiento del navegador para recordar tus preferencias de idioma y de animación. No utiliza cookies publicitarias ni de seguimiento. Puedes eliminar las preferencias guardadas desde los ajustes de tu navegador. Para obtener información sobre los datos personales, consulta nuestra Política de privacidad.\n\nEl vídeo de la página de inicio está alojado directamente como un archivo del sitio web, y no mediante un reproductor integrado de YouTube o Vimeo.",
-          "en": "This website uses browser storage to remember your language and animation preferences. It does not use advertising or tracking cookies. You can remove saved preferences through your browser settings. For information about personal data, please read our Privacy Policy.\n\nThe homepage video is hosted directly as a website file, rather than through an embedded YouTube or Vimeo player."
+          "es": "Este sitio web utiliza el almacenamiento del navegador para recordar tus preferencias de idioma y de animación, y para guardar tu elección sobre las cookies. Estas tecnologías son necesarias o de preferencias y no requieren consentimiento.\n\nSi aceptas las cookies opcionales, el sitio web carga Google Analytics 4, un servicio de análisis de Google Ireland Limited, para medir de forma agregada cuántas personas visitan las páginas y qué acciones realizan, como pulsar en WhatsApp o en el correo electrónico o enviar el formulario de contacto. No usamos Google Analytics con fines publicitarios: las señales de Google y la personalización de anuncios están desactivadas, y Google Analytics 4 no registra ni almacena direcciones IP. Google puede tratar estos datos fuera del Espacio Económico Europeo, con las garantías del Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo. Si rechazas las cookies opcionales, Google Analytics no se carga.\n\nEl vídeo de la página de inicio está alojado directamente como un archivo del sitio web, y no mediante un reproductor integrado de YouTube o Vimeo. Este sitio web no utiliza cookies publicitarias.",
+          "en": "This website uses browser storage to remember your language and animation preferences and to save your cookie choice. These technologies are necessary or preference-based and do not require consent.\n\nIf you accept optional cookies, the website loads Google Analytics 4, an analytics service provided by Google Ireland Limited, to measure in aggregate how many people visit our pages and which actions they take, such as tapping WhatsApp or email or sending the contact form. We do not use Google Analytics for advertising: Google signals and ad personalisation are turned off, and Google Analytics 4 does not log or store IP addresses. Google may process this data outside the European Economic Area, under the safeguards of the EU-US Data Privacy Framework and standard contractual clauses. If you reject optional cookies, Google Analytics is not loaded.\n\nThe homepage video is hosted directly as a website file, rather than through an embedded YouTube or Vimeo player. This website does not use advertising cookies."
         },
-        "list": [],
+        "list": [
+          {
+            "es": "goxo:cookie-consent (almacenamiento local, GOXO): guarda si aceptas o rechazas las cookies opcionales. Necesaria. Se conserva hasta que la borres o cambie esta política.",
+            "en": "goxo:cookie-consent (local storage, GOXO): stores whether you accept or reject optional cookies. Necessary. Kept until you delete it or this policy changes."
+          },
+          {
+            "es": "Preferencias de idioma y de animación (almacenamiento local, GOXO): recuerdan tus ajustes de visualización. Preferencias. Se conservan hasta que las borres.",
+            "en": "Language and animation preferences (local storage, GOXO): remember your display settings. Preferences. Kept until you delete them."
+          },
+          {
+            "es": "_ga (cookie, Google Analytics): distingue a los visitantes de forma anónima para obtener estadísticas. Análisis, solo con tu consentimiento. Duración: 2 años.",
+            "en": "_ga (cookie, Google Analytics): distinguishes visitors anonymously to produce statistics. Analytics, only with your consent. Duration: 2 years."
+          },
+          {
+            "es": "_ga_<ID> (cookie, Google Analytics): mantiene el estado de la sesión de análisis. Análisis, solo con tu consentimiento. Duración: 2 años.",
+            "en": "_ga_<ID> (cookie, Google Analytics): keeps the state of the analytics session. Analytics, only with your consent. Duration: 2 years."
+          }
+        ],
         "after": {
-          "es": "",
-          "en": ""
+          "es": "Puedes retirar tu consentimiento en cualquier momento desde la configuración de cookies del pie de página. Al rechazarlas, el sitio web deja de enviar datos a Google Analytics e intenta borrar sus cookies. Más información sobre cómo usa Google los datos: https://policies.google.com/technologies/partner-sites",
+          "en": "You can withdraw your consent at any time through the cookie settings in the footer. When you reject them, the website stops sending data to Google Analytics and tries to delete its cookies. More about how Google uses data: https://policies.google.com/technologies/partner-sites"
         },
         "links": [
           {

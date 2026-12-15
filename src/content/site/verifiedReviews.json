@@ -1,3 +1,175 @@
 {
-  "reviews": []
+  "reviews": [
+    {
+      "tourIds": [
+        "costa-vasca"
+      ],
+      "name": "Elida Lambrechts",
+      "rating": 5,
+      "date": "2026-10",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ0fxGmGzQPY8RffBhNkb3jsA",
+      "body": {
+        "en": "WOW! What a wonderful day we experienced with Endika as our guide through Mundaka, Guernika, y San Juan Gaztelugatxe (the place where Game of Thrones was filmed). Endika was attentive, filled with knowledge and always smiling. Endika suggested the perfect culinary experience with pintxos in Mundaka, not one disappointed us. The best part of the day is that he offered to take my 85 year old mom and 75 year old aunt on a side trip to village of Fruniz where my great great grandfather came from. He truly has the passion in his work as a guide. We are absolutely so lucky to have found Endika in Bilbao.",
+        "es": "¡GUAU! ¡Qué día tan maravilloso pasamos con Endika como guía por Mundaka, Guernika y San Juan Gaztelugatxe (donde se filmó Juego de Tronos)! Endika fue atento, lleno de conocimientos y siempre sonriente. Nos recomendó la experiencia culinaria perfecta con pintxos en Mundaka, y ninguno nos decepcionó. Lo mejor del día fue que se ofreció a llevar a mi madre de 85 años y a mi tía de 75 a una excursión al pueblo de Fruniz, de donde era mi tatarabuelo. Sin duda, le apasiona su trabajo como guía. Tuvimos muchísima suerte de encontrar a Endika en Bilbao."
+      },
+      "origin": {
+        "es": "Reseña de Google · traducida del inglés",
+        "en": "Google review"
+      },
+      "tour": {
+        "es": "Gaztelugatxe, Mundaka y Gernika",
+        "en": "Gaztelugatxe, Mundaka & Gernika"
+      }
+    },
+    {
+      "tourIds": [
+        "bilbao-cultura"
+      ],
+      "name": "Asier Rojo Alonso",
+      "rating": 5,
+      "date": "2026-10",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ0fxGmGzQPY8RffBhNkb3jsA",
+      "body": {
+        "es": "Hicimos un tour privado por Bilbao y el Museo Guggenheim con Endika y fue una experiencia fantástica. Es un guía muy cercano, simpático y con muchísimo conocimiento tanto del museo como de la historia de Bilbao. Nos explicó todo de forma muy amena y descubrimos un montón de curiosidades. ¡Totalmente recomendable para conocer Bilbao y disfrutar de una visita guiada al Guggenheim!",
+        "en": "We did a private tour of Bilbao and the Guggenheim Museum with Endika and it was a fantastic experience. He is a very approachable, friendly guide with a great deal of knowledge about both the museum and the history of Bilbao. He explained everything in a really engaging way and we discovered lots of curiosities. Highly recommended for getting to know Bilbao and enjoying a guided visit to the Guggenheim!"
+      },
+      "origin": {
+        "es": "Reseña de Google",
+        "en": "Google review · translated from Spanish"
+      },
+      "tour": {
+        "es": "Bilbao y Guggenheim",
+        "en": "Bilbao & Guggenheim"
+      }
+    },
+    {
+      "tourIds": [
+        "pintxos"
+      ],
+      "name": "Jan Liska",
+      "rating": 5,
+      "date": "2026-10",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ0fxGmGzQPY8RffBhNkb3jsA",
+      "body": {
+        "en": "This was epic!!!!! We have done many tours, but this was absolutely brilliant. Endika was friendly and knowledgeable but he just went that extra mile and shown us so much more. Pintxos were tasty too. Nothing was too much to ask! Great day in Bilbao (and away)",
+        "es": "¡¡¡Esto fue épico!!! Hemos hecho muchos tours, pero este fue absolutamente genial. Endika fue amable y muy profesional, pero se esforzó al máximo y nos enseñó muchísimo más. Los pintxos también estaban riquísimos. ¡No hubo nada que no pudieran hacer por nosotros! Un día fantástico en Bilbao (y fuera)."
+      },
+      "origin": {
+        "es": "Reseña de Google · traducida del inglés",
+        "en": "Google review"
+      },
+      "tour": {
+        "es": "Pintxos en Bilbao",
+        "en": "Bilbao pintxos"
+      }
+    },
+    {
+      "tourIds": [
+        "costa-vasca",
+        "rioja"
+      ],
+      "name": "Juan Ignacio Carboni",
+      "rating": 5,
+      "date": "2026-10",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ0fxGmGzQPY8RffBhNkb3jsA",
+      "body": {
+        "es": "Una experiencia fantástica descubriendo el País Vasco. El tour a San Juan de Gaztelugatxe y Gernika es una forma increíble de conocer la historia, la cultura y los paisajes de Euskadi. Además, el tour privado de vinos permite descubrir la tradición de La Rioja de una manera mucho más personal y auténtica. Una combinación perfecta de naturaleza, historia, gastronomía y buenos vinos. Muy recomendable para quienes buscan excursiones desde Bilbao y experiencias diferentes por el País Vasco.",
+        "en": "A fantastic experience discovering the Basque Country. The tour to San Juan de Gaztelugatxe and Gernika is an incredible way to learn about the history, culture and landscapes of Euskadi. The private wine tour also lets you discover the traditions of La Rioja in a much more personal and authentic way. A perfect combination of nature, history, food and good wine. Highly recommended for anyone looking for day trips from Bilbao and something different in the Basque Country."
+      },
+      "origin": {
+        "es": "Reseña de Google",
+        "en": "Google review · translated from Spanish"
+      },
+      "tour": {
+        "es": "Gaztelugatxe, Mundaka y Gernika · Rioja",
+        "en": "Gaztelugatxe, Mundaka & Gernika · Rioja"
+      }
+    },
+    {
+      "tourIds": [
+        "rioja",
+        "san-sebastian-getaria"
+      ],
+      "name": "Kelly Burns",
+      "rating": 5,
+      "date": "2026-09",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ0fxGmGzQPY8RffBhNkb3jsA",
+      "body": {
+        "en": "Wonderful! We did a tour of the vineyards of Rioja and toured the towns of San Sebastián and Getaria…guide was very knowledgeable and friendly! We learned so much about the Basque culture! Would strongly recommend! eskerrik asko!!",
+        "es": "¡Maravilloso! Hicimos una excursión por los viñedos de Rioja y visitamos los pueblos de San Sebastián y Getaria… ¡el guía era muy experto y amable! ¡Aprendimos muchísimo sobre la cultura vasca! ¡Lo recomiendo encarecidamente! ¡Eskerrik asko!"
+      },
+      "origin": {
+        "es": "Reseña de Google · traducida del inglés",
+        "en": "Google review"
+      },
+      "tour": {
+        "es": "Rioja · San Sebastián y Getaria",
+        "en": "Rioja · San Sebastián & Getaria"
+      }
+    },
+    {
+      "tourIds": [
+        "costa-vasca"
+      ],
+      "name": "Mailen Cucullu",
+      "rating": 5,
+      "date": "2026-09",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ0fxGmGzQPY8RffBhNkb3jsA",
+      "body": {
+        "es": "Hoy hice el tour por Mundaka, Gastelugaze y Gernica con Endika, realmente lo recomiendo muchísimo, además de enseñarnos los lugares de una manera super interesante y divertida. También nos recomendó los mejores pinchos de cada zona. Muchas gracias Endika! En el proximo viaje hare el tour de pinchos. 10/10",
+        "en": "Today I did the Mundaka, Gaztelugatxe and Gernika tour with Endika and I really can't recommend it enough; he showed us the places in a super interesting and fun way. He also recommended the best pintxos in each area. Thank you so much, Endika! On our next trip I'll do the pintxos tour. 10/10"
+      },
+      "origin": {
+        "es": "Reseña de Google",
+        "en": "Google review · translated from Spanish"
+      },
+      "tour": {
+        "es": "Gaztelugatxe, Mundaka y Gernika",
+        "en": "Gaztelugatxe, Mundaka & Gernika"
+      }
+    },
+    {
+      "tourIds": [
+        "pintxos",
+        "bilbao-cultura"
+      ],
+      "name": "Tyler Peters",
+      "rating": 5,
+      "date": "2026-08",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ0fxGmGzQPY8RffBhNkb3jsA",
+      "body": {
+        "en": "Endika (Endi) is truly a phenomenal guide. Born and raised in the Basque Country, Endi has both lived experience and knowledge of the history of the area. He was able to educate me and entertain me at the same time. Endi was also very helpful at our pinchos stops - I deferred to him and he ordered all the food to ensure I had a wide variety and understood the Basque palate. I will return to Bilbao for sure.",
+        "es": "Endika (Endi) es un guía realmente fenomenal. Nacido y criado en el País Vasco, Endi tiene tanto la experiencia vivida como el conocimiento de la historia de la zona. Consiguió enseñarme y entretenerme al mismo tiempo. También fue de gran ayuda en nuestras paradas de pintxos: me dejé guiar por él y pidió toda la comida para que probara una gran variedad y entendiera el paladar vasco. Sin duda volveré a Bilbao."
+      },
+      "origin": {
+        "es": "Reseña de Google · traducida del inglés",
+        "en": "Google review"
+      },
+      "tour": {
+        "es": "Pintxos en Bilbao · Bilbao y Guggenheim",
+        "en": "Bilbao pintxos · Bilbao & Guggenheim"
+      }
+    },
+    {
+      "tourIds": [
+        "rioja"
+      ],
+      "name": "Peri Lund",
+      "rating": 5,
+      "date": "2026-08",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ0fxGmGzQPY8RffBhNkb3jsA",
+      "body": {
+        "en": "We spent the day with Endika in Laguardia during the total solar eclipse and could not speak more highly of him. He is an incredible guide, is extremely knowledgeable, and catered the tour to our interests. We learned so much and truly enjoyed our time spent together. Thank you Endika!",
+        "es": "Pasamos el día con Endika en Laguardia durante el eclipse total de sol y no podríamos hablar mejor de él. Es un guía increíble, con muchísimos conocimientos, y adaptó el tour a nuestros intereses. Aprendimos muchísimo y disfrutamos de verdad del tiempo que pasamos juntos. ¡Gracias, Endika!"
+      },
+      "origin": {
+        "es": "Reseña de Google · traducida del inglés",
+        "en": "Google review"
+      },
+      "tour": {
+        "es": "Rioja",
+        "en": "Rioja"
+      }
+    }
+  ]
 }
