@@ -19,3 +19,19 @@ body .price-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-
 /* Blog: photo credit right under an image. */
 main .blog-prose p:has(>img:only-child):has(+p>em:only-child){margin-bottom:10px}
 main .blog-prose p:has(>img:only-child)+p:has(>em:only-child){margin-top:0;font-size:13px;line-height:1.5;color:#526252}
+
+/* Photos set within the page content. */
+body .stories-grid .story-card > img,
+body .about-story .host-presentation > :is(img,video),
+body .about-closing > img,
+body .contact-image,
+body .related-tour-grid img,
+body .gallery-track .gallery-tile img,
+body .gallery-grid .gallery-tile:only-child img,
+body .article-content > .article-image{
+  border-radius:12px;
+}
+body .home .host-video-frame{
+  border-radius:12px;
+  overflow:hidden;
+}

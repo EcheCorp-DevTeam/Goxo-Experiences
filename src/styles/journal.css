@@ -5,3 +5,5 @@ main .stories-section.section-pad{padding-top:40px}
 main .stories-section .stories-grid{margin-top:0}
 main .stories-section .filter-row+.stories-grid{margin-top:32px}
 @media (max-width:760px){main .stories-section.section-pad{padding-top:28px}}
+
+main .stories-section .story-card > img{border-radius:12px}

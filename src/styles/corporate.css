@@ -17,7 +17,7 @@
 .corporate-hero-tail span:last-child{text-align:right}
 .corporate-experiences{padding:60px 0 64px}
 .corporate-grid{display:grid;grid-template-columns:1fr;grid-auto-rows:1fr;gap:24px}
-.corporate-card{display:grid;grid-template-columns:.9fr 1.1fr;background:var(--green);border:1px solid var(--green-line)}
+.corporate-card{display:grid;grid-template-columns:.9fr 1.1fr;background:var(--green);border:1px solid var(--green-line);border-radius:12px;overflow:hidden}
 .corporate-card img{display:block;width:100%;height:100%;min-height:270px;object-fit:cover}
 .corporate-card:nth-child(2) img{object-position:center 58%}.corporate-card:nth-child(3) img{object-position:center 68%}
 .corporate-card-content{display:flex;flex-direction:column;justify-content:center;padding:32px 38px}
@@ -28,7 +28,7 @@
 .corporate-partners-copy p+p{margin-top:14px}.corporate-partners-copy .button{margin-top:22px}
 .corporate-roots{background:var(--green);border-block:1px solid var(--green-line);padding:46px 0}
 .corporate-roots-layout{display:grid;grid-template-columns:260px 1fr;gap:64px;align-items:center}
-.corporate-founder{display:block;width:260px;height:300px;object-fit:cover;object-position:center center}
+.corporate-founder{display:block;width:260px;height:300px;object-fit:cover;object-position:center center;border-radius:12px}
 .corporate-roots .corporate-title{margin:10px 0 16px}
 .corporate-roots p{max-width:760px}.corporate-roots p+p{margin-top:12px}
 .corporate-enquiry{padding:64px 0 68px;scroll-margin-top:110px}

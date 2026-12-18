@@ -23,7 +23,14 @@ body .experience-page .detail-hero h1{font-size:clamp(36px,5vw,72px);max-width:2
 .experience-summary ul{padding-left:20px;margin:0}
 .experience-summary li+li{margin-top:12px}
 .experience-summary-cta{width:100%;margin-top:32px}
-.experience-photos.with-reviews{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:48px}
+.experience-photos.with-reviews{display:grid;gap:clamp(28px,4vw,52px)}
+.experience-photos.with-reviews > aside{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
+  column-gap:clamp(24px,4vw,48px);
+  align-items:start;
+}
+.experience-photos.with-reviews > aside > h2{grid-column:1/-1}
 .experience-review{border-bottom:1px solid var(--line);padding:24px 0}
 .experience-review blockquote{margin:0 0 18px}
 .experience-options{max-width:1250px;margin:auto}
@@ -73,7 +80,7 @@ body .experience-page .detail-hero>img{position:absolute;inset:0;width:100%;heig
 body .experience-page .detail-back{position:absolute;top:24px;left:7%;margin:0}
 @media(max-width:760px){
  body .tour-card:nth-child(even) .tour-card-photo,body .tour-card:nth-child(even) .tour-card-body{order:initial}
- .experience-overview,.about-story,.experience-photos.with-reviews{grid-template-columns:1fr}
+ .experience-overview,.about-story{grid-template-columns:1fr}
  body .experience-page .detail-hero{height:65svh;min-height:380px}
  .related-tour-grid,body .related-experiences nav.related-tour-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}
  body .stories-grid.journal-selection{grid-template-columns:1fr}
