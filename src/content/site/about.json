@@ -35,12 +35,8 @@
       "en": "GOXO takes its name from the Basque word “goxo”, evoking something tasty, comforting and made with care."
     },
     {
-      "es": "Esa idea da forma a mi manera de recibirte: a través de un viaje personal y cuidado, conectado con el lugar que visitas.",
-      "en": "That idea shapes the way I welcome you: through personal, thoughtful travel, connected to the place you are visiting."
-    },
-    {
-      "es": "Desde Bilbao, creo experiencias privadas de gastronomía, vino y cultura por el País Vasco y Rioja, adaptadas a tus intereses y a tu ritmo.",
-      "en": "Based in Bilbao, I create private food, wine and cultural experiences across the Basque Country and Rioja, shaped around your interests and your pace."
+      "es": "Fundada por el guía bilbaíno Endika Rojo, GOXO combina el cuidado de una agencia de viajes boutique con la cercanía y el conocimiento de un anfitrión local. Diseñamos experiencias privadas y viajes a medida, trabajando con profesionales locales de confianza que comparten nuestro respeto por la tierra que llamamos hogar.",
+      "en": "Founded by Bilbao-born guide Endika Rojo, GOXO combines the care of a boutique travel agency with the warmth and knowledge of a local host. We design private experiences and tailor-made journeys, working with trusted local professionals who share our care for the place we call home."
     }
   ],
   "aboutCompany": [
@@ -177,7 +173,7 @@
     }
   ],
   "heroImage": "/media/client/1-basque-coast-cliffs-panorama.webp",
-  "portrait": "/media/client/endika-portrait-san-sebastian.webp",
+  "portrait": "/media/client/endika-rojo-goxo-founder-1200.webp",
   "closingImage": "/media/client/endika-conversation-plaza-nueva.webp",
-  "contactImage": "/media/client/endika-portrait-san-sebastian.webp"
+  "contactImage": "/media/client/endika-rojo-goxo-founder-1200.webp"
 }

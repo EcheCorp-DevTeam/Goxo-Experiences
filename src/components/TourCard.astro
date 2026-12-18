@@ -1,10 +1,14 @@
 ---
 import C from './Copy.astro';
+import {splitPrice} from '../data/price';
 import Photo from './ClientPhoto.astro';
 import {languageOf,localizedHref} from '../data/urls';
 const {tour,catalog=false}=Astro.props;
 const lang=languageOf(Astro.url.pathname);
 const href=localizedHref(`/experiences/${tour.slug}/`,lang);
+// Only experiences with an amount (Bilbao) show a price on the card, in a small horizontal box; the rest are quoted on request (client, 17 Dec 2026).
+const priceEs=splitPrice(tour.price?.es),priceEn=splitPrice(tour.price?.en);
+const compactPrice=Boolean(priceEs&&priceEn&&!tour.priceNote?.en&&!tour.priceDetail?.en);
 ---
 <article class:list={['tour-card',{'tour-card-catalog':catalog}]} data-tour-card={tour.id} data-category={tour.category} data-categories={(tour.categories||[]).join(' ')}>
  <a href={href} class="tour-card-photo" aria-label={tour.short[lang]}>{tour.image?<Photo src={tour.image} alt={tour.imageAlt[lang]} data-alt-es={tour.imageAlt.es} data-alt-en={tour.imageAlt.en} data-tour-image={tour.id}/>:<span class="tour-photo-pending" aria-hidden="true"></span>}</a>
@@ -12,7 +16,7 @@ const href=localizedHref(`/experiences/${tour.slug}/`,lang);
   <C tag="h3" data-tour-name={tour.id} {...tour.short}/>{tour.subtitle?.en&&<C tag="p" class="tour-card-subtitle" {...tour.subtitle}/>}
   <C tag="p" class="tour-description" {...tour.description}/>
   <C tag="p" class="tour-card-facts" data-tour-facts={tour.id} {...tour.facts}/>
-  {tour.price?.en&&<p class="tour-price" data-tour-price={tour.id}><C class="tour-price-amount" {...tour.price}/>{tour.priceNote?.en&&<C class="tour-price-note" {...tour.priceNote}/>}</p>}
+  {compactPrice&&<p class:list={['tour-price',{'tour-price-compact':compactPrice}]} data-tour-price={tour.id}>{compactPrice?<><C class="price-sr-only" {...tour.price}/><span class="tour-price-parts" aria-hidden="true"><C class="tour-price-from" es={priceEs.before} en={priceEn.before}/><C class="tour-price-amount" es={priceEs.amount} en={priceEn.amount}/><C class="tour-price-for" es={priceEs.after} en={priceEn.after}/></span></>:<C class="tour-price-amount" {...tour.price}/>}{tour.priceNote?.en&&<C class="tour-price-note" {...tour.priceNote}/>}</p>}
   <div class="tour-card-actions"><C tag="a" class="button button-compact" href={href} es="Ver experiencia" en="View experience"/><C tag="a" class="button button-secondary button-compact" href={`/contact/?tour=${tour.id}`} es="Planifica tu experiencia" en="Plan your experience"/></div>
  </div>
 </article>

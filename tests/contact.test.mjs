@@ -71,3 +71,20 @@ test('the Cloudflare function only accepts JSON posts',async()=>{
  assert.equal(response.status,200);
  assert.deepEqual(await response.json(),{ok:true});
 });
+
+test('a corporate enquiry needs a message, accepts a company, group size and free-text dates, and is labelled as such',async()=>{
+ const corporate={kind:'corporate',language:'en',name:'Ana',email:'ana@example.com',company:'ACME Travel',groupSize:'20',dates:'September 2027, 3–4 days',message:'Team trip',elapsed:9000,consent:{privacyAccepted:true,privacyPolicyVersion:'2026-12-15'}};
+ const enquiry=readEnquiry(corporate);
+ assert.equal(enquiry.kind,'corporate');assert.equal(enquiry.groupSize,20);assert.equal(enquiry.company,'ACME Travel');
+ assert.throws(()=>readEnquiry({...corporate,message:''}));
+ assert.throws(()=>readEnquiry({...corporate,groupSize:'0'}));
+ assert.equal(readEnquiry({...corporate,groupSize:''}).groupSize,null);
+ const {calls,fetchImpl}=fakeBrevo();
+ assert.equal((await handleContact(corporate,env,{fetchImpl,log:quiet})).status,200);
+ assert.match(calls[0].payload.subject,/Nueva consulta de empresa: Ana · ACME Travel/);
+ assert.match(calls[0].payload.textContent,/Fechas previstas: September 2027/);
+ assert.deepEqual(calls[0].payload.tags,['web-enquiry-corporate']);
+ const ack=calls[1].payload;
+ assert.match(ack.textContent,/Group size: 20/);
+ for(const part of [ack.subject,ack.textContent,ack.htmlContent])assert.ok(!part.includes('ACME')&&!part.includes('September'),'free text echoed');
+});

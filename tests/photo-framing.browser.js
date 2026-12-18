@@ -44,7 +44,7 @@ async(sharedPage)=>{
    }
    const delivered=[...seen].filter(file=>file.startsWith('/media/client/'));
    assert(delivered.length===43,`Each delivered photograph must be checked: ${delivered.length}/43 at ${width}`);
-   coverage[width]={uniqueClientPhotos:delivered.length,includesHomePortrait:seen.has('/media/cms/presentation/host-poster.webp')};
+   coverage[width]={uniqueClientPhotos:delivered.length,includesHomePortrait:seen.has('/media/client/endika-rojo-goxo-founder-1200.webp')};
   }
   await page.setViewportSize({width:1440,height:900});
   await page.emulateMedia({reducedMotion:'no-preference'});

@@ -1,0 +1,21 @@
+/* Client changes of 17 Dec 2026: compact Bilbao price box, Home corporate band and blog photo credit. Corporate page: corporate.css. */
+
+/* Price: a small horizontal box with the amount only (Bilbao experiences): "From  590 €  for two". */
+body main .tour-price.tour-price-compact{display:inline-flex;flex-direction:row;align-items:baseline;width:auto;max-width:100%;margin:2px 0 18px;padding:6px 14px 7px;background:transparent;border:1px solid #cfcab9;border-radius:2px}
+body .experience-summary .tour-price.tour-price-compact{margin:0 0 24px;padding:8px 16px 9px;border:1px solid #cfcab9}
+body .tour-price-compact .tour-price-parts{display:inline-flex;align-items:baseline;gap:8px;white-space:nowrap}
+body .tour-price-compact .tour-price-from,body .tour-price-compact .tour-price-for{font-size:12px;font-weight:400;line-height:1.2;color:#526252}
+body .tour-price-compact .tour-price-amount{font:500 22px/1 var(--serif);color:var(--ink)}
+body .experience-summary .tour-price-compact .tour-price-amount{font-size:26px}
+body .price-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Home: compact band after the experiences, linking to Corporate: title and line on the left, button on the right. */
+.home .corporate-band{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 40px;max-width:1180px;margin:0 auto;padding:28px 36px 34px;border-bottom:1px solid var(--line)}
+.home .corporate-band h2{grid-column:1;margin:0;font:400 clamp(28px,2.6vw,36px)/1.15 var(--serif);color:var(--ink)}
+.home .corporate-band p{grid-column:1;margin:0;font-size:15px;line-height:1.6;color:var(--ink)}
+.home .corporate-band .button{grid-column:2;grid-row:1/span 2;width:auto;margin:0;min-height:44px;padding:10px 20px;border-radius:6px;font-size:14px;white-space:nowrap}
+@media(max-width:760px){.home .corporate-band{grid-template-columns:1fr;padding:28px 24px 32px}.home .corporate-band .button{grid-column:1;grid-row:auto;justify-self:start;margin-top:12px}}
+
+/* Blog: photo credit right under an image. */
+main .blog-prose p:has(>img:only-child):has(+p>em:only-child){margin-bottom:10px}
+main .blog-prose p:has(>img:only-child)+p:has(>em:only-child){margin-top:0;font-size:13px;line-height:1.5;color:#526252}

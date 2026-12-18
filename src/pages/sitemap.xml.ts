@@ -1,7 +1,7 @@
 import {tours,posts,hasLanguage} from '../data/tours';
 import {siteOrigin} from '../data/urls';
 export function GET(){
- const paths=['/','/experiences/','/about/','/contact/',...tours.filter(t=>t.published).map(t=>`/experiences/${t.slug}/`),...(posts.length?['/journal/']:[])];
+ const paths=['/','/experiences/','/about/','/incentive-travel-bilbao/','/contact/',...tours.filter(t=>t.published).map(t=>`/experiences/${t.slug}/`),...(posts.length?['/journal/']:[])];
  const escape=(value:string)=>value.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
  const absolute=(path:string)=>escape(new URL(path,siteOrigin).href);
  const entry=(path:string,langs:string[])=>langs.map(lang=>{const localized=lang==='es'?'/es'+path:path;const links=[...(langs.includes('en')?[`<xhtml:link rel="alternate" hreflang="en" href="${absolute(path)}"/>`]:[]),...(langs.includes('es')?[`<xhtml:link rel="alternate" hreflang="es" href="${absolute('/es'+path)}"/>`]:[]),...(langs.includes('en')?[`<xhtml:link rel="alternate" hreflang="x-default" href="${absolute(path)}"/>`]:[])].join('');return `<url><loc>${absolute(localized)}</loc>${links}</url>`}).join('');

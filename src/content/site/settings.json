@@ -29,6 +29,11 @@
       "visible": true
     },
     {
+      "id": "corporate",
+      "label": "Franja Empresas",
+      "visible": true
+    },
+    {
       "id": "way",
       "label": "The GOXO Way",
       "visible": true
@@ -72,6 +77,13 @@
       "label": {
         "es": "Acerca de",
         "en": "About"
+      }
+    },
+    {
+      "href": "/incentive-travel-bilbao/",
+      "label": {
+        "es": "Empresas",
+        "en": "Corporate"
       }
     },
     {

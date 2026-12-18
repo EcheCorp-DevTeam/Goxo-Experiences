@@ -21,8 +21,15 @@ export function readEnquiry(body){
   message:clean(body.message,1500),interests:Array.isArray(body.interests)?body.interests.filter(item=>interestNames[item]).slice(0,8):[],interestsNote:clean(body.interestsNote,1000),
   page:clean(body.page,200),
  };
+ // Corporate page (/incentive-travel-bilbao/): company, group size and free-text dates instead of guests and a calendar date.
+ if(body.kind==='corporate'){
+  Object.assign(enquiry,{kind:'corporate',company:clean(body.company,120),groupSize:body.groupSize===''||body.groupSize==null?null:Number(body.groupSize),dates:clean(body.dates,120),tour:'Viaje para empresas / agencia',guests:null,date:''});
+  if(!enquiry.name||!EMAIL.test(enquiry.email)||!enquiry.message||(enquiry.groupSize!==null&&(!Number.isInteger(enquiry.groupSize)||enquiry.groupSize<1||enquiry.groupSize>999)))throw new Error('Invalid enquiry');
+ }else{
+ enquiry.kind='private';
  if(!enquiry.name||!EMAIL.test(enquiry.email)||!Number.isInteger(enquiry.guests)||enquiry.guests<1||enquiry.guests>10)throw new Error('Invalid enquiry');
  if(enquiry.date&&!/^\d{4}-\d{2}-\d{2}$/.test(enquiry.date))throw new Error('Invalid date');
+ }
  const consent=body.consent||{};
  // An enquiry is only accepted with the privacy policy accepted; the newsletter stays an independent, optional choice.
  if(consent.privacyAccepted!==true)throw new Error('Privacy policy not accepted');
@@ -35,7 +42,12 @@ const table=list=>`<table cellpadding="6" style="border-collapse:collapse;font:1
 // Notification to GOXO, always in Spanish.
 export function composeEmail(enquiry,receivedAt=new Date().toISOString()){
  const yes=enquiry.consent.newsletter;
- const rows=[
+ const corporate=enquiry.kind==='corporate';
+ const rows=corporate?[
+  ['Tipo','Empresas / agencias'],['Nombre',enquiry.name],['Empresa / agencia',enquiry.company||'Sin indicar'],['Correo',enquiry.email],
+  ['Participantes',enquiry.groupSize?String(enquiry.groupSize):'Sin indicar'],['Fechas previstas',enquiry.dates||'Sin indicar'],
+  ['Idioma de la web',enquiry.language==='en'?'Inglés':'Español'],['Mensaje',enquiry.message],
+ ]:[
   ['Nombre',enquiry.name],['Correo',enquiry.email],['Experiencia',enquiry.tour],['Personas',enquiry.guests>=10?'10+':String(enquiry.guests)],
   ['Fecha aproximada',enquiry.date||'Sin indicar'],['Idioma del tour',enquiry.tourLanguage==='en'?'Inglés':enquiry.tourLanguage==='es'?'Español':'Sin indicar'],
   ['Idioma de la web',enquiry.language==='en'?'Inglés':'Español'],
@@ -46,9 +58,9 @@ export function composeEmail(enquiry,receivedAt=new Date().toISOString()){
  const consentRows=[
   ['Política de privacidad',`Aceptada (versión ${enquiry.consent.privacyPolicyVersion||'sin indicar'}): "${enquiry.consent.privacyText}"`],
   ['Newsletter',yes?`SÍ, consentimiento expreso: "${enquiry.consent.newsletterText}"`:'NO. No añadir a la lista de correo.'],
-  ['Registrado en el navegador',enquiry.consent.recordedAt||'Sin indicar'],['Recibido en el servidor',receivedAt],['Página',enquiry.page||'/contact/'],
+  ['Registrado en el navegador',enquiry.consent.recordedAt||'Sin indicar'],['Recibido en el servidor',receivedAt],['Página',enquiry.page||(corporate?'/incentive-travel-bilbao/':'/contact/')],
  ];
- const subject=`Nueva consulta web: ${enquiry.name} · ${enquiry.tour}${yes?' · Newsletter: SÍ':''}`.slice(0,180);
+ const subject=(corporate?`Nueva consulta de empresa: ${enquiry.name}${enquiry.company?` · ${enquiry.company}`:''}${yes?' · Newsletter: SÍ':''}`:`Nueva consulta web: ${enquiry.name} · ${enquiry.tour}${yes?' · Newsletter: SÍ':''}`).slice(0,180);
  const text=[...rows.map(([k,v])=>`${k}: ${v}`),'','Responde a este correo para contestar directamente a la persona.','','REGISTRO DE CONSENTIMIENTO',...consentRows.map(([k,v])=>`${k}: ${v}`)].join('\n');
  const html=`${table(rows)}<p style="font:14px/1.5 Arial,sans-serif;color:#475061">Responde a este correo para contestar directamente a la persona.</p><h3 style="font:600 15px Arial,sans-serif;margin-top:24px">Registro de consentimiento</h3>${table(consentRows)}`;
  return{subject,text,html};
@@ -62,11 +74,11 @@ export function composeAcknowledgement(enquiry){
  const t=(es,english)=>en?english:es;
  const guests=enquiry.guests>=10?'10+':String(enquiry.guests);
  const tourLanguage=enquiry.tourLanguage==='en'?t('Inglés','English'):enquiry.tourLanguage==='es'?t('Español','Spanish'):t('Sin indicar','Not specified');
- const rows=[[t('Personas','Guests'),guests],[t('Fecha aproximada','Approximate date'),enquiry.date||t('Sin indicar','Not specified')],[t('Idioma del tour','Tour language'),tourLanguage]];
+ const rows=enquiry.kind==='corporate'?[[t('Participantes','Group size'),enquiry.groupSize?String(enquiry.groupSize):t('Sin indicar','Not specified')]]:[[t('Personas','Guests'),guests],[t('Fecha aproximada','Approximate date'),enquiry.date||t('Sin indicar','Not specified')],[t('Idioma del tour','Tour language'),tourLanguage]];
  const subject=t('Hemos recibido tu consulta · GOXO Experiences','We have received your enquiry · GOXO Experiences');
  const paragraphs=[
   t('Hola:','Hello,'),
-  t('Gracias por escribir a GOXO Experiences. Hemos recibido tu consulta y Endika te responderá personalmente por correo electrónico para ayudarte a planificar tu experiencia.','Thank you for writing to GOXO Experiences. We have received your enquiry and Endika will reply to you personally by email to help you plan your experience.'),
+  enquiry.kind==='corporate'?t('Gracias por escribir a GOXO Experiences. Hemos recibido tu consulta y Endika te responderá personalmente por correo electrónico para dar forma al programa.','Thank you for writing to GOXO Experiences. We have received your enquiry and Endika will reply to you personally by email to help shape the programme.'):t('Gracias por escribir a GOXO Experiences. Hemos recibido tu consulta y Endika te responderá personalmente por correo electrónico para ayudarte a planificar tu experiencia.','Thank you for writing to GOXO Experiences. We have received your enquiry and Endika will reply to you personally by email to help you plan your experience.'),
   t('Este mensaje solo confirma que tu consulta nos ha llegado. Todavía no confirma disponibilidad ni ninguna reserva: lo revisaremos contigo en nuestra respuesta.','This message only confirms that your enquiry has reached us. It does not yet confirm availability or any booking: we will go through that with you in our reply.'),
  ];
  const after=[
@@ -106,7 +118,7 @@ export async function handleContact(body,env,{fetchImpl=fetch,log=console}={}){
  if(!apiKey||!sender||!to)return{status:503,body:{ok:false,error:'Email service is not configured'}};
  const notification=composeEmail(enquiry);
  try{
-  await sendWithBrevo(apiKey,{...notification,sender,to:[to],replyTo:{email:enquiry.email,name:enquiry.name},tags:['web-enquiry']},fetchImpl);
+  await sendWithBrevo(apiKey,{...notification,sender,to:[to],replyTo:{email:enquiry.email,name:enquiry.name},tags:[enquiry.kind==='corporate'?'web-enquiry-corporate':'web-enquiry']},fetchImpl);
  }catch(error){log.error?.('contact: notification failed',error?.message);return{status:502,body:{ok:false}}}
  // The enquiry has reached GOXO. If the acknowledgement fails, the visitor still sees the enquiry as sent.
  try{

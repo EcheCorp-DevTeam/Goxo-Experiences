@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import C from '../components/Copy.astro';
+import corporate from '../content/site/corporate.json';
+import {consentText} from '../scripts/state';
+import settings from '../content/site/settings.json';
+import {languageOf} from '../data/urls';
+import '../styles/corporate.css';
+const lang=languageOf(Astro.url.pathname);
+const f=corporate.form;
+// Layout from the client's design (17 Dec 2026): presentation, three experiences in rows, travel professionals, The GOXO way, form.
+---
+<Base title={corporate.seoTitle[lang]} description={corporate.seoDescription[lang]}><main id="main" class="corporate-page">
+ <section class="corporate-hero corporate-container" aria-labelledby="corporate-title">
+  <C tag="p" class="eyebrow corporate-label" {...corporate.eyebrow}/>
+  <div class="corporate-hero-intro"><C tag="h1" id="corporate-title" {...corporate.title}/><div class="corporate-intro-copy">{corporate.intro.map(p=><C tag="p" {...p}/>)}</div><div class="corporate-hero-cta"><C tag="a" class="button" href="#enquiry" {...corporate.introCta}/></div></div>
+  <div class="corporate-hero-tail">{corporate.heroTail.map(item=><C {...item}/>)}</div>
+ </section>
+ <section class="corporate-experiences corporate-container" aria-labelledby="corporate-experiences-title">
+  <C tag="h2" id="corporate-experiences-title" class="corporate-title" {...corporate.experiencesTitle}/>
+  <div class="corporate-grid">{corporate.experiences.map(row=><article class="corporate-card"><img src={row.image} alt={row.imageAlt[lang]} data-alt-es={row.imageAlt.es} data-alt-en={row.imageAlt.en} width={row.width} height={row.height} sizes="(max-width: 760px) 100vw, 45vw" loading="lazy" decoding="async"/><div class="corporate-card-content"><C tag="h3" {...row.title}/><C tag="p" {...row.body}/></div></article>)}</div>
+ </section>
+ <section class="corporate-partners corporate-container" id="travel-professionals" aria-labelledby="corporate-partners-title">
+  <div class="corporate-partners-layout"><div><C tag="p" class="eyebrow" {...corporate.professionalsEyebrow}/><C tag="h2" id="corporate-partners-title" class="corporate-title" {...corporate.professionalsTitle}/></div><div class="corporate-partners-copy">{corporate.professionalsBody.map(p=><C tag="p" {...p}/>)}<C tag="a" class="button" href="#enquiry" {...corporate.professionalsCta}/></div></div>
+ </section>
+ <section class="corporate-roots" aria-labelledby="corporate-roots-title">
+  <div class="corporate-container corporate-roots-layout"><img class="corporate-founder" src={corporate.portrait} alt={corporate.portraitAlt[lang]} data-alt-es={corporate.portraitAlt.es} data-alt-en={corporate.portraitAlt.en} width="1200" height="1200" sizes="(max-width: 760px) 100vw, 260px" loading="lazy" decoding="async"/><div><C tag="p" class="eyebrow" {...corporate.wayEyebrow}/><C tag="h2" id="corporate-roots-title" class="corporate-title" {...corporate.wayTitle}/>{corporate.wayBody.map(p=><C tag="p" {...p}/>)}<C tag="a" class="text-link" href="/about/#values" {...corporate.wayLink}/></div></div>
+ </section>
+ <section class="corporate-enquiry corporate-container" id="enquiry" aria-labelledby="corporate-enquiry-title">
+  <div class="corporate-enquiry-layout">
+   <div class="corporate-enquiry-intro"><C tag="p" class="eyebrow" {...corporate.formEyebrow}/><C tag="h2" id="corporate-enquiry-title" class="corporate-title" {...corporate.formTitle}/><C tag="p" {...corporate.formIntro}/><a class="corporate-email" href={`mailto:${settings.email}`}>{settings.email}</a></div>
+   <form id="corporate-form" data-sent={f.sent[lang]} aria-labelledby="corporate-enquiry-title">
+    <div class="corporate-form-grid">
+     <label class="corporate-field"><span><C {...f.name}/> *</span><input name="name" autocomplete="name" required maxlength="80"/></label>
+     <label class="corporate-field"><C {...f.company}/><input name="company" autocomplete="organization" maxlength="120"/></label>
+     <label class="corporate-field"><span><C {...f.email}/> *</span><input type="email" name="email" autocomplete="email" required maxlength="150"/></label>
+     <label class="corporate-field"><C {...f.groupSize}/><input name="groupSize" type="number" min="1" max="999" inputmode="numeric" placeholder={f.groupSizePlaceholder[lang]}/></label>
+     <label class="corporate-field corporate-span"><span><C {...f.dates}/> <C class="corporate-optional" {...f.datesHint}/></span><input name="dates" maxlength="120" placeholder={f.datesPlaceholder[lang]}/></label>
+     <label class="corporate-field corporate-span"><span><C {...f.message}/> *</span><textarea name="message" required maxlength="1500" placeholder={f.messagePlaceholder[lang]}></textarea></label>
+    </div>
+    <div class="corporate-consents">
+     <label class="corporate-consent"><input type="checkbox" name="privacy" value="accepted" required/><span><C es="He leído y acepto la " en="I have read and accept the "/><C tag="a" href="/privacy-policy/" target="_blank" rel="noopener" es="Política de privacidad" en="Privacy Policy"/>. *</span></label>
+     <label class="corporate-consent"><input type="checkbox" name="newsletter" value="yes"/><C {...consentText.newsletter}/></label>
+    </div>
+    <div class="form-trap" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"/></label></div>
+    <C tag="p" class="corporate-legal" es="* Campos obligatorios. Responsable: Endika Rojo Alonso (GOXO Experiences). Finalidad: responder a tu consulta y, solo si marcas la casilla, enviarte la newsletter. Puedes ejercer tus derechos escribiendo a kaixo@goxoexperiences.com. Más información en la Política de privacidad." en="* Required fields. Controller: Endika Rojo Alonso (GOXO Experiences). Purpose: to reply to your enquiry and, only if you tick the box, to send you the newsletter. You can exercise your rights by writing to kaixo@goxoexperiences.com. More information in the Privacy Policy."/>
+    <div class="corporate-form-bottom"><C tag="button" type="submit" class="button" {...corporate.formSubmit}/><p class="form-status" role="status" hidden></p></div>
+   </form>
+  </div>
+ </section>
+</main></Base>
+<script>import '../scripts/corporate-form';</script>

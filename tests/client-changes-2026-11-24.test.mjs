@@ -13,11 +13,12 @@ test('tours reference existing categories and unknown categories are rejected',(
  assert.ok(content.categories.length>=5);
  const broken=structuredClone(content);broken.tours.tours[0].categories=['missing'];assert.throws(()=>validateCMS(broken),/category/);
 });
-test('every experience shows a base price on its card and page, in both languages',()=>{
+test('every experience shows its price on its page, and amounts on its card, in both languages',()=>{
  for(const tour of readCMS().tours.tours){
   assert.ok(tour.price.en&&tour.price.es,tour.id);
   for(const [prefix,lang] of [['','en'],['es/','es']]){
-   assert.ok(page(`${prefix}experiences/index.html`).includes(tour.price[lang]),`${tour.id} card ${lang}`);
+   // Since 17 Dec 2026 only experiences with an amount (Bilbao) show a price on the card.
+   if(/\d/.test(tour.price[lang]))assert.ok(page(`${prefix}experiences/index.html`).includes(tour.price[lang]),`${tour.id} card ${lang}`);
    assert.ok(page(`${prefix}experiences/${tour.slug}/index.html`).includes(tour.price[lang]),`${tour.id} page ${lang}`);
   }
  }

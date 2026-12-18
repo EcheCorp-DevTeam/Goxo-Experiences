@@ -1,0 +1,222 @@
+{
+  "seoTitle": {
+    "es": "Viajes de incentivo y team building en Bilbao | GOXO",
+    "en": "Incentive Travel & Team Building in Bilbao | GOXO"
+  },
+  "seoDescription": {
+    "es": "Viajes de incentivo y team building en Bilbao. Gastronomía, cultura, vino y experiencias a medida para empresas y agencias, con alojamiento y transporte.",
+    "en": "Tailor-made incentive trips and team building in Bilbao. Local experiences, accommodation and transport for companies and travel agencies."
+  },
+  "eyebrow": {
+    "es": "Experiencias para empresas",
+    "en": "Corporate experiences"
+  },
+  "title": {
+    "es": "Viajes de incentivo y team building en Bilbao",
+    "en": "Incentive travel & team building in Bilbao"
+  },
+  "intro": [
+    {
+      "es": "¿Buscas un destino diferente, con carácter? Bienvenidos a Bilbao y al País Vasco: cultura e historia, una gastronomía y unos vinos excepcionales, y paisajes que merece la pena descubrir juntos.",
+      "en": "Looking for a destination with character? Welcome to Bilbao and the Basque Country: a place of rich culture and history, exceptional food and wine, and landscapes worth exploring together."
+    },
+    {
+      "es": "GOXO diseña viajes de incentivo y experiencias a medida para empresas y sus agencias de viajes. Puedes elegir actividades en destino o confiarnos la coordinación de una estancia más completa, con alojamiento, transporte y comidas.",
+      "en": "GOXO creates tailor-made incentive trips and team experiences for companies and their travel agencies. Choose local activities or let us coordinate a wider stay with accommodation, transport and meals."
+    }
+  ],
+  "introCta": {
+    "es": "Planifica tu viaje",
+    "en": "Plan your trip"
+  },
+  "heroTail": [
+    {
+      "es": "Bilbao · País Vasco · Rioja",
+      "en": "Bilbao · The Basque Country · Rioja"
+    },
+    {
+      "es": "Actividades privadas o una estancia completa a medida",
+      "en": "Private activities or a complete tailor-made stay"
+    }
+  ],
+  "experiencesTitle": {
+    "es": "Tu grupo. Vuestra forma de descubrir.",
+    "en": "Your group. Your kind of experience."
+  },
+  "experiences": [
+    {
+      "image": "/media/client/corporate/goxo-corporate-pintxo-workshop-bilbao-1200.webp",
+      "width": 1200,
+      "height": 675,
+      "imageAlt": {
+        "es": "Ilustración de compañeros preparando pintxos en un taller de cocina.",
+        "en": "Illustration of colleagues preparing pintxos together in a cooking workshop."
+      },
+      "title": {
+        "es": "Gastronomía y team building",
+        "en": "Food & team building"
+      },
+      "body": {
+        "es": "Combina un taller de elaboración de pintxos con un tour guiado de pintxos, o comparte una comida cuidadosamente elegida. Experiencias gastronómicas a la medida de tu equipo.",
+        "en": "Combine a hands-on pintxo workshop with a guided pintxo tour, or share carefully chosen meals. Food experiences shaped around your team."
+      }
+    },
+    {
+      "image": "/media/client/corporate/goxo-corporate-boat-guggenheim-bilbao-1200.webp",
+      "width": 1200,
+      "height": 675,
+      "imageAlt": {
+        "es": "Ilustración de un grupo de empresa en barco frente al Museo Guggenheim de Bilbao.",
+        "en": "Illustration of a corporate group enjoying a boat trip past Bilbao’s Guggenheim Museum."
+      },
+      "title": {
+        "es": "Arte, cultura y la ría",
+        "en": "Art, culture & the river"
+      },
+      "body": {
+        "es": "Descubre el Guggenheim, pasea por el Casco Viejo de Bilbao o conoce la ciudad desde el agua con un paseo privado en barco.",
+        "en": "Discover the Guggenheim, walk through Bilbao’s Old Town or see the city from the water on a private boat trip."
+      }
+    },
+    {
+      "image": "/media/client/corporate/goxo-corporate-rioja-winemaker-vineyards-1200.webp",
+      "width": 1200,
+      "height": 800,
+      "imageAlt": {
+        "es": "Ilustración de un grupo de empresa escuchando a un bodeguero entre viñedos de Rioja.",
+        "en": "Illustration of a corporate group listening to a winemaker among Rioja vineyards."
+      },
+      "title": {
+        "es": "Vino y costa vasca",
+        "en": "Wine & the Basque coast"
+      },
+      "body": {
+        "es": "Visita bodegas de Rioja, descubre pueblos costeros o explora San Sebastián y Getaria. Salidas de un día o experiencias que forman parte de un viaje más largo.",
+        "en": "Head to Rioja’s wineries, discover coastal villages or explore San Sebastián and Getaria. Day outings or part of a longer journey."
+      }
+    }
+  ],
+  "professionalsEyebrow": {
+    "es": "Para profesionales del turismo",
+    "en": "For travel professionals"
+  },
+  "professionalsTitle": {
+    "es": "Tu agencia colaboradora en Bilbao y el País Vasco",
+    "en": "Your local partner in Bilbao & the Basque Country"
+  },
+  "professionalsBody": [
+    {
+      "es": "¿Estás preparando un viaje para tus clientes? Colaboramos con agencias de viajes, operadores turísticos y agencias de incentivos para crear experiencias privadas y programas a medida por Bilbao, el País Vasco y Rioja.",
+      "en": "Planning a trip for your clients? We work with travel advisors, tour operators and incentive agencies to create private experiences and tailor-made programmes across Bilbao, the Basque Country and Rioja."
+    },
+    {
+      "es": "Desde una experiencia concreta hasta un itinerario completo en destino, adaptamos nuestra colaboración a tus necesidades, trabajando con profesionales locales cuidadosamente seleccionados. Tendrás contacto directo con Endika, fundador de GOXO, para diseñar la propuesta y coordinar los servicios acordados.",
+      "en": "From a single experience to a complete local itinerary, we adapt our support to your plans, working with carefully chosen local professionals. You’ll have direct contact with Endika, GOXO’s founder, to shape the proposal and coordinate the agreed services."
+    }
+  ],
+  "professionalsCta": {
+    "es": "Hablemos de tu próximo proyecto",
+    "en": "Let’s work together"
+  },
+  "portrait": "/media/client/endika-rojo-goxo-founder-1200.webp",
+  "portraitAlt": {
+    "es": "Endika Rojo, fundador bilbaíno de GOXO Experiences.",
+    "en": "Endika Rojo, Bilbao-born founder of GOXO Experiences."
+  },
+  "wayEyebrow": {
+    "es": "La forma de viajar de GOXO",
+    "en": "The GOXO way"
+  },
+  "wayTitle": {
+    "es": "Raíces locales. Viajar con cuidado.",
+    "en": "Local roots. Thoughtful travel."
+  },
+  "wayBody": [
+    {
+      "es": "Fundada por un guía bilbaíno con experiencia internacional, GOXO combina una atención cercana con colaboradores locales elegidos con cuidado.",
+      "en": "Founded by a Bilbao-born guide with international experience, GOXO combines personal attention with carefully selected local collaborators."
+    },
+    {
+      "es": "Apoyamos a los negocios independientes, respetamos los lugares que visitamos y priorizamos opciones de menor impacto siempre que es posible. También nos comprometemos a destinar una parte de nuestros beneficios a proyectos medioambientales locales.",
+      "en": "We support independent businesses, respect the places we visit and favour lower-impact options where practical. We also commit a share of our profits to local environmental projects."
+    }
+  ],
+  "wayLink": {
+    "es": "Descubre nuestros valores",
+    "en": "Discover our values"
+  },
+  "formEyebrow": {
+    "es": "Vamos a planearlo juntos",
+    "en": "Let’s plan it together"
+  },
+  "formTitle": {
+    "es": "¿Qué tienes en mente?",
+    "en": "What do you have in mind?"
+  },
+  "formIntro": {
+    "es": "¿Organizas un viaje para tu equipo o para los clientes de tu agencia? Cuéntanos las fechas, el grupo y vuestros intereses. Te ayudaremos a dar forma al programa.",
+    "en": "Planning for your team or your agency’s clients? Tell us about your dates, group and interests. We will help shape the programme."
+  },
+  "form": {
+    "name": {
+      "es": "Nombre",
+      "en": "Name"
+    },
+    "company": {
+      "es": "Empresa / agencia",
+      "en": "Company / agency"
+    },
+    "email": {
+      "es": "Correo electrónico",
+      "en": "Email"
+    },
+    "groupSize": {
+      "es": "Participantes",
+      "en": "Group size"
+    },
+    "groupSizePlaceholder": {
+      "es": "p. ej., 20",
+      "en": "e.g. 20"
+    },
+    "dates": {
+      "es": "Fechas previstas",
+      "en": "Preferred dates"
+    },
+    "datesHint": {
+      "es": "Pueden ser aproximadas",
+      "en": "Approximate dates are fine"
+    },
+    "datesPlaceholder": {
+      "es": "p. ej., septiembre de 2027, 3–4 días",
+      "en": "e.g. September 2027, 3–4 days"
+    },
+    "message": {
+      "es": "Cuéntanos qué estás pensando",
+      "en": "Tell us about your plans"
+    },
+    "messagePlaceholder": {
+      "es": "El grupo, vuestros intereses y el tipo de viaje que buscas…",
+      "en": "Your team, interests and what you have in mind…"
+    },
+    "sent": {
+      "es": "Gracias. Hemos recibido tu consulta y Endika te responderá por correo electrónico para dar forma al programa.",
+      "en": "Thank you. We have received your enquiry and Endika will reply by email to help shape the programme."
+    }
+  },
+  "formSubmit": {
+    "es": "Enviar consulta",
+    "en": "Send your enquiry"
+  },
+  "homeBandTitle": {
+    "es": "¿Organizas un viaje de incentivo a Bilbao?",
+    "en": "Planning an incentive trip to Bilbao?"
+  },
+  "homeBandBody": {
+    "es": "Viajes a medida y experiencias para equipos, empresas y sus agencias de viajes.",
+    "en": "Tailor-made trips and team experiences for companies and their travel agencies."
+  },
+  "homeBandCta": {
+    "es": "Descubre los viajes para empresas",
+    "en": "Explore corporate travel"
+  }
+}
