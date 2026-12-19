@@ -22,6 +22,7 @@ function clearAnalyticsCookies(){
  const host=location.hostname,domains=['',host,`.${host.replace(/^www\./,'')}`];
  document.cookie.split(';').map(part=>part.split('=')[0].trim()).filter(isAnalyticsCookie).forEach(name=>domains.forEach(domain=>{document.cookie=`${name}=; Max-Age=0; path=/${domain?`; domain=${domain}`:''}`}));
 }
+// Later page views: the site changes pages without full reloads (Astro view transitions), so each new URL is sent by hand.
 function pageView(){
  if(!loaded||!consented||excludedPath()||lastPage===location.href)return;
  lastPage=location.href;
@@ -32,8 +33,9 @@ function load(){
  loaded=true;window.gtag=gtag;
  gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
  gtag('js',new Date());
- // Page views are sent by hand because the site changes pages without full reloads (Astro view transitions).
- gtag('config',GA_ID,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});
+ // gtag sends the first page view itself; sending it by hand as well made Google count it twice.
+ lastPage=location.href;
+ gtag('config',GA_ID,{allow_google_signals:false,allow_ad_personalization_signals:false});
  const script=document.createElement('script');script.async=true;script.src=`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_ID)}`;document.head.appendChild(script);
 }
 export function applyConsent(choice:string|null){
