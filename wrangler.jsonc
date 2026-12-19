@@ -1,0 +1,18 @@
+// Cloudflare Workers deployment (Workers & Pages → goxo-experiences, deploy command `npx wrangler deploy`).
+// The site is static: Astro writes dist/ and Workers Static Assets serves it. No @astrojs/cloudflare adapter.
+// Having this file stops `wrangler deploy` from auto-configuring the project with `astro add cloudflare`.
+// worker/index.js only handles POST /api/contact (Brevo, see server/contact.mjs); everything else is a static file.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "goxo-experiences",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  // Keep the variables and secrets set in the dashboard (BREVO_API_KEY, CONTACT_FROM_EMAIL...) on each deploy.
+  "keep_vars": true
+}

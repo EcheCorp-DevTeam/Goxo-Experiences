@@ -1,9 +1,13 @@
 // Google Analytics 4. Nothing is loaded and no cookie is set until the visitor accepts optional cookies
-// in the cookie banner ('goxo:consent' event with choice 'accepted'). Without PUBLIC_GA4_ID it stays off.
+// in the cookie banner ('goxo:consent' event with choice 'accepted'). Review builds keep it off (see GA_ID).
 export const COOKIE_KEY='goxo:cookie-consent';
 // Bumped when the cookie policy changes, so earlier choices are asked again.
 export const COOKIE_VERSION='2026-12-15';
-const GA_ID=String(import.meta.env?.PUBLIC_GA4_ID||'').trim().toUpperCase();
+// GOXO's GA4 property (web stream "Goxo Experiences"). Used on the public launch build (PUBLIC_INDEXABLE=true);
+// PUBLIC_GA4_ID overrides it, and PUBLIC_GA4_ID=off turns analytics off.
+const GOXO_GA4_ID='G-KY15F17ZFG';
+const envId=String(import.meta.env?.PUBLIC_GA4_ID||'').trim().toUpperCase();
+const GA_ID=envId==='OFF'?'':envId||(import.meta.env?.PUBLIC_INDEXABLE==='true'?GOXO_GA4_ID:'');
 export const isMeasurementId=(id:string)=>/^G-[A-Z0-9]{4,}$/.test(id);
 declare global{interface Window{dataLayer?:unknown[];gtag?:(...args:unknown[])=>void}}
 let loaded=false,consented=false,lastPage='';
