@@ -1,6 +1,5 @@
 // Corporate enquiry form (/incentive-travel-bilbao/). Posts to the same endpoint as the contact form with kind 'corporate';
 // server/contact.mjs emails it to kaixo@ through Brevo and sends the acknowledgement.
-import settings from '../content/site/settings.json';
 import {makeConsentRecord} from './state';
 import {track} from './analytics';
 
@@ -8,6 +7,7 @@ function initializeCorporateForm(){
  const form=document.querySelector<HTMLFormElement>('#corporate-form');
  if(!form)return;
  const lang=document.documentElement.lang==='en'?'en':'es';
+ const settings=JSON.parse(document.getElementById('goxo-data')?.textContent||'{}').settings||{};
  const say=(es:string,en:string)=>lang==='en'?en:es;
  const status=form.querySelector<HTMLElement>('.form-status')!;
  const show=(message:string)=>{status.textContent=message;status.hidden=false};
@@ -16,8 +16,7 @@ function initializeCorporateForm(){
   event.preventDefault();
   if(!form.reportValidity())return;
   const data=new FormData(form);
-  const endpoint=import.meta.env.PUBLIC_CONTACT_ENDPOINT;
-  if(!endpoint){show(say(`El envío por correo aún no está activo. Escribe a ${settings.email}.`,`Email sending is not active yet. Please write to ${settings.email}.`));return}
+  const endpoint='/api/contact/';
   const payload={kind:'corporate',language:lang,name:String(data.get('name')||'').trim(),company:String(data.get('company')||'').trim(),email:String(data.get('email')||'').trim(),groupSize:String(data.get('groupSize')||''),dates:String(data.get('dates')||'').trim(),message:String(data.get('message')||'').trim(),consent:makeConsentRecord({privacyAccepted:data.get('privacy')==='accepted',newsletter:data.get('newsletter')==='yes'},lang),website:String(data.get('website')||''),elapsed:Date.now()-started,page:location.pathname};
   const button=form.querySelector<HTMLButtonElement>('button[type=submit]')!;button.disabled=true;
   try{

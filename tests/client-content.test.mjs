@@ -2,6 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {readCMS,validateCMS} from '../scripts/validate-cms.mjs';
+import {page} from './site.mjs';
 
 const json=path=>JSON.parse(readFileSync(new URL(`../${path}`,import.meta.url),'utf8'));
 // This fixture is extracted from the client PDF, independently of the CMS data.
@@ -32,7 +33,7 @@ for(const tour of content.tours.tours){
  test(`${tour.id}: every approved body paragraph appears in the built page in both languages`,()=>{
   for(const language of ['en','es']){
    const path=`dist/${language==='es'?'es/':''}experiences/${tour.slug}/index.html`;
-   const rendered=htmlText(readFileSync(new URL(`../${path}`,import.meta.url),'utf8'));
+   const rendered=htmlText(page(path));
    const copy=[tour.name,tour.catalogDescription,tour.story,...tour.stops,...tour.stopCopy,tour.scheduleNote,...tour.includes,...tour.sections.map(item=>item.text),...tour.faqs.flatMap(item=>[item.question,item.answer]),tour.finalCta.title,tour.finalCta.body];
    for(const item of copy)for(const paragraph of item[language].split(/\n\s*\n/))if(paragraph)assert.ok(rendered.includes(normalize(paragraph)),`${path}: missing ${paragraph.slice(0,90)}`);
   }
@@ -48,8 +49,8 @@ test('Home, About and general FAQs preserve the full client copy',()=>{
  assert.deepEqual(about.values.map(v=>({title:v.title.en,body:v.body.en})),source.values);
  assert.deepEqual(faq.faqs.map(f=>({question:f.question.en,answer:f.answer.en})),source.faqs);
  assert.deepEqual(way.reasons.map(r=>({title:r.title.en,body:r.body.en})),source.reasons);
- const page=htmlText(readFileSync(new URL('../dist/about/index.html',import.meta.url),'utf8'));
- for(const value of [...about.aboutIntro,...about.aboutCompany,...about.values.flatMap(v=>[v.title,v.body])])assert.ok(page.includes(normalize(value.en)),value.en.slice(0,80));
+ const rendered=htmlText(page('about/index.html'));
+ for(const value of [...about.aboutIntro,...about.aboutCompany,...about.values.flatMap(v=>[v.title,v.body])])assert.ok(rendered.includes(normalize(value.en)),value.en.slice(0,80));
 });
 
 test('all selected unique photographs have bilingual alt text and real WebP variants',()=>{
@@ -78,19 +79,19 @@ test('incomplete content and unknown related tours cannot be published',()=>{
 test('journal is permanently linked, empty selection is hidden and contact defaults match locale',()=>{
  for(const language of ['en','es']){
   const prefix=`dist/${language==='es'?'es/':''}`;
-  const home=readFileSync(new URL(`../${prefix}index.html`,import.meta.url),'utf8');
+  const home=page(`${prefix}index.html`);
   assert.ok(home.includes(`href="/${language==='es'?'es/':''}journal/"`));
   assert.ok(!home.includes('journal-selection'));
   assert.ok(!home.includes('class="footer-nav"'));
   assert.match(home,/id="language-toggle"[^>]*aria-expanded="false"/);
   assert.ok(home.includes('data-language-option="en"')&&home.includes('data-language-option="es"'));
   assert.ok(!home.includes('/media/flags/'));
-  const contact=readFileSync(new URL(`../${prefix}contact/index.html`,import.meta.url),'utf8');
+  const contact=page(`${prefix}contact/index.html`);
   assert.match(contact,new RegExp(`<option[^>]*value="${language}"[^>]*selected`));
  }
 });
 test('About closing video is optional and keeps the photo as poster and fallback',()=>{
- const about=json('src/content/site/about.json'),config=readFileSync(new URL('../keystatic.config.ts',import.meta.url),'utf8'),view=readFileSync(new URL('../src/views/acerca-de.astro',import.meta.url),'utf8');
+ const about=json('src/content/site/about.json'),config=readFileSync(new URL('../src/cms/schema.ts',import.meta.url),'utf8'),view=readFileSync(new URL('../src/views/acerca-de.astro',import.meta.url),'utf8');
  assert.equal(typeof about.closingVideo.show,'boolean');
  assert.match(config,/closingVideo:fields\.object\(\{show:fields\.checkbox\(/);
  assert.match(view,/closingVideo\?\.show\?\(closingVideo\.videoUrl\|\|closingVideo\.video\|\|''\):''/);

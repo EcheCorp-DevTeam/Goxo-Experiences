@@ -1,13 +1,15 @@
 import {gsap} from 'gsap';
 import {ScrollTrigger} from 'gsap/ScrollTrigger';
-import {localizedHref,isPublicProduction} from '../data/urls';
-import imageAlts from '../data/image-alts';
-import settings from '../content/site/settings.json';
-import {interfaceCopy} from '../data/interface';
+import {makeLocalizedHref,isPublicProduction} from '../data/url-rules';
 import {STORAGE_KEY,validateState,safeImage,makeEnquiryPayload,makeConsentRecord,tourHref} from './state';
 import {COOKIE_KEY,COOKIE_VERSION,track} from './analytics';
+// The site content comes from the page (#goxo-data, written by Base.astro), so this bundle never carries it.
+let settings:any={},imageAlts:any={},interfaceCopy:any={},pageTours:any[]=[];
+const localizedHref=makeLocalizedHref(()=>pageTours);
 function initializePage(){
 const events=new AbortController();
+const pageData=JSON.parse(document.getElementById('goxo-data')?.textContent||'{}');
+({settings={},imageAlts={},interfaceCopy={}}=pageData);pageTours=pageData.tours||[];
 const on=(target:any,type:string,handler:any,options:any={})=>target.addEventListener(type,handler,{...options,signal:events.signal});
 const $=(selector:string):any=>document.querySelector(selector);
 const $$=(selector:string):any[]=>Array.from(document.querySelectorAll(selector));
@@ -34,11 +36,11 @@ if(hero&&header){
  on(window,'scroll',updateHeader,{passive:true});on(window,'resize',updateHeader);
  headerObserver=new IntersectionObserver(updateHeader);headerObserver.observe(hero);updateHeader();
 }
-const seed=JSON.parse($('#goxo-data').textContent);
+const seed=pageData;
 const baseIds=seed.tours.map((t:any)=>t.id),sceneIds=seed.media.panoramas.map((p:any)=>p.id);
 const defaults={version:1,tours:seed.tours,sceneOrder:sceneIds};
-let state=structuredClone(defaults),lang=document.documentElement.lang==='en'?'en':'es';
-const isPreview=false; // Keystatic files are the only editable source of public content.
+let state=structuredClone(defaults),lang:'es'|'en'=document.documentElement.lang==='en'?'en':'es';
+const isPreview=false; // The CMS (D1) is the only editable source of public content.
 try{const raw=isPreview?localStorage.getItem(STORAGE_KEY):null;if(raw)state=validateState(JSON.parse(raw),sceneIds)}catch{}
 const copy=(c:any)=>typeof c==='string'?c:(c?.[lang]||c?.es||'');
 const say=(es:string,en:string)=>interfaceCopy[en]?.[lang]||(lang==='es'?es:en);
@@ -105,7 +107,7 @@ let activeTerritory=seed.tours[0].id;
 function selectTerritory(id:string){const tour=state.tours.find((t:any)=>t.id===id&&t.published);if(!tour)return false;activeTerritory=id;const img=$('#hero-landscape');if(img){gsap.killTweensOf(img);const apply=()=>{img.src=tour.image;img.alt=copy(tour.location)};if(canAnimate()){const preload=new Image();preload.src=tour.image;preload.decode().then(()=>{if(activeTerritory!==id)return;if(!canAnimate()){apply();gsap.set(img,{opacity:1});return}gsap.to(img,{opacity:.25,duration:.45,ease:'sine.inOut',onComplete:()=>{apply();gsap.to(img,{opacity:1,duration:.8,ease:'sine.inOut'})}})}).catch(()=>{if(activeTerritory===id)gsap.set(img,{opacity:1})})}else{apply();gsap.set(img,{opacity:1})}}$$('[data-territory]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.territory===id)));const loc=$('#hero-location');if(loc)translated(loc,{es:`${tour.number} / ${tour.short.es.toUpperCase()}`,en:`${tour.number} / ${tour.short.en.toUpperCase()}`});return true}
 $$('[data-territory]').forEach(b=>b.addEventListener('click',()=>selectTerritory(b.dataset.territory)));
 let selectedFilter='all';
-// Categories come from Keystatic; each card lists its categories in data-categories.
+// Categories come from the CMS; each card lists its categories in data-categories.
 const filterIds=()=>['all',...$$('[data-filter]').map(b=>b.dataset.filter).filter((id:string)=>id!=='all')];
 function filterTours(category:string){if(!filterIds().includes(category))throw new Error('Unknown category');selectedFilter=category;let count=0;$$('[data-tour-card]').forEach(card=>{const tour=state.tours.find((t:any)=>t.id===card.dataset.tourCard);const cardCategories=(card.dataset.categories||'').split(' ');card.hidden=!tour?.published||(category!=='all'&&!cardCategories.includes(category));if(!card.hidden)count++});$$('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===category)));if($('#tours-empty'))$('#tours-empty').hidden=count>0;ScrollTrigger.refresh();return count}
 $$('[data-filter]').forEach(b=>b.addEventListener('click',()=>filterTours(b.dataset.filter)));
@@ -152,7 +154,7 @@ $$('[data-values-open]').forEach(button=>on(button,'click',()=>{const open=butto
 function setupGalleryCarousel(){const track=$('#detail-gallery');if(!track||!$('[data-gallery-carousel]'))return;const tiles=()=>$$('#detail-gallery .gallery-tile') as HTMLElement[];const prefetch=(from:number)=>tiles().slice(Math.max(0,from),from+2).forEach(tile=>{const img=tile.querySelector('img');if(img&&img.loading==='lazy')img.loading='eager'});const offset=(tile:HTMLElement)=>tile.offsetLeft-(tiles()[0]?.offsetLeft||0);const current=()=>{let index=0;tiles().forEach((tile,i)=>{if(offset(tile)<=track.scrollLeft+8)index=i});return index};const steps=$$('[data-gallery-step]') as HTMLButtonElement[];const update=()=>{const max=track.scrollWidth-track.clientWidth-8;steps.forEach(button=>{button.disabled=Number(button.dataset.galleryStep)<0?track.scrollLeft<=8:track.scrollLeft>=max});prefetch(current()+1)};steps.forEach(button=>on(button,'click',()=>{const list=tiles();const target=list[Math.min(list.length-1,Math.max(0,current()+Number(button.dataset.galleryStep)))];if(!target)return;prefetch(list.indexOf(target)+1);track.scrollTo({left:offset(target),behavior:canAnimate()?'smooth':'auto'})}));on(track,'scroll',update,{passive:true});on(track,'keydown',(e:KeyboardEvent)=>{if(e.target!==track||(e.key!=='ArrowRight'&&e.key!=='ArrowLeft'))return;e.preventDefault();steps.find(button=>Number(button.dataset.galleryStep)===(e.key==='ArrowRight'?1:-1))?.click()});update()}
 setupGalleryCarousel();
 if(contactForm){const date=contactForm.elements.namedItem('date') as HTMLInputElement;const today=new Date();date.min=[today.getFullYear(),String(today.getMonth()+1).padStart(2,'0'),String(today.getDate()).padStart(2,'0')].join('-');const formStarted=Date.now();contactForm.addEventListener('submit',async(e)=>{e.preventDefault();if(!contactForm.reportValidity())return;const data=new FormData(contactForm);const multiDay=data.get('tour')==='multi-day';let payload;try{const tour=state.tours.find((t:any)=>t.id===data.get('tour'));payload=makeEnquiryPayload({interests:multiDay?data.getAll('interests').map(String):[],interestsNote:multiDay?String(data.get('interestsNote')||''):'',name:String(data.get('name')),email:String(data.get('email')),guests:Number(data.get('guests')),date:String(data.get('date')||''),tourLang:String(data.get('tourLang')||''),message:String(data.get('message')||''),tour:tour?copy(tour.short):say('Una experiencia personalizada','A personalised experience')},lang);Object.assign(payload,{tourId:String(data.get('tour')||''),consent:makeConsentRecord({privacyAccepted:data.get('privacy')==='accepted',newsletter:data.get('newsletter')==='yes'},lang),website:String(data.get('website')||''),elapsed:Date.now()-formStarted,page:location.pathname})}catch{toast(say('Revisa los datos de tu consulta.','Please review your enquiry details.'));return}
- const endpoint=import.meta.env.PUBLIC_CONTACT_ENDPOINT;if(!endpoint){toast(say(`El envío por correo aún no está activo. Escribe a ${settings.email}.`,`Email sending is not active yet. Please write to ${settings.email}.`));return}
+ const endpoint='/api/contact/';
  const submit=contactForm.querySelector('button[type=submit]') as HTMLButtonElement;submit.disabled=true;
  try{const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)});if(!response.ok)throw new Error('Request failed');track('form_submit',{form_id:'plan-your-experience',tour_id:payload.tourId||undefined});contactForm.reset();contactForm.hidden=true;$('#contact-result').hidden=false;$('#contact-result').focus()}catch{toast(say(`No se pudo enviar tu consulta. Inténtalo de nuevo o escribe a ${settings.email}.`,`We couldn't send your enquiry. Please try again or write to ${settings.email}.`))}finally{submit.disabled=false}})}
 // Cookie notice: shown until the visitor accepts or rejects. Preference storage is exempt;

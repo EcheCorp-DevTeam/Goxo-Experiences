@@ -5,7 +5,7 @@ import {posts,postHref,postLanguage} from '../../data/tours';
 import {languageOf,localizedHref} from '../../data/urls';
 import {categoriesOf,categoryFilters} from '../../data/categories';
 import '../../styles/journal.css';
-// Category filters appear automatically once there are enough articles (configurable in Keystatic).
+// Category filters appear automatically once there are enough articles (configurable in /admin).
 const filters=categoryFilters(posts,'journal');
 const label=(post:any)=>post.category?.en?post.category:categoriesOf(post.categories)[0]?.label;
 const lang=languageOf(Astro.url.pathname);

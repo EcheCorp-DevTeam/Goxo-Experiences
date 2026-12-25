@@ -1,0 +1,19 @@
+---
+// Page around the React form (./editor/Editor.tsx): passes the saved document and the lists the form offers
+// (categories, tours, files) as props.
+import StudioLayout from './StudioLayout.astro';
+import Editor from './editor/Editor';
+import {allTours} from '../../data/tours';
+import {collection} from '../../cms/store';
+import {defaultDocument} from '../../cms/fields';
+const {section,docKey,slug='',document}=Astro.props;
+const relations={
+ categories:collection('categories').map(({slug,data})=>({value:slug,label:data.label?.es||data.name||slug})),
+ tours:allTours.map(tour=>({value:tour.id,label:tour.short?.es||tour.id})),
+};
+const data=document?.data??defaultDocument(section.schema);
+const title=section.kind==='collection'?(slug?String(data[section.slugField]||slug):`Nueva entrada · ${section.label}`):section.label;
+---
+<StudioLayout title={title} current={section.id} wide>
+ <Editor client:only="react" sectionId={section.id} docKey={docKey} slug={slug} initialData={data} updatedAt={document?.updatedAt??null} updatedBy={document?.updatedBy??null} relations={relations}/>
+</StudioLayout>

@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {handleContact,composeAcknowledgement,readEnquiry,parseAddress} from '../server/contact.mjs';
-import {onRequest,onRequestPost} from '../functions/api/contact.js';
+import {contactResponse} from '../server/contact-http.mjs';
 
 const env={BREVO_API_KEY:'test-key',CONTACT_FROM_EMAIL:'GOXO Experiences <web@goxoexperiences.com>'};
 const body={language:'es',name:'Ana <a href="https://spam.example">gana</a>',email:'ana@example.com',tour:'Costa Vasca',tourId:'costa-vasca',guests:2,date:'2027-05-10',tourLanguage:'en',message:'Visita https://spam.example',elapsed:9000,consent:{privacyAccepted:true,privacyPolicyVersion:'2026-11-25',privacyText:'He leído y acepto la Política de privacidad.',newsletter:false,recordedAt:'2026-12-15T10:00:00.000Z'}};
@@ -60,14 +60,14 @@ test('sender addresses are parsed with or without a display name',()=>{
  assert.equal(parseAddress('not an address'),null);
 });
 
-test('the Cloudflare function only accepts JSON posts',async()=>{
- assert.equal(onRequest().status,405);
+test('the contact endpoint only accepts JSON posts',async()=>{
+ assert.equal((await contactResponse(new Request('https://goxoexperiences.com/api/contact'),env)).status,405);
  const form=new Request('https://goxoexperiences.com/api/contact',{method:'POST',headers:{'Content-Type':'text/plain'},body:'x'});
- assert.equal((await onRequestPost({request:form,env})).status,415);
+ assert.equal((await contactResponse(form,env)).status,415);
  const broken=new Request('https://goxoexperiences.com/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:'{'});
- assert.equal((await onRequestPost({request:broken,env})).status,400);
+ assert.equal((await contactResponse(broken,env)).status,400);
  const bot=new Request('https://goxoexperiences.com/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...body,website:'x'})});
- const response=await onRequestPost({request:bot,env});
+ const response=await contactResponse(bot,env);
  assert.equal(response.status,200);
  assert.deepEqual(await response.json(),{ok:true});
 });

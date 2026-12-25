@@ -3,9 +3,9 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {readCMS,validateCMS} from '../scripts/validate-cms.mjs';
 import {makeConsentRecord} from '../src/scripts/state.ts';
-import {readEnquiry,composeEmail} from '../api/contact.js';
+import {readEnquiry,composeEmail} from '../server/contact.mjs';
+import {page} from './site.mjs';
 
-const page=path=>readFileSync(new URL(`../dist/${path}`,import.meta.url),'utf8');
 const enquiry={language:'en',name:'Ana',email:'ana@example.com',tour:'Basque Coast',guests:2,date:'',message:'Hello',consent:{privacyAccepted:true,privacyPolicyVersion:'2026-11-25',privacyText:'I have read and accept the Privacy Policy.',newsletter:false,recordedAt:'2026-11-26T10:00:00.000Z'}};
 
 test('tours reference existing categories and unknown categories are rejected',()=>{

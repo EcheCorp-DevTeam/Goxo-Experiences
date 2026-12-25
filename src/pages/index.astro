@@ -4,12 +4,12 @@ import C from '../components/Copy.astro';
 import TourCard from '../components/TourCard.astro';
 import Host from '../components/Host.astro';
 import Photo from '../components/ClientPhoto.astro';
-import {tours,posts,postHref,postLanguage,reasons,reviews as keystaticReviews} from '../data/tours';
+import {tours,posts,postHref,postLanguage,reasons,reviews as cmsReviews} from '../data/tours';
 import {loadGoogleReviews} from '../data/google-reviews';
 import {home} from '../data/home';
 import official from '../data/official';
-import settings from '../content/site/settings.json';
-import corporate from '../content/site/corporate.json';
+import {settings} from '../data/site';
+import {corporate} from '../data/site';
 import {languageOf} from '../data/urls';
 import '../styles/home.css';
 const lang=languageOf(Astro.url.pathname);
@@ -18,9 +18,9 @@ const heroVideo=home.hero.videoUrl||home.hero.video;
 const youtubeId=heroVideo.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/)?.[1];
 const youtubeSrc=youtubeId&&`https://www.youtube-nocookie.com/embed/${youtubeId}?autoplay=1&mute=1&loop=1&playlist=${youtubeId}&controls=0&playsinline=1&rel=0&modestbranding=1&disablekb=1&iv_load_policy=3&fs=0&enablejsapi=1`;
 const googleReviewsUrl=settings.googleReviewsUrl||import.meta.env.PUBLIC_GOOGLE_REVIEWS_URL||'';
-// Reviews come straight from Google at build time when GOOGLE_PLACES_API_KEY is set; otherwise from Keystatic.
+// Reviews come straight from Google (cached 12 h) when GOOGLE_PLACES_API_KEY is set; otherwise from the CMS.
 const google=await loadGoogleReviews();
-const reviews=google.reviews.length>0?google.reviews:keystaticReviews;
+const reviews=google.reviews.length>0?google.reviews:cmsReviews;
 function reviewExcerpt(text:string){
   return text.length>200?text.slice(0,201).replace(/\s+\S*$/u,'').trimEnd()+'…':null;
 }

@@ -1,3 +1,4 @@
-import official from './official';
-export const companyAbout=official.aboutCompany[0];
-export const endikaBio=official.hostStory;
+import {doc,onContent} from '../cms/store';
+export let companyAbout:any;
+export let endikaBio:any;
+onContent(()=>{companyAbout=doc('site/about')?.aboutCompany?.[0];endikaBio=doc('site/about')?.hostStory});

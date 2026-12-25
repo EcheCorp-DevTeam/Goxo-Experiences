@@ -1,2 +1,3 @@
-import legal from '../content/site/legal.json';
-export const {notice,privacy,cookies,terms,cancellation}=legal;
+import {doc,onContent} from '../cms/store';
+export let notice:any,privacy:any,cookies:any,terms:any,cancellation:any;
+onContent(()=>{({notice,privacy,cookies,terms,cancellation}=doc('site/legal'))});

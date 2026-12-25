@@ -1,7 +1,7 @@
 ---
 import Article from '../../components/Article.astro';
 import {postsIn} from '../../data/tours';
-export function getStaticPaths(){return postsIn('en').map(post=>({params:{slug:post.slug},props:{post}}))}
-const {post}=Astro.props;
+const post=postsIn('en').find(post=>post.slug===Astro.params.slug);
+if(!post)return Astro.rewrite('/404/');
 ---
 <Article {post}/>

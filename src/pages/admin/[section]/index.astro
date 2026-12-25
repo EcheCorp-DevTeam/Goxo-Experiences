@@ -1,0 +1,23 @@
+---
+// /admin/<section>/: the form of a single-page section (portada, tours, ajustes...) or the list of a collection (blog, categorías).
+import StudioLayout from '../../../components/cms/StudioLayout.astro';
+import EditorPage from '../../../components/cms/EditorPage.astro';
+import {sectionById} from '../../../cms/registry';
+import {collection} from '../../../cms/store';
+import {db} from '../../../cms/api';
+import {getDocument} from '../../../cms/db';
+const section=sectionById(String(Astro.params.section));
+if(!section)return Astro.rewrite('/404/');
+const document=section.kind==='singleton'?await getDocument(db(),section.key):null;
+const entries=section.kind==='collection'?collection(section.key).sort((a,b)=>String(a.data[section.slugField]||a.slug).localeCompare(String(b.data[section.slugField]||b.slug))):[];
+const columnLabel=(column:string)=>(section.schema as any)[column]?.label||column;
+const cell=(value:any)=>typeof value==='boolean'?(value?'Sí':'No'):value==null?'':String(value);
+---
+{section.kind==='singleton'
+ ?<EditorPage section={section} docKey={section.key} document={document}/>
+ :<StudioLayout title={section.label} current={section.id}>
+   <div class="section-title"><div><h1 class="studio-page-title">{section.label}</h1><p>{entries.length} {entries.length===1?'entrada':'entradas'}</p></div><div class="studio-header-actions">{section.previewUrl&&<a class="studio-button secondary" href="/admin/preview/blog/" target="_blank" rel="noreferrer">Previsualizar</a>}<a class="studio-button" href={`/admin/${section.id}/nuevo/`}>Crear nueva</a></div></div>
+   <div class="table-scroll" role="region" aria-label={section.label} tabindex="0"><table><thead><tr>{(section.columns||[section.slugField]).map(column=><th scope="col">{columnLabel(column)}</th>)}<th scope="col">URL</th></tr></thead>
+    <tbody>{entries.map(entry=><tr>{(section.columns||[section.slugField]).map((column,index)=>index===0?<th scope="row"><a class="row-link" href={`/admin/${section.id}/${entry.slug}/`}>{cell(entry.data[column])||entry.slug}</a></th>:<td>{cell(entry.data[column])}</td>)}<td><code>{entry.slug}</code></td></tr>)}</tbody></table></div>
+   {!entries.length&&<p class="empty-search">Todavía no hay entradas. Pulsa «Crear nueva».</p>}
+  </StudioLayout>}

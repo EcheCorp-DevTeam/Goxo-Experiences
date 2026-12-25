@@ -1,9 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import C from '../components/Copy.astro';
-import corporate from '../content/site/corporate.json';
+import {corporate} from '../data/site';
 import {consentText} from '../scripts/state';
-import settings from '../content/site/settings.json';
+import {settings} from '../data/site';
 import {languageOf} from '../data/urls';
 import '../styles/corporate.css';
 const lang=languageOf(Astro.url.pathname);

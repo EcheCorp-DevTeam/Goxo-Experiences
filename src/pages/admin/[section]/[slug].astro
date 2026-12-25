@@ -1,0 +1,15 @@
+---
+// /admin/<collection>/<slug>/: edits one blog article or category. /admin/<collection>/nuevo/ creates one.
+import EditorPage from '../../../components/cms/EditorPage.astro';
+import {sectionById,SLUG} from '../../../cms/registry';
+import {db} from '../../../cms/api';
+import {getDocument} from '../../../cms/db';
+const section=sectionById(String(Astro.params.section));
+const slug=String(Astro.params.slug);
+if(!section||section.kind!=='collection')return Astro.rewrite('/404/');
+const isNew=slug==='nuevo';
+if(!isNew&&!SLUG.test(slug))return Astro.rewrite('/404/');
+const document=isNew?null:await getDocument(db(),`${section.key}/${slug}`);
+if(!isNew&&!document)return Astro.rewrite('/404/');
+---
+<EditorPage section={section} docKey={isNew?null:`${section.key}/${slug}`} slug={isNew?'':slug} document={document}/>

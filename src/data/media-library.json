@@ -1,0 +1,1132 @@
+{
+ "files": [
+  "/media/apple-touch-icon.png",
+  "/media/bilbao-local-guide.webp",
+  "/media/bilbao.webp",
+  "/media/client/1-basque-coast-cliffs-panorama.webp",
+  "/media/client/1-bilbao-pintxos-basque-flags.webp",
+  "/media/client/1-gaztelugatxe-aerial-stairway.webp",
+  "/media/client/1-guggenheim-bilbao-riverside.webp",
+  "/media/client/1-ondarreta-monte-igueldo.webp",
+  "/media/client/1-rioja-vineyards-mountains.webp",
+  "/media/client/1600/1-basque-coast-cliffs-panorama.webp",
+  "/media/client/1600/1-bilbao-pintxos-basque-flags.webp",
+  "/media/client/1600/1-gaztelugatxe-aerial-stairway.webp",
+  "/media/client/1600/1-guggenheim-bilbao-riverside.webp",
+  "/media/client/1600/1-ondarreta-monte-igueldo.webp",
+  "/media/client/1600/1-rioja-vineyards-mountains.webp",
+  "/media/client/1600/arriaga-theatre-bilbao.webp",
+  "/media/client/1600/bilbao-bar-toast.webp",
+  "/media/client/1600/bilbao-old-town-river.webp",
+  "/media/client/1600/buen-pastor-san-sebastian.webp",
+  "/media/client/1600/coastal-cliffs-walk.webp",
+  "/media/client/1600/cows-mountain-landscape.webp",
+  "/media/client/1600/endika-conversation-plaza-nueva.webp",
+  "/media/client/1600/endika-explaining-bilbao.webp",
+  "/media/client/1600/endika-portrait-san-sebastian.webp",
+  "/media/client/1600/endika-walking-travellers-bilbao.webp",
+  "/media/client/1600/gaztelugatxe-coastal-panorama.webp",
+  "/media/client/1600/gaztelugatxe-stone-steps.webp",
+  "/media/client/1600/gernika-guernica-mural.webp",
+  "/media/client/1600/getaria-old-town-street.webp",
+  "/media/client/1600/gorostiaga-hat-shop-bilbao.webp",
+  "/media/client/1600/green-mountain-valley.webp",
+  "/media/client/1600/guggenheim-bilbao-la-salve.webp",
+  "/media/client/1600/guggenheim-bilbao-steel-sculptures.webp",
+  "/media/client/1600/guggenheim-titanium-detail.webp",
+  "/media/client/1600/la-concha-bay-garden.webp",
+  "/media/client/1600/la-ribera-market-interior.webp",
+  "/media/client/1600/maman-guggenheim-bilbao.webp",
+  "/media/client/1600/mundaka-harbour-terrace.webp",
+  "/media/client/1600/peine-del-viento-sunset.webp",
+  "/media/client/1600/pintxos-white-plates.webp",
+  "/media/client/1600/plaza-constitucion-san-sebastian.webp",
+  "/media/client/1600/plaza-nueva-bilbao.webp",
+  "/media/client/1600/rioja-grapes-sunlight.webp",
+  "/media/client/1600/rioja-wine-tasting-stone-vault.webp",
+  "/media/client/1600/rioja-winery-stone-cellar.webp",
+  "/media/client/1600/san-sebastian-architecture.webp",
+  "/media/client/1600/stone-village-street.webp",
+  "/media/client/1600/stone-winery-facade-vine.webp",
+  "/media/client/1600/sunset-sea-of-clouds.webp",
+  "/media/client/1600/travellers-wine-toast-terrace.webp",
+  "/media/client/1600/urdaibai-estuary.webp",
+  "/media/client/1600/winery-wooden-barrels.webp",
+  "/media/client/640/1-basque-coast-cliffs-panorama.webp",
+  "/media/client/640/1-bilbao-pintxos-basque-flags.webp",
+  "/media/client/640/1-gaztelugatxe-aerial-stairway.webp",
+  "/media/client/640/1-guggenheim-bilbao-riverside.webp",
+  "/media/client/640/1-ondarreta-monte-igueldo.webp",
+  "/media/client/640/1-rioja-vineyards-mountains.webp",
+  "/media/client/640/arriaga-theatre-bilbao.webp",
+  "/media/client/640/bilbao-bar-toast.webp",
+  "/media/client/640/bilbao-old-town-river.webp",
+  "/media/client/640/buen-pastor-san-sebastian.webp",
+  "/media/client/640/coastal-cliffs-walk.webp",
+  "/media/client/640/cows-mountain-landscape.webp",
+  "/media/client/640/endika-conversation-plaza-nueva.webp",
+  "/media/client/640/endika-explaining-bilbao.webp",
+  "/media/client/640/endika-portrait-san-sebastian.webp",
+  "/media/client/640/endika-walking-travellers-bilbao.webp",
+  "/media/client/640/gaztelugatxe-coastal-panorama.webp",
+  "/media/client/640/gaztelugatxe-stone-steps.webp",
+  "/media/client/640/gernika-guernica-mural.webp",
+  "/media/client/640/getaria-old-town-street.webp",
+  "/media/client/640/gorostiaga-hat-shop-bilbao.webp",
+  "/media/client/640/green-mountain-valley.webp",
+  "/media/client/640/guggenheim-bilbao-la-salve.webp",
+  "/media/client/640/guggenheim-bilbao-steel-sculptures.webp",
+  "/media/client/640/guggenheim-titanium-detail.webp",
+  "/media/client/640/la-concha-bay-garden.webp",
+  "/media/client/640/la-ribera-market-interior.webp",
+  "/media/client/640/maman-guggenheim-bilbao.webp",
+  "/media/client/640/mundaka-harbour-terrace.webp",
+  "/media/client/640/peine-del-viento-sunset.webp",
+  "/media/client/640/pintxos-white-plates.webp",
+  "/media/client/640/plaza-constitucion-san-sebastian.webp",
+  "/media/client/640/plaza-nueva-bilbao.webp",
+  "/media/client/640/rioja-grapes-sunlight.webp",
+  "/media/client/640/rioja-wine-tasting-stone-vault.webp",
+  "/media/client/640/rioja-winery-stone-cellar.webp",
+  "/media/client/640/san-sebastian-architecture.webp",
+  "/media/client/640/stone-village-street.webp",
+  "/media/client/640/stone-winery-facade-vine.webp",
+  "/media/client/640/sunset-sea-of-clouds.webp",
+  "/media/client/640/travellers-wine-toast-terrace.webp",
+  "/media/client/640/urdaibai-estuary.webp",
+  "/media/client/640/winery-wooden-barrels.webp",
+  "/media/client/960/1-basque-coast-cliffs-panorama.webp",
+  "/media/client/960/1-bilbao-pintxos-basque-flags.webp",
+  "/media/client/960/1-gaztelugatxe-aerial-stairway.webp",
+  "/media/client/960/1-guggenheim-bilbao-riverside.webp",
+  "/media/client/960/1-ondarreta-monte-igueldo.webp",
+  "/media/client/960/1-rioja-vineyards-mountains.webp",
+  "/media/client/960/arriaga-theatre-bilbao.webp",
+  "/media/client/960/bilbao-bar-toast.webp",
+  "/media/client/960/bilbao-old-town-river.webp",
+  "/media/client/960/buen-pastor-san-sebastian.webp",
+  "/media/client/960/coastal-cliffs-walk.webp",
+  "/media/client/960/cows-mountain-landscape.webp",
+  "/media/client/960/endika-conversation-plaza-nueva.webp",
+  "/media/client/960/endika-explaining-bilbao.webp",
+  "/media/client/960/endika-portrait-san-sebastian.webp",
+  "/media/client/960/endika-walking-travellers-bilbao.webp",
+  "/media/client/960/gaztelugatxe-coastal-panorama.webp",
+  "/media/client/960/gaztelugatxe-stone-steps.webp",
+  "/media/client/960/gernika-guernica-mural.webp",
+  "/media/client/960/getaria-old-town-street.webp",
+  "/media/client/960/gorostiaga-hat-shop-bilbao.webp",
+  "/media/client/960/green-mountain-valley.webp",
+  "/media/client/960/guggenheim-bilbao-la-salve.webp",
+  "/media/client/960/guggenheim-bilbao-steel-sculptures.webp",
+  "/media/client/960/guggenheim-titanium-detail.webp",
+  "/media/client/960/la-concha-bay-garden.webp",
+  "/media/client/960/la-ribera-market-interior.webp",
+  "/media/client/960/maman-guggenheim-bilbao.webp",
+  "/media/client/960/mundaka-harbour-terrace.webp",
+  "/media/client/960/peine-del-viento-sunset.webp",
+  "/media/client/960/pintxos-white-plates.webp",
+  "/media/client/960/plaza-constitucion-san-sebastian.webp",
+  "/media/client/960/plaza-nueva-bilbao.webp",
+  "/media/client/960/rioja-grapes-sunlight.webp",
+  "/media/client/960/rioja-wine-tasting-stone-vault.webp",
+  "/media/client/960/rioja-winery-stone-cellar.webp",
+  "/media/client/960/san-sebastian-architecture.webp",
+  "/media/client/960/stone-village-street.webp",
+  "/media/client/960/stone-winery-facade-vine.webp",
+  "/media/client/960/sunset-sea-of-clouds.webp",
+  "/media/client/960/travellers-wine-toast-terrace.webp",
+  "/media/client/960/urdaibai-estuary.webp",
+  "/media/client/960/winery-wooden-barrels.webp",
+  "/media/client/arriaga-theatre-bilbao.webp",
+  "/media/client/bilbao-bar-toast.webp",
+  "/media/client/bilbao-old-town-river.webp",
+  "/media/client/buen-pastor-san-sebastian.webp",
+  "/media/client/coastal-cliffs-walk.webp",
+  "/media/client/corporate/goxo-corporate-boat-guggenheim-bilbao-1200.webp",
+  "/media/client/corporate/goxo-corporate-pintxo-workshop-bilbao-1200.webp",
+  "/media/client/corporate/goxo-corporate-rioja-winemaker-vineyards-1200.webp",
+  "/media/client/cows-mountain-landscape.webp",
+  "/media/client/endika-conversation-plaza-nueva.webp",
+  "/media/client/endika-explaining-bilbao.webp",
+  "/media/client/endika-portrait-san-sebastian.webp",
+  "/media/client/endika-rojo-goxo-founder-1200.webp",
+  "/media/client/endika-walking-travellers-bilbao.webp",
+  "/media/client/gaztelugatxe-coastal-panorama.webp",
+  "/media/client/gaztelugatxe-stone-steps.webp",
+  "/media/client/gernika-guernica-mural.webp",
+  "/media/client/getaria-old-town-street.webp",
+  "/media/client/gorostiaga-hat-shop-bilbao.webp",
+  "/media/client/green-mountain-valley.webp",
+  "/media/client/guggenheim-bilbao-la-salve.webp",
+  "/media/client/guggenheim-bilbao-steel-sculptures.webp",
+  "/media/client/guggenheim-titanium-detail.webp",
+  "/media/client/la-concha-bay-garden.webp",
+  "/media/client/la-ribera-market-interior.webp",
+  "/media/client/maman-guggenheim-bilbao.webp",
+  "/media/client/mundaka-harbour-terrace.webp",
+  "/media/client/peine-del-viento-sunset.webp",
+  "/media/client/pintxos-white-plates.webp",
+  "/media/client/plaza-constitucion-san-sebastian.webp",
+  "/media/client/plaza-nueva-bilbao.webp",
+  "/media/client/rioja-grapes-sunlight.webp",
+  "/media/client/rioja-wine-tasting-stone-vault.webp",
+  "/media/client/rioja-winery-stone-cellar.webp",
+  "/media/client/san-sebastian-architecture.webp",
+  "/media/client/stone-village-street.webp",
+  "/media/client/stone-winery-facade-vine.webp",
+  "/media/client/sunset-sea-of-clouds.webp",
+  "/media/client/travellers-wine-toast-terrace.webp",
+  "/media/client/urdaibai-estuary.webp",
+  "/media/client/winery-wooden-barrels.webp",
+  "/media/cms/articles/covers/bilbao-before-and-after.webp",
+  "/media/cms/articles/inline/bilbao-before-and-after.webp",
+  "/media/cms/articles/inline/bilbao-pintxos-bar-counter.webp",
+  "/media/cms/articles/inline/bilbao-river-ribera-market.webp",
+  "/media/cms/articles/inline/guggenheim-bilbao-la-salve-bridge.webp",
+  "/media/cms/media/bilbao.webp",
+  "/media/cms/media/coast.webp",
+  "/media/cms/media/endika.webp",
+  "/media/cms/media/grupo.webp",
+  "/media/cms/media/panoramas-0-preview.webp",
+  "/media/cms/media/panoramas-1-preview.webp",
+  "/media/cms/media/panoramas-2-preview.webp",
+  "/media/cms/media/pintxos.webp",
+  "/media/cms/media/rioja.webp",
+  "/media/cms/media/video.mp4",
+  "/media/cms/presentation/hero-poster.webp",
+  "/media/cms/presentation/hero-video.mp4",
+  "/media/cms/presentation/host-poster.webp",
+  "/media/cms/settings/logo.png",
+  "/media/cms/tours/tours-0-image.webp",
+  "/media/endika.webp",
+  "/media/favicon-32.png",
+  "/media/favicon-512.png",
+  "/media/flags/en.svg",
+  "/media/flags/es.svg",
+  "/media/gallery-arriaga.webp",
+  "/media/gallery-bar-bilbao.webp",
+  "/media/gallery-casco-viejo.webp",
+  "/media/gallery-gernika.webp",
+  "/media/gallery-haro.webp",
+  "/media/gallery-laguardia.webp",
+  "/media/gallery-mundaka.webp",
+  "/media/gallery-ribera.webp",
+  "/media/gallery-siete-calles.webp",
+  "/media/gallery-zubizuri.webp",
+  "/media/gaztelugatxe.mp4",
+  "/media/gaztelugatxe.webp",
+  "/media/grain.png",
+  "/media/grupo.webp",
+  "/media/logo-goxo-light.png",
+  "/media/logo-goxo.png",
+  "/media/pano-golden-gate-preview.webp",
+  "/media/pano-golden-gate.jpg",
+  "/media/pano-pool-preview.webp",
+  "/media/pano-pool.jpg",
+  "/media/pano-white-cliff-preview.webp",
+  "/media/pano-white-cliff.jpg",
+  "/media/pintxos.webp",
+  "/media/rioja.webp",
+  "/media/san-sebastian-reference.webp",
+  "/media/sources.json"
+ ],
+ "sizes": {
+  "/media/apple-touch-icon.png": {
+   "width": 180,
+   "height": 180
+  },
+  "/media/bilbao-local-guide.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/bilbao.webp": {
+   "width": 1350,
+   "height": 759
+  },
+  "/media/client/1-basque-coast-cliffs-panorama.webp": {
+   "width": 1920,
+   "height": 1080
+  },
+  "/media/client/1-bilbao-pintxos-basque-flags.webp": {
+   "width": 1350,
+   "height": 1080
+  },
+  "/media/client/1-gaztelugatxe-aerial-stairway.webp": {
+   "width": 1920,
+   "height": 1080
+  },
+  "/media/client/1-guggenheim-bilbao-riverside.webp": {
+   "width": 1920,
+   "height": 1289
+  },
+  "/media/client/1-ondarreta-monte-igueldo.webp": {
+   "width": 1920,
+   "height": 1280
+  },
+  "/media/client/1-rioja-vineyards-mountains.webp": {
+   "width": 1920,
+   "height": 1280
+  },
+  "/media/client/1600/1-basque-coast-cliffs-panorama.webp": {
+   "width": 1600,
+   "height": 900
+  },
+  "/media/client/1600/1-bilbao-pintxos-basque-flags.webp": {
+   "width": 1350,
+   "height": 1080
+  },
+  "/media/client/1600/1-gaztelugatxe-aerial-stairway.webp": {
+   "width": 1600,
+   "height": 900
+  },
+  "/media/client/1600/1-guggenheim-bilbao-riverside.webp": {
+   "width": 1600,
+   "height": 1074
+  },
+  "/media/client/1600/1-ondarreta-monte-igueldo.webp": {
+   "width": 1600,
+   "height": 1067
+  },
+  "/media/client/1600/1-rioja-vineyards-mountains.webp": {
+   "width": 1600,
+   "height": 1067
+  },
+  "/media/client/1600/arriaga-theatre-bilbao.webp": {
+   "width": 1600,
+   "height": 1067
+  },
+  "/media/client/1600/bilbao-bar-toast.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/1600/bilbao-old-town-river.webp": {
+   "width": 1350,
+   "height": 856
+  },
+  "/media/client/1600/buen-pastor-san-sebastian.webp": {
+   "width": 1600,
+   "height": 1066
+  },
+  "/media/client/1600/coastal-cliffs-walk.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/1600/cows-mountain-landscape.webp": {
+   "width": 1350,
+   "height": 823
+  },
+  "/media/client/1600/endika-conversation-plaza-nueva.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/1600/endika-explaining-bilbao.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/1600/endika-portrait-san-sebastian.webp": {
+   "width": 1350,
+   "height": 1080
+  },
+  "/media/client/1600/endika-walking-travellers-bilbao.webp": {
+   "width": 1600,
+   "height": 964
+  },
+  "/media/client/1600/gaztelugatxe-coastal-panorama.webp": {
+   "width": 1600,
+   "height": 900
+  },
+  "/media/client/1600/gaztelugatxe-stone-steps.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/1600/gernika-guernica-mural.webp": {
+   "width": 1600,
+   "height": 1466
+  },
+  "/media/client/1600/getaria-old-town-street.webp": {
+   "width": 1600,
+   "height": 1690
+  },
+  "/media/client/1600/gorostiaga-hat-shop-bilbao.webp": {
+   "width": 1600,
+   "height": 2326
+  },
+  "/media/client/1600/green-mountain-valley.webp": {
+   "width": 1205,
+   "height": 755
+  },
+  "/media/client/1600/guggenheim-bilbao-la-salve.webp": {
+   "width": 1600,
+   "height": 957
+  },
+  "/media/client/1600/guggenheim-bilbao-steel-sculptures.webp": {
+   "width": 1600,
+   "height": 2317
+  },
+  "/media/client/1600/guggenheim-titanium-detail.webp": {
+   "width": 1600,
+   "height": 1089
+  },
+  "/media/client/1600/la-concha-bay-garden.webp": {
+   "width": 1600,
+   "height": 875
+  },
+  "/media/client/1600/la-ribera-market-interior.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/1600/maman-guggenheim-bilbao.webp": {
+   "width": 1600,
+   "height": 2268
+  },
+  "/media/client/1600/mundaka-harbour-terrace.webp": {
+   "width": 1600,
+   "height": 1200
+  },
+  "/media/client/1600/peine-del-viento-sunset.webp": {
+   "width": 1600,
+   "height": 1067
+  },
+  "/media/client/1600/pintxos-white-plates.webp": {
+   "width": 900,
+   "height": 1350
+  },
+  "/media/client/1600/plaza-constitucion-san-sebastian.webp": {
+   "width": 1600,
+   "height": 1124
+  },
+  "/media/client/1600/plaza-nueva-bilbao.webp": {
+   "width": 1600,
+   "height": 1067
+  },
+  "/media/client/1600/rioja-grapes-sunlight.webp": {
+   "width": 1600,
+   "height": 1067
+  },
+  "/media/client/1600/rioja-wine-tasting-stone-vault.webp": {
+   "width": 1600,
+   "height": 2133
+  },
+  "/media/client/1600/rioja-winery-stone-cellar.webp": {
+   "width": 1600,
+   "height": 2134
+  },
+  "/media/client/1600/san-sebastian-architecture.webp": {
+   "width": 1600,
+   "height": 1067
+  },
+  "/media/client/1600/stone-village-street.webp": {
+   "width": 900,
+   "height": 1350
+  },
+  "/media/client/1600/stone-winery-facade-vine.webp": {
+   "width": 1600,
+   "height": 2133
+  },
+  "/media/client/1600/sunset-sea-of-clouds.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/1600/travellers-wine-toast-terrace.webp": {
+   "width": 1600,
+   "height": 985
+  },
+  "/media/client/1600/urdaibai-estuary.webp": {
+   "width": 1600,
+   "height": 1056
+  },
+  "/media/client/1600/winery-wooden-barrels.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/640/1-basque-coast-cliffs-panorama.webp": {
+   "width": 640,
+   "height": 360
+  },
+  "/media/client/640/1-bilbao-pintxos-basque-flags.webp": {
+   "width": 640,
+   "height": 512
+  },
+  "/media/client/640/1-gaztelugatxe-aerial-stairway.webp": {
+   "width": 640,
+   "height": 360
+  },
+  "/media/client/640/1-guggenheim-bilbao-riverside.webp": {
+   "width": 640,
+   "height": 430
+  },
+  "/media/client/640/1-ondarreta-monte-igueldo.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/1-rioja-vineyards-mountains.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/arriaga-theatre-bilbao.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/bilbao-bar-toast.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/bilbao-old-town-river.webp": {
+   "width": 640,
+   "height": 406
+  },
+  "/media/client/640/buen-pastor-san-sebastian.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/coastal-cliffs-walk.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/cows-mountain-landscape.webp": {
+   "width": 640,
+   "height": 390
+  },
+  "/media/client/640/endika-conversation-plaza-nueva.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/endika-explaining-bilbao.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/endika-portrait-san-sebastian.webp": {
+   "width": 640,
+   "height": 512
+  },
+  "/media/client/640/endika-walking-travellers-bilbao.webp": {
+   "width": 640,
+   "height": 385
+  },
+  "/media/client/640/gaztelugatxe-coastal-panorama.webp": {
+   "width": 640,
+   "height": 360
+  },
+  "/media/client/640/gaztelugatxe-stone-steps.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/gernika-guernica-mural.webp": {
+   "width": 640,
+   "height": 586
+  },
+  "/media/client/640/getaria-old-town-street.webp": {
+   "width": 640,
+   "height": 676
+  },
+  "/media/client/640/gorostiaga-hat-shop-bilbao.webp": {
+   "width": 640,
+   "height": 930
+  },
+  "/media/client/640/green-mountain-valley.webp": {
+   "width": 640,
+   "height": 401
+  },
+  "/media/client/640/guggenheim-bilbao-la-salve.webp": {
+   "width": 640,
+   "height": 382
+  },
+  "/media/client/640/guggenheim-bilbao-steel-sculptures.webp": {
+   "width": 640,
+   "height": 927
+  },
+  "/media/client/640/guggenheim-titanium-detail.webp": {
+   "width": 640,
+   "height": 436
+  },
+  "/media/client/640/la-concha-bay-garden.webp": {
+   "width": 640,
+   "height": 350
+  },
+  "/media/client/640/la-ribera-market-interior.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/maman-guggenheim-bilbao.webp": {
+   "width": 640,
+   "height": 907
+  },
+  "/media/client/640/mundaka-harbour-terrace.webp": {
+   "width": 640,
+   "height": 480
+  },
+  "/media/client/640/peine-del-viento-sunset.webp": {
+   "width": 640,
+   "height": 426
+  },
+  "/media/client/640/pintxos-white-plates.webp": {
+   "width": 640,
+   "height": 960
+  },
+  "/media/client/640/plaza-constitucion-san-sebastian.webp": {
+   "width": 640,
+   "height": 450
+  },
+  "/media/client/640/plaza-nueva-bilbao.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/rioja-grapes-sunlight.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/rioja-wine-tasting-stone-vault.webp": {
+   "width": 640,
+   "height": 853
+  },
+  "/media/client/640/rioja-winery-stone-cellar.webp": {
+   "width": 640,
+   "height": 853
+  },
+  "/media/client/640/san-sebastian-architecture.webp": {
+   "width": 640,
+   "height": 426
+  },
+  "/media/client/640/stone-village-street.webp": {
+   "width": 640,
+   "height": 960
+  },
+  "/media/client/640/stone-winery-facade-vine.webp": {
+   "width": 640,
+   "height": 853
+  },
+  "/media/client/640/sunset-sea-of-clouds.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/640/travellers-wine-toast-terrace.webp": {
+   "width": 640,
+   "height": 394
+  },
+  "/media/client/640/urdaibai-estuary.webp": {
+   "width": 640,
+   "height": 422
+  },
+  "/media/client/640/winery-wooden-barrels.webp": {
+   "width": 640,
+   "height": 427
+  },
+  "/media/client/960/1-basque-coast-cliffs-panorama.webp": {
+   "width": 960,
+   "height": 540
+  },
+  "/media/client/960/1-bilbao-pintxos-basque-flags.webp": {
+   "width": 960,
+   "height": 768
+  },
+  "/media/client/960/1-gaztelugatxe-aerial-stairway.webp": {
+   "width": 960,
+   "height": 540
+  },
+  "/media/client/960/1-guggenheim-bilbao-riverside.webp": {
+   "width": 960,
+   "height": 644
+  },
+  "/media/client/960/1-ondarreta-monte-igueldo.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/1-rioja-vineyards-mountains.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/arriaga-theatre-bilbao.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/bilbao-bar-toast.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/bilbao-old-town-river.webp": {
+   "width": 960,
+   "height": 609
+  },
+  "/media/client/960/buen-pastor-san-sebastian.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/coastal-cliffs-walk.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/cows-mountain-landscape.webp": {
+   "width": 960,
+   "height": 585
+  },
+  "/media/client/960/endika-conversation-plaza-nueva.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/endika-explaining-bilbao.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/endika-portrait-san-sebastian.webp": {
+   "width": 960,
+   "height": 768
+  },
+  "/media/client/960/endika-walking-travellers-bilbao.webp": {
+   "width": 960,
+   "height": 578
+  },
+  "/media/client/960/gaztelugatxe-coastal-panorama.webp": {
+   "width": 960,
+   "height": 540
+  },
+  "/media/client/960/gaztelugatxe-stone-steps.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/gernika-guernica-mural.webp": {
+   "width": 960,
+   "height": 879
+  },
+  "/media/client/960/getaria-old-town-street.webp": {
+   "width": 960,
+   "height": 1014
+  },
+  "/media/client/960/gorostiaga-hat-shop-bilbao.webp": {
+   "width": 960,
+   "height": 1395
+  },
+  "/media/client/960/green-mountain-valley.webp": {
+   "width": 960,
+   "height": 601
+  },
+  "/media/client/960/guggenheim-bilbao-la-salve.webp": {
+   "width": 960,
+   "height": 574
+  },
+  "/media/client/960/guggenheim-bilbao-steel-sculptures.webp": {
+   "width": 960,
+   "height": 1391
+  },
+  "/media/client/960/guggenheim-titanium-detail.webp": {
+   "width": 960,
+   "height": 654
+  },
+  "/media/client/960/la-concha-bay-garden.webp": {
+   "width": 960,
+   "height": 525
+  },
+  "/media/client/960/la-ribera-market-interior.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/maman-guggenheim-bilbao.webp": {
+   "width": 960,
+   "height": 1361
+  },
+  "/media/client/960/mundaka-harbour-terrace.webp": {
+   "width": 960,
+   "height": 720
+  },
+  "/media/client/960/peine-del-viento-sunset.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/pintxos-white-plates.webp": {
+   "width": 900,
+   "height": 1350
+  },
+  "/media/client/960/plaza-constitucion-san-sebastian.webp": {
+   "width": 960,
+   "height": 675
+  },
+  "/media/client/960/plaza-nueva-bilbao.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/rioja-grapes-sunlight.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/rioja-wine-tasting-stone-vault.webp": {
+   "width": 960,
+   "height": 1280
+  },
+  "/media/client/960/rioja-winery-stone-cellar.webp": {
+   "width": 960,
+   "height": 1280
+  },
+  "/media/client/960/san-sebastian-architecture.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/stone-village-street.webp": {
+   "width": 900,
+   "height": 1350
+  },
+  "/media/client/960/stone-winery-facade-vine.webp": {
+   "width": 960,
+   "height": 1280
+  },
+  "/media/client/960/sunset-sea-of-clouds.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/960/travellers-wine-toast-terrace.webp": {
+   "width": 960,
+   "height": 591
+  },
+  "/media/client/960/urdaibai-estuary.webp": {
+   "width": 960,
+   "height": 634
+  },
+  "/media/client/960/winery-wooden-barrels.webp": {
+   "width": 960,
+   "height": 640
+  },
+  "/media/client/arriaga-theatre-bilbao.webp": {
+   "width": 1920,
+   "height": 1280
+  },
+  "/media/client/bilbao-bar-toast.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/bilbao-old-town-river.webp": {
+   "width": 1350,
+   "height": 856
+  },
+  "/media/client/buen-pastor-san-sebastian.webp": {
+   "width": 1920,
+   "height": 1280
+  },
+  "/media/client/coastal-cliffs-walk.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/corporate/goxo-corporate-boat-guggenheim-bilbao-1200.webp": {
+   "width": 1200,
+   "height": 675
+  },
+  "/media/client/corporate/goxo-corporate-pintxo-workshop-bilbao-1200.webp": {
+   "width": 1200,
+   "height": 675
+  },
+  "/media/client/corporate/goxo-corporate-rioja-winemaker-vineyards-1200.webp": {
+   "width": 1200,
+   "height": 800
+  },
+  "/media/client/cows-mountain-landscape.webp": {
+   "width": 1350,
+   "height": 823
+  },
+  "/media/client/endika-conversation-plaza-nueva.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/endika-explaining-bilbao.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/endika-portrait-san-sebastian.webp": {
+   "width": 1350,
+   "height": 1080
+  },
+  "/media/client/endika-rojo-goxo-founder-1200.webp": {
+   "width": 1200,
+   "height": 1200
+  },
+  "/media/client/endika-walking-travellers-bilbao.webp": {
+   "width": 1920,
+   "height": 1157
+  },
+  "/media/client/gaztelugatxe-coastal-panorama.webp": {
+   "width": 1920,
+   "height": 1080
+  },
+  "/media/client/gaztelugatxe-stone-steps.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/gernika-guernica-mural.webp": {
+   "width": 1920,
+   "height": 1759
+  },
+  "/media/client/getaria-old-town-street.webp": {
+   "width": 1920,
+   "height": 2028
+  },
+  "/media/client/gorostiaga-hat-shop-bilbao.webp": {
+   "width": 1920,
+   "height": 2791
+  },
+  "/media/client/green-mountain-valley.webp": {
+   "width": 1205,
+   "height": 755
+  },
+  "/media/client/guggenheim-bilbao-la-salve.webp": {
+   "width": 1920,
+   "height": 1148
+  },
+  "/media/client/guggenheim-bilbao-steel-sculptures.webp": {
+   "width": 1920,
+   "height": 2781
+  },
+  "/media/client/guggenheim-titanium-detail.webp": {
+   "width": 1920,
+   "height": 1307
+  },
+  "/media/client/la-concha-bay-garden.webp": {
+   "width": 1920,
+   "height": 1050
+  },
+  "/media/client/la-ribera-market-interior.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/maman-guggenheim-bilbao.webp": {
+   "width": 1920,
+   "height": 2722
+  },
+  "/media/client/mundaka-harbour-terrace.webp": {
+   "width": 1920,
+   "height": 1440
+  },
+  "/media/client/peine-del-viento-sunset.webp": {
+   "width": 1920,
+   "height": 1280
+  },
+  "/media/client/pintxos-white-plates.webp": {
+   "width": 900,
+   "height": 1350
+  },
+  "/media/client/plaza-constitucion-san-sebastian.webp": {
+   "width": 1920,
+   "height": 1349
+  },
+  "/media/client/plaza-nueva-bilbao.webp": {
+   "width": 1920,
+   "height": 1280
+  },
+  "/media/client/rioja-grapes-sunlight.webp": {
+   "width": 1920,
+   "height": 1280
+  },
+  "/media/client/rioja-wine-tasting-stone-vault.webp": {
+   "width": 1920,
+   "height": 2560
+  },
+  "/media/client/rioja-winery-stone-cellar.webp": {
+   "width": 1920,
+   "height": 2560
+  },
+  "/media/client/san-sebastian-architecture.webp": {
+   "width": 1920,
+   "height": 1280
+  },
+  "/media/client/stone-village-street.webp": {
+   "width": 900,
+   "height": 1350
+  },
+  "/media/client/stone-winery-facade-vine.webp": {
+   "width": 1920,
+   "height": 2560
+  },
+  "/media/client/sunset-sea-of-clouds.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/client/travellers-wine-toast-terrace.webp": {
+   "width": 1920,
+   "height": 1182
+  },
+  "/media/client/urdaibai-estuary.webp": {
+   "width": 1920,
+   "height": 1268
+  },
+  "/media/client/winery-wooden-barrels.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/cms/articles/covers/bilbao-before-and-after.webp": {
+   "width": 1368,
+   "height": 768
+  },
+  "/media/cms/articles/inline/bilbao-before-and-after.webp": {
+   "width": 1368,
+   "height": 768
+  },
+  "/media/cms/articles/inline/bilbao-pintxos-bar-counter.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/cms/articles/inline/bilbao-river-ribera-market.webp": {
+   "width": 1350,
+   "height": 856
+  },
+  "/media/cms/articles/inline/guggenheim-bilbao-la-salve-bridge.webp": {
+   "width": 1600,
+   "height": 957
+  },
+  "/media/cms/media/bilbao.webp": {
+   "width": 1350,
+   "height": 759
+  },
+  "/media/cms/media/coast.webp": {
+   "width": 1920,
+   "height": 1233
+  },
+  "/media/cms/media/endika.webp": {
+   "width": 1350,
+   "height": 1080
+  },
+  "/media/cms/media/grupo.webp": {
+   "width": 1920,
+   "height": 1280
+  },
+  "/media/cms/media/panoramas-0-preview.webp": {
+   "width": 1000,
+   "height": 500
+  },
+  "/media/cms/media/panoramas-1-preview.webp": {
+   "width": 1000,
+   "height": 500
+  },
+  "/media/cms/media/panoramas-2-preview.webp": {
+   "width": 1000,
+   "height": 500
+  },
+  "/media/cms/media/pintxos.webp": {
+   "width": 1350,
+   "height": 1080
+  },
+  "/media/cms/media/rioja.webp": {
+   "width": 1920,
+   "height": 1440
+  },
+  "/media/cms/presentation/hero-poster.webp": {
+   "width": 1920,
+   "height": 1233
+  },
+  "/media/cms/presentation/host-poster.webp": {
+   "width": 1350,
+   "height": 1080
+  },
+  "/media/cms/settings/logo.png": {
+   "width": 539,
+   "height": 220
+  },
+  "/media/cms/tours/tours-0-image.webp": {
+   "width": 1920,
+   "height": 1440
+  },
+  "/media/endika.webp": {
+   "width": 1350,
+   "height": 1080
+  },
+  "/media/favicon-32.png": {
+   "width": 32,
+   "height": 32
+  },
+  "/media/favicon-512.png": {
+   "width": 512,
+   "height": 512
+  },
+  "/media/gallery-arriaga.webp": {
+   "width": 1616,
+   "height": 1080
+  },
+  "/media/gallery-bar-bilbao.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/gallery-casco-viejo.webp": {
+   "width": 1350,
+   "height": 1080
+  },
+  "/media/gallery-gernika.webp": {
+   "width": 1600,
+   "height": 2133
+  },
+  "/media/gallery-haro.webp": {
+   "width": 1600,
+   "height": 1165
+  },
+  "/media/gallery-laguardia.webp": {
+   "width": 1600,
+   "height": 1068
+  },
+  "/media/gallery-mundaka.webp": {
+   "width": 1600,
+   "height": 1200
+  },
+  "/media/gallery-ribera.webp": {
+   "width": 1350,
+   "height": 900
+  },
+  "/media/gallery-siete-calles.webp": {
+   "width": 900,
+   "height": 1350
+  },
+  "/media/gallery-zubizuri.webp": {
+   "width": 1350,
+   "height": 856
+  },
+  "/media/gaztelugatxe.webp": {
+   "width": 1920,
+   "height": 1233
+  },
+  "/media/grain.png": {
+   "width": 96,
+   "height": 96
+  },
+  "/media/grupo.webp": {
+   "width": 1920,
+   "height": 1280
+  },
+  "/media/logo-goxo-light.png": {
+   "width": 539,
+   "height": 220
+  },
+  "/media/logo-goxo.png": {
+   "width": 539,
+   "height": 220
+  },
+  "/media/pano-golden-gate-preview.webp": {
+   "width": 1000,
+   "height": 500
+  },
+  "/media/pano-golden-gate.jpg": {
+   "width": 4096,
+   "height": 2048
+  },
+  "/media/pano-pool-preview.webp": {
+   "width": 1000,
+   "height": 500
+  },
+  "/media/pano-pool.jpg": {
+   "width": 4096,
+   "height": 2048
+  },
+  "/media/pano-white-cliff-preview.webp": {
+   "width": 1000,
+   "height": 500
+  },
+  "/media/pano-white-cliff.jpg": {
+   "width": 4096,
+   "height": 2048
+  },
+  "/media/pintxos.webp": {
+   "width": 1350,
+   "height": 1080
+  },
+  "/media/rioja.webp": {
+   "width": 1920,
+   "height": 1440
+  },
+  "/media/san-sebastian-reference.webp": {
+   "width": 1920,
+   "height": 1440
+  }
+ }
+}

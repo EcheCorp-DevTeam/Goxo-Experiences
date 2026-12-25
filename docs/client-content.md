@@ -29,7 +29,7 @@ El inventario reproducible está en `src/data/client-media.json`: 46 JPG selecci
 
 La principal de cada tour es la que comienza por `1-`. About usa la costa panorámica como cabecera, el retrato junto a la historia y la conversación después de los valores. Contacto utiliza el retrato siguiendo la indicación específica del PDF. La foto breve de Home se conserva. GOXO Way utiliza las cuatro imágenes indicadas en el PDF. La terraza de Mundaka no se identifica como el asador opcional; las vacas se describen como animales de pastoreo.
 
-Los campos nuevos —resumen práctico, títulos, opciones/consejos, FAQ de cada experiencia, CTA, diez valores y fotos de About/Contacto— se editan desde Keystatic. Artículos y reseñas pueden asociarse a tours por sus identificadores existentes. Solo se muestran artículos publicados y reseñas verificadas del tour correspondiente; no se han inventado publicaciones ni reseñas.
+Los campos nuevos —resumen práctico, títulos, opciones/consejos, FAQ de cada experiencia, CTA, diez valores y fotos de About/Contacto— se editan desde el panel `/admin/`. Artículos y reseñas pueden asociarse a tours por sus identificadores existentes. Solo se muestran artículos publicados y reseñas verificadas del tour correspondiente; no se han inventado publicaciones ni reseñas.
 
 ## Verificación
 

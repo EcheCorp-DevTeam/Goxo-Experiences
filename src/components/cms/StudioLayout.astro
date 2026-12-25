@@ -1,0 +1,27 @@
+---
+// Frame of every /admin page: sidebar with the sections of src/cms/schema.ts, header with the signed-in editor.
+import {cms,sectionById} from '../../cms/registry';
+import {settings} from '../../data/site';
+import '../../styles/cms-dashboard.css';
+import '../../styles/cms-studio.css';
+const {title,current='',wide=false}=Astro.props;
+const user=Astro.locals.cmsUser||'';
+const href=(id:string)=>`/admin/${id}/`;
+---
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><link rel="icon" type="image/png" href="/media/favicon-32.png"/><title>{title} · GOXO Studio</title></head>
+<body class="goxo-studio">
+ <a class="studio-skip" href="#content">Saltar al contenido</a>
+ <aside class="studio-sidebar">
+  <a href="/admin/" class="studio-brand" aria-label="GOXO Studio, inicio"><img src={settings.logo} alt="GOXO Experiences"/><span>Studio</span></a>
+  <nav aria-label="Gestión del sitio">
+   <a class:list={['overview-link',{'is-current':current===''}]} href="/admin/" aria-current={current===''?'page':undefined}>Vista general</a>
+   {Object.entries(cms.navigation).map(([group,ids])=><div class="nav-group"><p>{group}</p>{ids.map(id=>{const section=sectionById(id);return section&&<a href={href(id)} class:list={{'is-current':current===id}} aria-current={current===id?'page':undefined}>{section.label}</a>})}</div>)}
+  </nav>
+  <div class="sidebar-foot"><span class="local-dot"></span> Publicado en Cloudflare</div>
+ </aside>
+ <div class="studio-workspace">
+  <header class="studio-header"><span>{user&&<>Sesión: <strong>{user}</strong></>}</span><div class="studio-header-actions"><a class="studio-button secondary" href="/" target="_blank" rel="noreferrer">Ver sitio <span aria-hidden="true">↗</span></a><a class="studio-link" href="/cdn-cgi/access/logout">Salir</a></div></header>
+  <main id="content" class:list={{'studio-wide':wide}}><slot/></main>
+ </div>
+</body></html>

@@ -1,12 +1,11 @@
 ---
 import official from '../data/official';
-import settings from '../content/site/settings.json';
-import media from '../content/site/media.json';
+import {settings,media} from '../data/site';
 import {tours} from '../data/tours';
 import {languageOf,localizedHref,siteOrigin} from '../data/urls';
-const {title,description,canonical,business,article,language}=Astro.props;
+const {title,description,canonical,business,article,language,notFound=false}=Astro.props;
 const lang=language||languageOf(Astro.url.pathname);
-const path=localizedHref(Astro.url.pathname,'en');
+const path=notFound?'/404/':localizedHref(Astro.url.pathname,'en');
 const tour=tours.find(t=>path===`/experiences/${t.slug}/`);
 const absolute=(href:string)=>new URL(href,siteOrigin).href;
 const image=absolute(article?.image||tour?.image||settings.logo);

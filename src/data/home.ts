@@ -1,2 +1,3 @@
-import presentation from '../content/site/presentation.json';
-export const home=presentation;
+import {doc,onContent} from '../cms/store';
+export let home:any={};
+onContent(()=>{home=doc('site/presentation')});

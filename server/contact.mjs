@@ -1,5 +1,5 @@
 // Shared logic of the "Plan your experience" form, independent of the hosting.
-// Used by the Cloudflare Worker (worker/index.js, production), the Pages Function (functions/api/contact.js) and the Vercel adapter (api/contact.js).
+// Used by src/pages/api/contact.ts through server/contact-http.mjs (Cloudflare Worker).
 // Email goes through the client's Brevo account (https://developers.brevo.com/reference/send-transac-email):
 //   1. A notification to GOXO (CONTACT_TO_EMAIL, kaixo@ by default) with reply-to set to the visitor.
 //   2. An acknowledgement to the visitor, in the language of the page, that does NOT confirm availability or a booking.

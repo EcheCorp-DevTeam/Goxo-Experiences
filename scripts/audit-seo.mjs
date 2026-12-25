@@ -1,16 +1,28 @@
-// Audit the generated HTML, including pages crawled without JavaScript.
-// Run after astro build: node scripts/audit-seo.mjs [--production]
+// SEO audit of the rendered site, including what crawlers see without JavaScript.
+// The pages are rendered by the Worker, so the audit crawls a running copy of the site:
+//   npm run build && npm run preview            (in another terminal)
+//   node scripts/audit-seo.mjs [--production] [--url http://localhost:4321]
+// Use --production with a build made with PUBLIC_INDEXABLE=true (npm run build:release). Results: output/seo/audit.json.
 import fs from 'node:fs';
-import path from 'node:path';
 const production=process.argv.includes('--production');
-const files=fs.readdirSync('dist',{recursive:true}).filter(f=>String(f).endsWith('.html'));
+const urlFlag=process.argv.indexOf('--url');
+const origin=(urlFlag>0?process.argv[urlFlag+1]:'http://localhost:4321').replace(/\/$/,'');
 const rows=[],errors=[];
 const decode=s=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'");
 const attr=(tag,key)=>decode(tag?.match(new RegExp(`\\b${key}="([^"]*)"`))?.[1]||'');
-for(const file of files){
- const html=fs.readFileSync(path.join('dist',file),'utf8');
- if(/http-equiv="refresh"/i.test(html))continue;
- const url='/'+String(file).replaceAll('\\','/').replace(/index\.html$/,'');
+const status=new Map();
+async function check(pathname){
+ if(!status.has(pathname))status.set(pathname,fetch(origin+pathname,{method:'HEAD',redirect:'manual'}).then(r=>r.status).catch(()=>0));
+ return status.get(pathname);
+}
+const queue=['/','/es/'],seen=new Set(queue);
+while(queue.length&&seen.size<400){
+ const url=queue.shift();
+ const response=await fetch(origin+url,{redirect:'manual'});
+ if(response.status>=300&&response.status<400)continue;
+ if(!(response.headers.get('content-type')||'').includes('text/html'))continue;
+ const html=await response.text();
+ if(response.status!==200){errors.push(`${url}: HTTP ${response.status}`);continue}
  const tags=html.match(/<(?:meta|link)\b[^>]*>/g)||[];
  const meta=name=>attr(tags.find(t=>attr(t,'name')===name),'content');
  const canonical=attr(tags.find(t=>attr(t,'rel')==='canonical'),'href');
@@ -27,30 +39,31 @@ for(const file of files){
  if(!production&&!meta('robots').includes('noindex'))errors.push(url+': review page is indexable');
  for(const tag of html.match(/<a\b[^>]*>/g)||[]){
   const href=attr(tag,'href');if(!href.startsWith('/')||href.startsWith('//'))continue;
-  const pathname=decodeURIComponent(href.split(/[?#]/)[0]);
-  const target=path.join('dist',pathname.endsWith('/')?pathname+'index.html':pathname);
-  if(!fs.existsSync(target))errors.push(url+': broken internal link '+href);
+  const pathname=href.split(/[?#]/)[0];
+  if(pathname.startsWith('/admin/')||pathname.startsWith('/api/'))continue;
+  const code=await check(pathname);
+  if(code>=400||code===0)errors.push(url+': broken internal link '+href);
+  else if(code===200&&!seen.has(pathname)&&!/\.[a-z0-9]+$/i.test(pathname)){seen.add(pathname);queue.push(pathname)}
  }
- for(const tag of html.match(/<img\b[^>]*>/g)||[]){const src=attr(tag,'src');if(src.startsWith('/')&&!fs.existsSync(path.join('dist',src)))errors.push(url+': missing image '+src)}
+ for(const tag of html.match(/<img\b[^>]*>/g)||[]){const src=attr(tag,'src');if(src.startsWith('/')&&await check(src.split(/[?#]/)[0])!==200)errors.push(url+': missing image '+src)}
  rows.push({url,title,titleLength:title.length,descriptionLength:meta('description').length,h1,robots:meta('robots'),canonical,commercial});
 }
-const sitemap=fs.readFileSync('dist/sitemap.xml','utf8');
+const sitemap=await (await fetch(origin+'/sitemap.xml')).text();
 const sitemapUrls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>decode(match[1]));
 const sitemapSet=new Set(sitemapUrls);
 const canonicals=new Set(rows.map(row=>row.canonical));
 if(sitemapSet.size!==sitemapUrls.length)errors.push('Sitemap contains duplicate URLs');
-for(const row of rows.filter(row=>row.commercial)){
- if(!sitemapSet.has(row.canonical))errors.push(row.url+': commercial URL missing from sitemap');
-}
-for(const url of sitemapSet){
- if(!canonicals.has(url))errors.push(url+': sitemap URL has no matching canonical page');
-}
+for(const row of rows.filter(row=>row.commercial))if(!sitemapSet.has(row.canonical))errors.push(row.url+': commercial URL missing from sitemap');
+for(const url of sitemapSet)if(!canonicals.has(url))errors.push(url+': sitemap URL has no matching canonical page');
 if(!sitemap.includes('xmlns:xhtml='))errors.push('Sitemap lacks language alternatives');
-const robots=fs.readFileSync('dist/robots.txt','utf8');
-if(production)for(const file of ['dist/admin/index.html','dist/experiencias/detalle/index.html'])if(fs.existsSync(file))errors.push('Public release includes editor/draft page: '+file);
+const robots=await (await fetch(origin+'/robots.txt')).text();
+if(production){
+ if(![401,403].includes(await check('/admin/')))errors.push('Public release opens /admin/ without Cloudflare Access');
+ if(await check('/experiencias/detalle/')!==404)errors.push('Public release includes the draft page /experiencias/detalle/');
+}
 if(production?robots.includes('Disallow: /\n'):!robots.includes('Disallow: /\n'))errors.push('robots environment policy mismatch');
 fs.mkdirSync('output/seo',{recursive:true});
-fs.writeFileSync('output/seo/audit.json',JSON.stringify({mode:production?'production':'review',pages:rows,errors},null,2)+'\n');
+fs.writeFileSync('output/seo/audit.json',JSON.stringify({mode:production?'production':'review',origin,pages:rows,errors},null,2)+'\n');
 console.log(`${rows.length} HTML pages checked; ${rows.filter(r=>r.commercial).length} commercial pages; ${errors.length} errors.`);
 for(const error of errors)console.error(error);
 if(errors.length)process.exitCode=1;

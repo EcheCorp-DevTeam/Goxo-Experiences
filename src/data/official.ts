@@ -1,7 +1,5 @@
-import home from '../content/site/home.json';
-import way from '../content/site/way.json';
-import about from '../content/site/about.json';
-import faq from '../content/site/faq.json';
-import reviews from '../content/site/reviews.json';
-import tours from '../content/site/tours.json';
-export default {...home,...way,...about,...faq,...reviews,...tours};
+import {doc,onContent} from '../cms/store';
+// The page texts of home, way, about, faq, reviews and tours merged into one object, as the pages expect.
+let official:any={};
+onContent(()=>{official={...doc('site/home'),...doc('site/way'),...doc('site/about'),...doc('site/faq'),...doc('site/reviews'),...doc('site/tours')}});
+export {official as default};
