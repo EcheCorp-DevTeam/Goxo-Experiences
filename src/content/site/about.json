@@ -175,5 +175,10 @@
   "heroImage": "/media/client/1-basque-coast-cliffs-panorama.webp",
   "portrait": "/media/client/endika-rojo-goxo-founder-1200.webp",
   "closingImage": "/media/client/endika-conversation-plaza-nueva.webp",
+  "closingVideo": {
+    "show": false,
+    "video": null,
+    "videoUrl": null
+  },
   "contactImage": "/media/client/endika-rojo-goxo-founder-1200.webp"
 }

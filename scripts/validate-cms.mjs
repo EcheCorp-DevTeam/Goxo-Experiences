@@ -48,6 +48,8 @@ export function validateCMS({tours,settings,presentation,articles,about,verified
  if(about){
   for(const key of ['storyTitle','valuesTitle','valuesIntro'])if(!bilingual(about[key]))throw new Error(`Missing About content: ${key}`);
   if(!Array.isArray(about.values)||about.values.some(value=>!bilingual(value.title)||!bilingual(value.body)))throw new Error('Invalid GOXO values');
+  const closingVideo=about.closingVideo;
+  if(closingVideo?.videoUrl&&!/^https:\/\/\S+$/.test(closingVideo.videoUrl))throw new Error('About video URL must start with https://');
  }
 }
 export function readCMS(){

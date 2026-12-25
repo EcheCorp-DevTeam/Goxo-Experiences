@@ -89,3 +89,11 @@ test('journal is permanently linked, empty selection is hidden and contact defau
   assert.match(contact,new RegExp(`<option[^>]*value="${language}"[^>]*selected`));
  }
 });
+test('About closing video is optional and keeps the photo as poster and fallback',()=>{
+ const about=json('src/content/site/about.json'),config=readFileSync(new URL('../keystatic.config.ts',import.meta.url),'utf8'),view=readFileSync(new URL('../src/views/acerca-de.astro',import.meta.url),'utf8');
+ assert.equal(typeof about.closingVideo.show,'boolean');
+ assert.match(config,/closingVideo:fields\.object\(\{show:fields\.checkbox\(/);
+ assert.match(view,/closingVideo\?\.show\?\(closingVideo\.videoUrl\|\|closingVideo\.video\|\|''\):''/);
+ assert.match(view,/poster=\{official\.closingImage\}/);
+ assert.throws(()=>validateCMS({...content,about:{...content.about,closingVideo:{show:true,video:null,videoUrl:'javascript:alert(1)'}}}),/https/);
+});

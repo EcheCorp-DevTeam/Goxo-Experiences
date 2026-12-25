@@ -5,10 +5,14 @@ import Photo from '../components/ClientPhoto.astro';
 import official from '../data/official';
 import {home} from '../data/home';
 import imageAlts from '../data/image-alts';
+import clientMedia from '../data/client-media.json';
 import {languageOf} from '../data/urls';
 import '../styles/home.css';
 const lang=languageOf(Astro.url.pathname);
 // Each line of the claim stays whole ("Con raíces a las que volver." never breaks before "volver").
+// The CMS can temporarily swap the closing photo for a video; the photo stays as its poster and is shown again when the box is unticked or no video is set.
+const closingVideo=official.closingVideo,closingVideoSrc=closingVideo?.show?(closingVideo.videoUrl||closingVideo.video||''):'';
+const closingMedia=clientMedia.find(item=>official.closingImage===`/media/client/${item.file}`);
 const claimEs=official.aboutClaim.es.split('\n'),claimEn=official.aboutClaim.en.split('\n');
 ---
 <Base title={official.aboutTitle[lang]} description={official.aboutIntro[0][lang]}><main id="main" class="about-page">
@@ -16,7 +20,7 @@ const claimEs=official.aboutClaim.es.split('\n'),claimEn=official.aboutClaim.en.
  <section class="page-heading section-pad"><h1 class="about-claim">{claimEn.map((line,i)=><C class="about-claim-line" es={claimEs[i]??line} en={line}/>)}</h1>{official.aboutIntro.map(p=><C tag="p" {...p}/>)}</section>
  <section class="about-story section-pad" id="story"><div class="about-story-heading"><C tag="h2" class="display-title" {...official.storyTitle}/></div><div class="about-story-text">{official.aboutCompany.map(p=><C tag="p" {...p}/>)}</div><div class="host-presentation"><Photo src={official.portrait} alt={imageAlts[official.portrait][lang]} data-alt-es={imageAlts[official.portrait].es} data-alt-en={imageAlts[official.portrait].en}/>{(home.host.videoUrl||home.host.video)&&<><video id="host-video" data-src={home.host.videoUrl||home.host.video} poster={official.portrait} controls playsinline preload="none" hidden>{home.host.captions.map(track=><track kind="captions" src={track.src} srclang={track.lang} label={track.label}/>)}</video><C tag="button" id="host-play" class="button" {...home.host.play}/><C tag="p" id="host-video-error" role="status" hidden {...home.host.error}/></>}</div></section>
  <section class="about-values section-pad" id="values"><C tag="p" {...official.valuesIntro}/><C tag="h2" class="display-title" {...official.valuesTitle}/><div class="values-controls"><C tag="button" class="text-link" data-values-open="true" aria-controls="values-list" es="Abrir todos" en="Expand all"/><C tag="button" class="text-link" data-values-open="false" aria-controls="values-list" es="Cerrar todos" en="Collapse all"/></div><div id="values-list">{official.values.map(value=><details><C tag="summary" {...value.title}/><C tag="p" {...value.body}/></details>)}</div></section>
- <section class="section-pad about-closing"><Photo src={official.closingImage} alt={imageAlts[official.closingImage][lang]} data-alt-es={imageAlts[official.closingImage].es} data-alt-en={imageAlts[official.closingImage].en} sizes="(max-width: 760px) 100vw, 80vw"/></section>
+ <section class="section-pad about-closing">{closingVideoSrc?<video class="about-closing-video" src={closingVideoSrc} poster={official.closingImage} width={closingMedia?.width} height={closingMedia?.height} controls playsinline preload="none" aria-label={imageAlts[official.closingImage][lang]}></video>:<Photo src={official.closingImage} alt={imageAlts[official.closingImage][lang]} data-alt-es={imageAlts[official.closingImage].es} data-alt-en={imageAlts[official.closingImage].en} sizes="(max-width: 760px) 100vw, 80vw"/>}</section>
  <section class="final-cta section-pad"><C tag="h2" class="display-title" es="Planifica tu experiencia." en="Plan Your Experience."/><C tag="p" {...official.finalBody}/><C tag="a" class="button" href="/contact/" es="Planifica tu experiencia" en="Plan your experience"/></section>
 </main></Base>
 <script>import '../scripts/home-media';</script>

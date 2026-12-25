@@ -23,7 +23,7 @@ main .blog-prose p:has(>img:only-child)+p:has(>em:only-child){margin-top:0;font-
 /* Photos set within the page content. */
 body .stories-grid .story-card > img,
 body .about-story .host-presentation > :is(img,video),
-body .about-closing > img,
+body .about-closing > :is(img,video),
 body .contact-image,
 body .related-tour-grid img,
 body .gallery-track .gallery-tile img,
@@ -35,3 +35,6 @@ body .home .host-video-frame{
   border-radius:12px;
   overflow:hidden;
 }
+
+/* Optional About video (CMS: Empresa e historia de Endika). It keeps the closing photo's size and frame. */
+body .about-closing > .about-closing-video{display:block;width:100%;max-width:1100px;height:auto;margin:auto;background:#1f2a1f;object-fit:cover}
