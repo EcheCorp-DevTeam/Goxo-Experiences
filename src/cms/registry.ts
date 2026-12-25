@@ -19,3 +19,7 @@ export function sectionOf(key:string):{section:Section;slug?:string}|null{
  return null;
 }
 export const sectionById=(id:string)=>sections.find(section=>section.id===id);
+
+// Fields kept in a document but not shown in /admin: a save always keeps the stored value (the developer credit in the
+// footer is a permanent permission of the agency, not client content).
+export const LOCKED:Record<string,string[]>={'site/settings':['developerName','developerTelephone','developerUrl']};

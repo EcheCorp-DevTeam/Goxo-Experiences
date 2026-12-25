@@ -6,7 +6,7 @@
 import type {APIRoute} from 'astro';
 import {db,json,fail,checkOrigin,mediaChecker} from '../../../../cms/api';
 import {getDocument,saveDocument,deleteDocument} from '../../../../cms/db';
-import {sectionOf,SLUG} from '../../../../cms/registry';
+import {sectionOf,SLUG,LOCKED} from '../../../../cms/registry';
 import {checkDocument} from '../../../../cms/validate-fields';
 import {fillDefaults} from '../../../../cms/fields';
 import {validateCMS,contentForValidation} from '../../../../cms/validate.mjs';
@@ -28,6 +28,8 @@ export const PUT:APIRoute=async({params,request,locals})=>{
  try{body=await request.json()}catch{return fail(400,'Datos no válidos.')}
  const {expected}=body||{};
  const data=fillDefaults(found.section.schema,body?.data);
+ const stored=allDocuments()[key];
+ for(const field of LOCKED[key]||[]){if(stored&&field in stored)data[field]=stored[field];else delete data[field]}
  let target=key;
  if(found.section.kind==='collection'&&body.slug&&body.slug!==found.slug){
   if(!SLUG.test(body.slug))return fail(400,'La URL solo puede tener minúsculas, números y guiones.');
